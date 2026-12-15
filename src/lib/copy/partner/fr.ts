@@ -4,13 +4,13 @@ const fr: PartnerCopy = {
   meta: {
     title: "TrapPlan | Marketing de lancement contre une part des revenus Steam",
     description:
-      "Nous payons le marketing de lancement de votre jeu et gérons la campagne avec les créateurs. Vous gardez votre IP. Notre part des revenus Steam est limitée : elle s'arrête quand nous avons gagné cinq fois notre mise.",
+      "Nous payons le marketing de lancement de votre jeu et gérons la campagne avec les créateurs. Vous gardez votre IP. Notre part des revenus Steam passe à 10 % une fois le double de notre mise récupéré.",
   },
   nav: { deal: "L'accord", fit: "Ce que nous cherchons" },
   hero: {
     line1: "Nous payons le marketing.",
     line2: "Le jeu reste à vous.",
-    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 15 à 30 % des revenus Steam jusqu'à récupérer le double de notre mise. Ensuite 10 %, jusqu'à atteindre cinq fois la mise. Après, nous ne prenons plus rien.",
+    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 15 à 30 % des revenus Steam jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend.",
     secondary: "Tester vos chiffres",
   },
   deal: {
@@ -24,8 +24,8 @@ const fr: PartnerCopy = {
     share: "Notre part de départ",
     studioTotal: "Vous recevez",
     partnerTotal: "Nous recevons",
-    drops: "Notre part passe à 10 % après {n} copies et s'arrête après {m}.",
-    stays: "Notre part passerait à 10 % après {n} copies et s'arrêterait après {m}.",
+    drops: "Notre part passe à 10 % après {n} copies et y reste.",
+    stays: "Notre part passerait à 10 % après {n} copies et y resterait.",
     note: "Une estimation, pas une offre. Les parts s'appliquent à ce que Steam verse. Nous supposons que 20 % des ventes partent en TVA et remboursements, et que Steam prélève 30 % du reste.",
   },
   sides: {
@@ -59,7 +59,7 @@ const fr: PartnerCopy = {
     items: [
       ["Envoyez votre page Steam", "Ajoutez la date de sortie et vos wishlists."],
       ["Nous regardons votre jeu", "Nous vérifions la page, le genre et le calendrier, puis nous répondons par e-mail."],
-      ["Nous fixons les conditions", "Un accord court précise le budget, notre part et le moment où elle s'arrête."],
+      ["Nous fixons les conditions", "Un accord court précise le budget, notre part et le moment où elle passe à 10 %."],
       ["Nous menons la campagne", "Nous la payons et la gérons. Notre part vient des ventes."],
     ],
   },
@@ -104,7 +104,7 @@ const fr: PartnerCopy = {
     rows: [
       ["Ce que nous payons", "Créateurs, publicité et autre marketing de lancement, en général 7 000 à 8 000 $ par jeu. Vous validez le budget et le plan avant de signer."],
       ["Changements de plan", "Nous ne dépassons pas le budget et n'ajoutons pas de canal sans votre accord écrit."],
-      ["Notre part", "15 à 30 % de ce que Steam verse jusqu'à récupérer le double de notre mise. Puis 10 % jusqu'à atteindre cinq fois la mise. Ensuite, elle s'arrête."],
+      ["Notre part", "15 à 30 % de ce que Steam verse jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend sur Steam."],
       ["Ce qu'elle couvre", "Le jeu de base sur Steam. DLC, suites, consoles et autres boutiques restent entièrement à vous."],
       ["Suivi", "Vous voyez chaque facture. Vous nous envoyez le rapport mensuel des ventes Steam, qui sert à calculer notre part."],
       ["Si la sortie est repoussée", "Nous suspendons les dépenses et convenons d'un nouveau plan. La part ne change pas."],

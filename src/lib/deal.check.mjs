@@ -15,10 +15,7 @@ const under = calculateDeal({ price: 15, copies: 1000, spend: 7000, share: 25 })
 near(under.partner, 2100);
 
 near(calculateDeal({ price: 15, copies: 0, spend: 7000, share: 25 }).partner, 0);
-// The share stops at 5x spend: $35,000, reached at 266,000 / 8.40 copies.
-const capped = calculateDeal({ price: 15, copies: 50000, spend: 7000, share: 25 });
-near(capped.partner, 35000);
-near(capped.studio, 385000);
-assert.equal(capped.endCopies, 31667);
+// 10% has no end: $14,000, then 10% of the remaining $364,000.
+near(calculateDeal({ price: 15, copies: 50000, spend: 7000, share: 25 }).partner, 50400);
 
 console.log("deal ok");

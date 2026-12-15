@@ -3,7 +3,7 @@ TrapPlan funds and runs launch marketing for small Steam games in return for a s
 
 ## The revenue-share offer
 - TrapPlan pays for the marketing campaign and manages it. It does not fund development.
-- TrapPlan takes 15-30% of Steam revenue until it has earned back twice its spend, then 10% until it has earned five times. After that its share ends.
+- TrapPlan takes 15-30% of Steam revenue until it has earned back twice its spend, then 10% for as long as the game sells.
 - [Deal terms](https://www.trapplan.com/deal-terms)
 - Best fit: 2-6 months from release, live Steam page, 3,000-15,000 wishlists, small team, no publisher.
 - [Submit a game](https://www.trapplan.com/en#submit)

@@ -76,8 +76,7 @@ export default function DealCalculator({
   const hasSwitched = result.switchCopies < input.copies;
   const columns = [
     { share: input.share, from: 0, until: Math.min(result.switchCopies, input.copies) },
-    { share: DEAL.shareAfter, from: result.switchCopies, until: Math.min(result.endCopies, input.copies) },
-    { share: 0, from: result.endCopies, until: input.copies },
+    { share: DEAL.shareAfter, from: result.switchCopies, until: input.copies },
   ]
     .filter((col) => col.until > col.from)
     .map((col) => ({ ...col, width: ((col.until - col.from) / input.copies) * 100 }));
@@ -98,7 +97,7 @@ export default function DealCalculator({
               {col.width >= MIN_LABEL_WIDTH ? (
                 <span className="whitespace-nowrap font-display text-[14px] font-bold leading-tight text-void md:text-[18px]">
                   {i === 0 ? `${copy.ourShare} ` : ""}
-                  {col.share > 0 ? `${col.share}%` : null}
+                  {col.share}%
                 </span>
               ) : null}
             </div>
@@ -152,9 +151,7 @@ export default function DealCalculator({
               </dd>
             </dl>
             <p className="mt-6 text-[16px] text-bone">
-              {(hasSwitched ? copy.drops : copy.stays)
-                .replace("{n}", number.format(result.switchCopies))
-                .replace("{m}", number.format(result.endCopies))}
+              {(hasSwitched ? copy.drops : copy.stays).replace("{n}", number.format(result.switchCopies))}
             </p>
             <p className="mt-3 max-w-[56ch] text-[14px] leading-[1.55] text-secondary">{copy.note}</p>
             <Link

@@ -2,13 +2,13 @@ const en = {
   meta: {
     title: "TrapPlan | Launch marketing for a share of Steam revenue",
     description:
-      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a limited share of Steam revenue, and it ends once we've earned five times our spend.",
+      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a share of Steam revenue that drops to 10% once we've earned back twice our spend.",
   },
   nav: { deal: "The deal", fit: "What we look for" },
   hero: {
     line1: "We pay for the marketing.",
     line2: "You keep the game.",
-    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 15–30% of Steam revenue until we've earned back twice what we spent. Then 10%, until we reach five times. After that we take nothing.",
+    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 15–30% of Steam revenue until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
     secondary: "Try your numbers",
   },
   deal: {
@@ -22,8 +22,8 @@ const en = {
     share: "Our starting share",
     studioTotal: "You receive",
     partnerTotal: "We receive",
-    drops: "Our share drops to 10% after {n} copies and ends after {m}.",
-    stays: "Our share would drop to 10% after {n} copies and end after {m}.",
+    drops: "Our share drops to 10% after {n} copies and stays there.",
+    stays: "Our share would drop to 10% after {n} copies and stay there.",
     note: "An estimate, not an offer. Shares apply to what Steam pays out. We assume 20% of sales go to VAT and refunds, and Steam takes 30% of the rest.",
   },
   sides: {
@@ -57,7 +57,7 @@ const en = {
     items: [
       ["Send us your Steam page", "Add a release date and your wishlist count."],
       ["We look at your game", "We check the page, the genre and the timing, and reply by email."],
-      ["We agree the terms", "A short agreement sets the budget, our share and the point where it ends."],
+      ["We agree the terms", "A short agreement sets the budget, our share and the point where it drops to 10%."],
       ["We run the campaign", "We pay for it and manage it. Our share comes out of sales."],
     ],
   },
@@ -102,7 +102,7 @@ const en = {
     rows: [
       ["What we pay for", "Creators, ads and other launch marketing, usually $7,000–8,000 per game. You approve the budget and the plan before you sign."],
       ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
-      ["Our share", "15–30% of what Steam pays out until we've earned back twice our spend. Then 10% until the total reaches five times. After that our share ends."],
+      ["Our share", "15–30% of what Steam pays out until we've earned back twice our spend. After that, 10% for as long as the game sells on Steam."],
       ["What it covers", "The base game on Steam. DLC, sequels, consoles and other stores are entirely yours."],
       ["Reports", "You see every invoice. You send us the monthly Steam sales report, and we work out the share from that."],
       ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],

@@ -4,13 +4,13 @@ const de: PartnerCopy = {
   meta: {
     title: "TrapPlan | Launch-Marketing gegen Anteil am Steam-Umsatz",
     description:
-      "Wir bezahlen das Launch-Marketing für dein Spiel und steuern die Creator-Kampagne. Du behältst deine IP. Unser Anteil am Steam-Umsatz ist begrenzt und endet beim Fünffachen unseres Einsatzes.",
+      "Wir bezahlen das Launch-Marketing für dein Spiel und steuern die Creator-Kampagne. Du behältst deine IP. Unser Anteil am Steam-Umsatz sinkt auf 10 %, sobald wir das Doppelte unseres Einsatzes zurückhaben.",
   },
   nav: { deal: "Der Deal", fit: "Was wir suchen" },
   hero: {
     line1: "Wir zahlen das Marketing.",
     line2: "Das Spiel bleibt deins.",
-    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 15–30 % des Steam-Umsatzes, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, bis wir beim Fünffachen sind. Dann nehmen wir nichts mehr.",
+    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 15–30 % des Steam-Umsatzes, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
     secondary: "Eigene Zahlen testen",
   },
   deal: {
@@ -24,8 +24,8 @@ const de: PartnerCopy = {
     share: "Unser Anteil am Anfang",
     studioTotal: "Du bekommst",
     partnerTotal: "Wir bekommen",
-    drops: "Unser Anteil sinkt nach {n} Kopien auf 10 % und endet nach {m}.",
-    stays: "Unser Anteil würde nach {n} Kopien auf 10 % sinken und nach {m} enden.",
+    drops: "Unser Anteil sinkt nach {n} Kopien auf 10 % und bleibt dort.",
+    stays: "Unser Anteil würde nach {n} Kopien auf 10 % sinken und dort bleiben.",
     note: "Eine Schätzung, kein Angebot. Die Anteile gelten für das, was Steam auszahlt. Wir nehmen an, dass 20 % der Verkäufe auf Mehrwertsteuer und Erstattungen entfallen und Steam 30 % vom Rest behält.",
   },
   sides: {
@@ -59,7 +59,7 @@ const de: PartnerCopy = {
     items: [
       ["Schick uns deine Steam-Seite", "Dazu Release-Termin und Wishlist-Zahl."],
       ["Wir sehen uns dein Spiel an", "Wir prüfen Seite, Genre und Zeitplan und antworten per E-Mail."],
-      ["Wir vereinbaren die Bedingungen", "Ein kurzer Vertrag regelt Budget, Anteil und den Punkt, an dem er endet."],
+      ["Wir vereinbaren die Bedingungen", "Ein kurzer Vertrag regelt Budget, Anteil und den Punkt, ab dem er auf 10 % sinkt."],
       ["Wir machen die Kampagne", "Wir bezahlen und steuern sie. Unser Anteil kommt aus den Verkäufen."],
     ],
   },
@@ -104,7 +104,7 @@ const de: PartnerCopy = {
     rows: [
       ["Was wir bezahlen", "Creator, Werbung und anderes Launch-Marketing, meist 7.000–8.000 $ pro Spiel. Du gibst Budget und Plan frei, bevor du unterschreibst."],
       ["Änderungen am Plan", "Wir überziehen das Budget nicht und nehmen keinen Kanal dazu ohne dein schriftliches Okay."],
-      ["Unser Anteil", "15–30 % von dem, was Steam auszahlt, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, bis wir beim Fünffachen sind. Dann endet er."],
+      ["Unser Anteil", "15–30 % von dem, was Steam auszahlt, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel auf Steam verkauft."],
       ["Was er umfasst", "Das Hauptspiel auf Steam. DLCs, Nachfolger, Konsolen und andere Stores gehören ganz dir."],
       ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns den monatlichen Steam-Verkaufsbericht, und danach berechnen wir den Anteil."],
       ["Wenn sich der Release verschiebt", "Wir pausieren die Ausgaben und vereinbaren einen neuen Plan. Der Anteil bleibt gleich."],
