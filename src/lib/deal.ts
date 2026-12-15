@@ -1,6 +1,6 @@
 /** Deal terms shown on the site. Change them here and every page follows. */
 export const DEAL = {
-  /** Our share of Steam revenue until recoup, in percent. */
+  /** Our share of store payouts until recoup, in percent. */
   shareStart: 25,
   shareAfter: 10,
   /** The share drops to shareAfter once we've earned this many times our spend. */

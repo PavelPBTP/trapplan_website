@@ -1,14 +1,14 @@
 const en = {
   meta: {
-    title: "TrapPlan | Launch marketing for a share of Steam revenue",
+    title: "TrapPlan | Launch marketing for a share of revenue",
     description:
-      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a share of Steam revenue that drops to 10% once we've earned back twice our spend.",
+      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a share of revenue that drops to 10% once we've earned back twice our spend.",
   },
   nav: { deal: "The deal", fit: "What we look for" },
   hero: {
     line1: "We pay for the marketing.",
     line2: "You keep the game.",
-    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 25% of Steam revenue until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
+    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 25% of what stores pay out for the game, its DLC and its sequels until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
     secondary: "Try your numbers",
   },
   deal: {
@@ -23,7 +23,7 @@ const en = {
     partnerTotal: "We receive",
     drops: "Our share drops to 10% after {n} copies and stays there.",
     stays: "Our share would drop to 10% after {n} copies and stay there.",
-    note: "An estimate, not an offer. Shares apply to what Steam pays out. We assume 20% of sales go to VAT and refunds, and Steam takes 30% of the rest.",
+    note: "An estimate, not an offer. It covers Steam sales of the base game only. Shares apply to what Steam pays out. We assume 20% of sales go to VAT and refunds, and Steam takes 30% of the rest.",
   },
   sides: {
     title: "Who brings what",
@@ -37,7 +37,7 @@ const en = {
     youItems: [
       ["A nearly finished game", "We don't fund development, so the build has to be close."],
       ["A live Steam page", "That's where the campaign sends people."],
-      ["A share of sales", "It comes out of Steam revenue. Your IP stays with you."],
+      ["A share of sales", "It comes out of what stores pay for the game, its DLC and its sequels. Your IP stays with you."],
     ],
   },
   fit: {
@@ -71,7 +71,7 @@ const en = {
   faq: {
     title: "Questions studios ask",
     items: [
-      ["Are you a publisher?", "Not in the usual sense. We don't pay development advances and we don't take your IP. We pay for marketing, run it, and share the revenue."],
+      ["Are you a publisher?", "We're listed as the publisher on Steam, but we don't pay development advances and we don't take your IP. We pay for marketing, run it, and share the revenue."],
       ["What if the game doesn't sell?", "Then we lose our money. We're paid only from sales, so you don't owe us the marketing budget."],
       ["When does the share drop to 10%?", "Once we've earned back twice what we spent. For a $7,000 campaign, that's $14,000."],
     ],
@@ -101,12 +101,13 @@ const en = {
     rows: [
       ["What we pay for", "Creators, ads and other launch marketing, usually $7,000–8,000 per game. You approve the budget and the plan before you sign."],
       ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
-      ["Our share", "25% of what Steam pays out until we've earned back twice our spend. After that, 10% for as long as the game sells on Steam."],
-      ["What it covers", "The base game on Steam. DLC, sequels, consoles and other stores are entirely yours."],
-      ["Reports", "You see every invoice. You send us the monthly Steam sales report, and we work out the share from that."],
+      ["Our share", "25% of what stores pay out until we've earned back twice our spend. After that, 10% for as long as the game sells."],
+      ["What it covers", "The game on every store and platform, including consoles, plus its DLC and sequels. We help market those too, with a separate plan and budget for each."],
+      ["Publisher on Steam", "You list TrapPlan as the publisher on the game's Steam page. You can't remove us while our share applies."],
+      ["Reports", "You see every invoice. You send us monthly sales reports from Steam and every other store, and we work out the share from those."],
       ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],
       ["If the game doesn't sell", "You don't owe us the marketing budget."],
-      ["If you cancel the game or sign with a publisher before release", "You pay back what we've already spent."],
+      ["If you cancel the game or sign with another publisher before release", "You pay back what we've already spent."],
       ["Your IP", "It stays yours. We only need permission to use your trailer, screenshots and key art in the campaign."],
     ],
   },

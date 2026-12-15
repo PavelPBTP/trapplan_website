@@ -2,15 +2,15 @@ import type { PartnerCopy } from "./en";
 
 const de: PartnerCopy = {
   meta: {
-    title: "TrapPlan | Launch-Marketing gegen Anteil am Steam-Umsatz",
+    title: "TrapPlan | Launch-Marketing gegen Umsatzbeteiligung",
     description:
-      "Wir bezahlen das Launch-Marketing für dein Spiel und steuern die Creator-Kampagne. Du behältst deine IP. Unser Anteil am Steam-Umsatz sinkt auf 10 %, sobald wir das Doppelte unseres Einsatzes zurückhaben.",
+      "Wir bezahlen das Launch-Marketing für dein Spiel und steuern die Creator-Kampagne. Du behältst deine IP. Unser Anteil am Umsatz sinkt auf 10 %, sobald wir das Doppelte unseres Einsatzes zurückhaben.",
   },
   nav: { deal: "Der Deal", fit: "Was wir suchen" },
   hero: {
     line1: "Wir zahlen das Marketing.",
     line2: "Das Spiel bleibt deins.",
-    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 25 % des Steam-Umsatzes, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
+    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 25 % von dem, was Stores für das Spiel, seine DLCs und Nachfolger auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
     secondary: "Eigene Zahlen testen",
   },
   deal: {
@@ -25,7 +25,7 @@ const de: PartnerCopy = {
     partnerTotal: "Wir bekommen",
     drops: "Unser Anteil sinkt nach {n} Kopien auf 10 % und bleibt dort.",
     stays: "Unser Anteil würde nach {n} Kopien auf 10 % sinken und dort bleiben.",
-    note: "Eine Schätzung, kein Angebot. Die Anteile gelten für das, was Steam auszahlt. Wir nehmen an, dass 20 % der Verkäufe auf Mehrwertsteuer und Erstattungen entfallen und Steam 30 % vom Rest behält.",
+    note: "Eine Schätzung, kein Angebot. Sie umfasst nur die Steam-Verkäufe des Hauptspiels. Die Anteile gelten für das, was Steam auszahlt. Wir nehmen an, dass 20 % der Verkäufe auf Mehrwertsteuer und Erstattungen entfallen und Steam 30 % vom Rest behält.",
   },
   sides: {
     title: "Wer was einbringt",
@@ -39,7 +39,7 @@ const de: PartnerCopy = {
     youItems: [
       ["Ein fast fertiges Spiel", "Wir finanzieren keine Entwicklung, der Build muss also weit sein."],
       ["Eine aktive Steam-Seite", "Dorthin schickt die Kampagne die Leute."],
-      ["Einen Anteil am Umsatz", "Er kommt aus dem Steam-Umsatz. Deine IP bleibt bei dir."],
+      ["Einen Anteil am Umsatz", "Er kommt aus dem, was Stores für das Spiel, seine DLCs und Nachfolger auszahlen. Deine IP bleibt bei dir."],
     ],
   },
   fit: {
@@ -73,7 +73,7 @@ const de: PartnerCopy = {
   faq: {
     title: "Was Studios fragen",
     items: [
-      ["Seid ihr ein Publisher?", "Nicht im üblichen Sinn. Wir zahlen keine Entwicklungsvorschüsse und nehmen deine IP nicht. Wir bezahlen das Marketing, steuern es und teilen den Umsatz."],
+      ["Seid ihr ein Publisher?", "Wir stehen auf Steam als Publisher, zahlen aber keine Entwicklungsvorschüsse und nehmen deine IP nicht. Wir bezahlen das Marketing, steuern es und teilen den Umsatz."],
       ["Was, wenn sich das Spiel nicht verkauft?", "Dann verlieren wir unser Geld. Wir verdienen nur an Verkäufen, das Marketingbudget schuldest du uns also nicht."],
       ["Wann sinkt der Anteil auf 10 %?", "Sobald wir das Doppelte unseres Einsatzes zurückhaben. Bei einer Kampagne für 7.000 $ sind das 14.000 $."],
     ],
@@ -103,12 +103,13 @@ const de: PartnerCopy = {
     rows: [
       ["Was wir bezahlen", "Creator, Werbung und anderes Launch-Marketing, meist 7.000–8.000 $ pro Spiel. Du gibst Budget und Plan frei, bevor du unterschreibst."],
       ["Änderungen am Plan", "Wir überziehen das Budget nicht und nehmen keinen Kanal dazu ohne dein schriftliches Okay."],
-      ["Unser Anteil", "25 % von dem, was Steam auszahlt, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel auf Steam verkauft."],
-      ["Was er umfasst", "Das Hauptspiel auf Steam. DLCs, Nachfolger, Konsolen und andere Stores gehören ganz dir."],
-      ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns den monatlichen Steam-Verkaufsbericht, und danach berechnen wir den Anteil."],
+      ["Unser Anteil", "25 % von dem, was die Stores auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft."],
+      ["Was er umfasst", "Das Spiel in allen Stores und auf allen Plattformen, auch Konsolen, dazu DLCs und Nachfolger. Auch dabei helfen wir mit Marketing, jeweils mit eigenem Plan und Budget."],
+      ["Publisher auf Steam", "Du trägst TrapPlan auf der Steam-Seite des Spiels als Publisher ein. Solange unser Anteil gilt, darfst du uns nicht entfernen."],
+      ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns jeden Monat die Verkaufsberichte von Steam und allen anderen Stores, und danach berechnen wir den Anteil."],
       ["Wenn sich der Release verschiebt", "Wir pausieren die Ausgaben und vereinbaren einen neuen Plan. Der Anteil bleibt gleich."],
       ["Wenn sich das Spiel nicht verkauft", "Du schuldest uns das Marketingbudget nicht."],
-      ["Wenn du das Spiel vor dem Release einstellst oder bei einem Publisher unterschreibst", "Du zahlst zurück, was wir schon ausgegeben haben."],
+      ["Wenn du das Spiel vor dem Release einstellst oder bei einem anderen Publisher unterschreibst", "Du zahlst zurück, was wir schon ausgegeben haben."],
       ["Deine IP", "Sie bleibt bei dir. Wir brauchen nur die Erlaubnis, Trailer, Screenshots und Key Art in der Kampagne zu nutzen."],
     ],
   },

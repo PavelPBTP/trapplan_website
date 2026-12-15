@@ -14335,7 +14335,7 @@ export const BLOG_IMPORTED_POSTS: BlogPost[] = [
       { type: "p", text: "Be open: Share all customer feedback, even before you start collaborating. This will build trust and make you more likable. Pay on time and promptly communicate any delays. Negotiate solutions when problems arise." },
       { type: "p", text: "By doing these things, you'll set yourself up for successful collaborations." },
       { type: "p", text: "‍" },
-      { type: "p", text: "TrapPlan has changed since this interview. We now pay for the launch marketing of small Steam games ourselves and take a share of Steam revenue." },
+      { type: "p", text: "TrapPlan has changed since this interview. We now pay for the launch marketing of small Steam games ourselves and take a share of revenue." },
     ],
   },
   {

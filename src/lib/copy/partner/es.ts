@@ -2,15 +2,15 @@ import type { PartnerCopy } from "./en";
 
 const es: PartnerCopy = {
   meta: {
-    title: "TrapPlan | Marketing de lanzamiento a cambio de ingresos de Steam",
+    title: "TrapPlan | Marketing de lanzamiento a cambio de ingresos",
     description:
-      "Pagamos el marketing de lanzamiento de tu juego y gestionamos la campaña con creadores. Tú conservas tu IP. Cobramos un porcentaje de Steam que baja al 10% cuando recuperamos el doble de lo invertido.",
+      "Pagamos el marketing de lanzamiento de tu juego y gestionamos la campaña con creadores. Tú conservas tu IP. Cobramos un porcentaje de los ingresos que baja al 10% cuando recuperamos el doble de lo invertido.",
   },
   nav: { deal: "El trato", fit: "Qué buscamos" },
   hero: {
     line1: "Pagamos el marketing.",
     line2: "El juego es tuyo.",
-    lede: "TrapPlan financia y gestiona campañas de lanzamiento para juegos pequeños de Steam. Cobramos el 25% de los ingresos de Steam hasta recuperar el doble de lo invertido. Después, el 10% mientras el juego se venda.",
+    lede: "TrapPlan financia y gestiona campañas de lanzamiento para juegos pequeños de Steam. Cobramos el 25% de lo que pagan las tiendas por el juego, sus DLC y sus secuelas hasta recuperar el doble de lo invertido. Después, el 10% mientras el juego se venda.",
     secondary: "Prueba tus números",
   },
   deal: {
@@ -25,7 +25,7 @@ const es: PartnerCopy = {
     partnerTotal: "Nosotros recibimos",
     drops: "Nuestra parte baja al 10% tras {n} copias y se queda ahí.",
     stays: "Nuestra parte bajaría al 10% tras {n} copias y se quedaría ahí.",
-    note: "Es una estimación, no una oferta. Los porcentajes se aplican a lo que paga Steam. Suponemos que el 20% de las ventas se va en IVA y reembolsos, y que Steam se queda el 30% del resto.",
+    note: "Es una estimación, no una oferta. Solo incluye las ventas en Steam del juego base. Los porcentajes se aplican a lo que paga Steam. Suponemos que el 20% de las ventas se va en IVA y reembolsos, y que Steam se queda el 30% del resto.",
   },
   sides: {
     title: "Qué aporta cada uno",
@@ -39,7 +39,7 @@ const es: PartnerCopy = {
     youItems: [
       ["Un juego casi terminado", "No financiamos el desarrollo, así que la build tiene que estar cerca del final."],
       ["Una página de Steam activa", "Ahí es donde la campaña lleva a la gente."],
-      ["Una parte de las ventas", "Sale de los ingresos de Steam. Tu IP sigue siendo tuya."],
+      ["Una parte de las ventas", "Sale de lo que pagan las tiendas por el juego, sus DLC y sus secuelas. Tu IP sigue siendo tuya."],
     ],
   },
   fit: {
@@ -73,7 +73,7 @@ const es: PartnerCopy = {
   faq: {
     title: "Lo que preguntan los estudios",
     items: [
-      ["¿Sois una editora?", "No en el sentido habitual. No pagamos anticipos de desarrollo ni nos quedamos con tu IP. Pagamos el marketing, lo gestionamos y compartimos los ingresos."],
+      ["¿Sois una editora?", "Figuramos como editora en Steam, pero no pagamos anticipos de desarrollo ni nos quedamos con tu IP. Pagamos el marketing, lo gestionamos y compartimos los ingresos."],
       ["¿Y si el juego no vende?", "Perdemos nuestro dinero. Solo cobramos de las ventas, así que no nos debes el presupuesto de marketing."],
       ["¿Cuándo baja la parte al 10%?", "Cuando recuperamos el doble de lo invertido. En una campaña de 7.000 $, son 14.000 $."],
     ],
@@ -103,12 +103,13 @@ const es: PartnerCopy = {
     rows: [
       ["Qué pagamos", "Creadores, anuncios y otro marketing de lanzamiento, normalmente 7.000–8.000 $ por juego. Tú apruebas el presupuesto y el plan antes de firmar."],
       ["Cambios en el plan", "No superamos el presupuesto ni añadimos canales sin tu visto bueno por escrito."],
-      ["Nuestra parte", "El 25% de lo que paga Steam hasta recuperar el doble de lo invertido. Después, el 10% mientras el juego se venda en Steam."],
-      ["Qué incluye", "El juego base en Steam. Los DLC, las secuelas, las consolas y otras tiendas son solo tuyos."],
-      ["Informes", "Ves todas las facturas. Tú nos envías el informe mensual de ventas de Steam y con él calculamos la parte."],
+      ["Nuestra parte", "El 25% de lo que pagan las tiendas hasta recuperar el doble de lo invertido. Después, el 10% mientras el juego se venda."],
+      ["Qué incluye", "El juego en todas las tiendas y plataformas, incluidas las consolas, además de sus DLC y secuelas. También ayudamos con su marketing, con un plan y un presupuesto aparte para cada uno."],
+      ["Editora en Steam", "Pones a TrapPlan como editora en la página de Steam del juego. No puedes quitarnos mientras se aplique nuestra parte."],
+      ["Informes", "Ves todas las facturas. Tú nos envías cada mes los informes de ventas de Steam y de las demás tiendas, y con ellos calculamos la parte."],
       ["Si el lanzamiento se retrasa", "Pausamos el gasto y acordamos un plan nuevo. El porcentaje no cambia."],
       ["Si el juego no vende", "No nos debes el presupuesto de marketing."],
-      ["Si cancelas el juego o firmas con una editora antes del lanzamiento", "Nos devuelves lo que ya hayamos gastado."],
+      ["Si cancelas el juego o firmas con otra editora antes del lanzamiento", "Nos devuelves lo que ya hayamos gastado."],
       ["Tu IP", "Sigue siendo tuya. Solo necesitamos permiso para usar el tráiler, las capturas y el arte en la campaña."],
     ],
   },
