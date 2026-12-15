@@ -3,7 +3,7 @@
 /* =========================================================================
    TrapPlan — dark "gamer-editorial" design system
    Surfaces are warm-tinted darks (never pure #000 / cool gray).
-   One accent per surface: agency = pink (#F0224E), Publishing = teal (#5BD6B0).
+   One accent: pink (#F0224E). On the home page pink always means our share.
    ========================================================================= */
 
 @theme {
@@ -23,7 +23,6 @@
 
   /* Accents */
   --color-brand: #f0224e;
-  --color-teal: #5bd6b0;
   --color-mint: #9fe1cb;
 
   /* Type families (wired to next/font variables set on <body>) */
@@ -39,23 +38,19 @@
 }
 
 :root {
-  /* Runtime accent — overridden to teal on Publishing surfaces */
   --accent: #f0224e;
   --accent-on: #f4f1ea; /* text color on top of the accent fill */
   --cta-glow: 0 12px 48px -12px #f0224e,
     0 0 0 1px color-mix(in srgb, #f0224e 30%, transparent);
 }
 
-/* Teal surface scope (Publishing sub-brand) */
-[data-accent="teal"] {
-  --accent: #5bd6b0;
-  --accent-on: #06120e;
-  --cta-glow: 0 14px 50px -14px #5bd6b0;
+html {
+  scroll-padding-top: 72px;
 }
 
-html,
 body {
-  height: 100%;
+  /* Not height: a fixed height would end the sticky header after one screen. */
+  min-height: 100vh;
 }
 
 body {
@@ -72,7 +67,7 @@ body {
   -moz-osx-font-smoothing: grayscale;
   margin: 0;
   padding: 0;
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 a {

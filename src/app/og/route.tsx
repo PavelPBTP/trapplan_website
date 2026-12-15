@@ -13,13 +13,13 @@ export async function GET(request: Request) {
   const url = new URL(request.url);
   const { origin } = url;
 
-  const title = clampText(url.searchParams.get("title") ?? "TrapPlan", 84) || "TrapPlan";
+  const title = clampText(url.searchParams.get("title") ?? "We pay for the marketing. You keep the game.", 84) || "TrapPlan";
   const subtitle =
     clampText(
       url.searchParams.get("subtitle") ??
-        "Performance-driven marketing systems for game studios.",
+        "Launch marketing for small Steam games, for a share of revenue.",
       110,
-    ) || "Performance-driven marketing systems for game studios.";
+    ) || "Launch marketing for small Steam games, for a share of revenue.";
   const tag = clampText(url.searchParams.get("tag") ?? "", 28);
 
   return new ImageResponse(
@@ -60,7 +60,7 @@ export async function GET(request: Request) {
             >
               TrapPlan
             </div>
-            <div style={{ fontSize: 22, opacity: 0.82, marginTop: 6 }}>Marketing for Games</div>
+            <div style={{ fontSize: 22, opacity: 0.82, marginTop: 6 }}>Launch marketing partner</div>
           </div>
         </div>
 

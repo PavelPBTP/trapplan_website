@@ -5,7 +5,8 @@ import { notFound } from "next/navigation";
 
 import CardArticle from "@/components/ui/CardArticle";
 import BackToTopButton from "@/components/ui/BackToTopButton";
-import BlogQuoteBanner from "@/components/ui/BlogQuoteBanner";
+import ArticleOffer from "@/components/partner/ArticleOffer";
+import SubmitBar from "@/components/partner/SubmitBar";
 import { BLOG_POSTS, type BlogBlock } from "@/lib/data/blog";
 import { getRequestLocale, withLocale } from "@/lib/i18n.server";
 import { getBlogPost, getBlogPosts } from "@/lib/data/blog.i18n";
@@ -503,30 +504,6 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       href: withLocale(locale, "/steam-festival-planner"),
     },
     {
-      phrase: t(locale, "blog.inline.video_games_pr"),
-      href: withLocale(locale, "/pr-starter-pack"),
-    },
-    {
-      phrase: t(locale, "blog.inline.video_game_pr"),
-      href: withLocale(locale, "/pr-starter-pack"),
-    },
-    {
-      phrase: t(locale, "blog.inline.steam_no_wishlist"),
-      href: withLocale(locale, "/no-wishlists-on-steam"),
-    },
-    {
-      phrase: t(locale, "blog.inline.steam_no_wishlists"),
-      href: withLocale(locale, "/no-wishlists-on-steam"),
-    },
-    {
-      phrase: t(locale, "blog.inline.no_wishlists_on_steam"),
-      href: withLocale(locale, "/no-wishlists-on-steam"),
-    },
-    {
-      phrase: t(locale, "blog.inline.no_wishlists_on_steam").toLowerCase(),
-      href: withLocale(locale, "/no-wishlists-on-steam"),
-    },
-    {
       phrase: t(locale, "blog.inline.marketing_for_video_games"),
       href: withLocale(locale, "/"),
     },
@@ -538,28 +515,11 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     { phrase: "Steam Pricing Planner", href: withLocale(locale, "/steam-pricing-planner") },
     { phrase: "Steam Influencer Planner", href: withLocale(locale, "/steam-influencers-planner") },
     { phrase: "Steam Festival Planner", href: withLocale(locale, "/steam-festival-planner") },
-    { phrase: t(locale, "blog.inline.work_with_us"), href: withLocale(locale, "/form") },
+    { phrase: t(locale, "blog.inline.work_with_us"), href: withLocale(locale, "/#submit") },
     {
       phrase: t(locale, "blog.inline.work_with_us").toLowerCase(),
-      href: withLocale(locale, "/form"),
+      href: withLocale(locale, "/#submit"),
     },
-    // Package links
-    { phrase: t(locale, "blog.inline.tiktok_package"), href: withLocale(locale, "/tiktok-package-20-videos") },
-    { phrase: t(locale, "blog.inline.tiktok"), href: withLocale(locale, "/tiktok-package-20-videos") },
-    { phrase: t(locale, "blog.inline.tiktok").toLowerCase(), href: withLocale(locale, "/tiktok-package-20-videos") },
-    { phrase: t(locale, "blog.inline.reddit_launch"), href: withLocale(locale, "/reddit-launch-support") },
-    { phrase: t(locale, "blog.inline.reddit"), href: withLocale(locale, "/reddit-launch-support") },
-    { phrase: t(locale, "blog.inline.reddit").toLowerCase(), href: withLocale(locale, "/reddit-launch-support") },
-    { phrase: t(locale, "blog.inline.pr_campaign"), href: withLocale(locale, "/pr-starter-pack") },
-    { phrase: t(locale, "blog.inline.influencer_campaign"), href: withLocale(locale, "/influencer-micro-campaign") },
-    { phrase: t(locale, "blog.inline.influencers"), href: withLocale(locale, "/influencer-micro-campaign") },
-    { phrase: t(locale, "blog.inline.influencers").toLowerCase(), href: withLocale(locale, "/influencer-micro-campaign") },
-    { phrase: t(locale, "blog.inline.influencer"), href: withLocale(locale, "/influencer-micro-campaign") },
-    { phrase: t(locale, "blog.inline.influencer").toLowerCase(), href: withLocale(locale, "/influencer-micro-campaign") },
-    { phrase: t(locale, "blog.inline.paid_ads"), href: withLocale(locale, "/paid-ads-setup") },
-    { phrase: t(locale, "blog.inline.paid_ads").toLowerCase(), href: withLocale(locale, "/paid-ads-setup") },
-    { phrase: t(locale, "blog.inline.gameplay_trailer"), href: withLocale(locale, "/gameplay-trailer") },
-    { phrase: t(locale, "blog.inline.gameplay_trailer").toLowerCase(), href: withLocale(locale, "/gameplay-trailer") },
     { phrase: t(locale, "blog.inline.trap_plan"), href: withLocale(locale, "/") },
     { phrase: t(locale, "blog.inline.homepage"), href: withLocale(locale, "/") },
     { phrase: t(locale, "blog.inline.game_marketing"), href: withLocale(locale, "/") },
@@ -639,7 +599,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           inlineLinks={inlineLinks}
           linkBudget={linkBudget}
         />
-        <BlogQuoteBanner />
+        <div className="mx-auto max-w-[800px] px-6 pb-32">
+          <ArticleOffer locale={locale} />
+        </div>
+        <SubmitBar locale={locale} />
       </>
     );
   }
@@ -740,6 +703,8 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
           {renderedBlocks}
         </article>
 
+        <ArticleOffer locale={locale} />
+
         <div className="mt-14 border-t border-[rgba(244,241,234,0.08)] pt-8">
           <Link href={withLocale(locale, "/blog")} className="text-[14px] font-semibold text-secondary hover:underline">
             {t(locale, "blog.ui.back_to_blog")}
@@ -747,7 +712,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
         </div>
       </div>
 
-      <BlogQuoteBanner />
+      <SubmitBar locale={locale} />
     </main>
   );
 }

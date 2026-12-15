@@ -2,13 +2,15 @@ import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, Hanken_Grotesk, JetBrains_Mono, Anton } from "next/font/google";
 import { Analytics as VercelAnalytics } from "@vercel/analytics/react";
 import { SpeedInsights } from "@vercel/speed-insights/next";
-import HeaderSwitch from "@/components/layout/HeaderSwitch";
-import type { HeaderBundle } from "@/components/layout/headerTypes";
+import HeaderView from "@/components/layout/HeaderView";
+import type { NavItem } from "@/components/layout/headerTypes";
 import Analytics from "@/components/Analytics";
 import StructuredData from "@/components/StructuredData";
 import { getRequestLocale } from "@/lib/i18n.server";
-import { SUPPORTED_LOCALES, withLocale } from "@/lib/i18n.shared";
+import { withLocale } from "@/lib/i18n.shared";
 import { t } from "@/lib/copy";
+import { PARTNER_COPY } from "@/lib/copy/partner";
+import { pageMetadata, SITE_ORIGIN } from "@/lib/seo";
 import "./globals.css";
 
 // Display + UI typeface
@@ -57,60 +59,17 @@ export const viewport: Viewport = {
 
 export async function generateMetadata(): Promise<Metadata> {
   const locale = await getRequestLocale();
-  const origin = "https://www.trapplan.com";
-  const canonical = new URL(withLocale(locale, "/"), origin).toString();
-  const languages = Object.fromEntries(
-    SUPPORTED_LOCALES.map((l) => [l, new URL(withLocale(l, "/"), origin).toString()]),
-  ) as Record<string, string>;
-
-  const siteName = t(locale, "seo.site.name");
-  const description = t(locale, "seo.site.description");
+  const { title, description } = PARTNER_COPY[locale].meta;
 
   return {
-    metadataBase: new URL("https://www.trapplan.com"),
+    ...pageMetadata(locale, "/", title, description),
+    metadataBase: new URL(SITE_ORIGIN),
     icons: {
       icon: [{ url: "/icon.svg", type: "image/svg+xml" }],
       shortcut: [{ url: "/favicon.ico", type: "image/x-icon" }],
       apple: [{ url: "/apple-touch-icon.png", sizes: "180x180" }],
     },
-    title: siteName,
-    description,
-    alternates: {
-      canonical,
-      languages: {
-        ...languages,
-        "x-default": new URL(withLocale("en", "/"), origin).toString(),
-      },
-    },
-    openGraph: {
-      type: "website",
-      url: canonical,
-      siteName,
-      title: siteName,
-      description,
-      images: [
-        {
-          url: new URL("/og", origin).toString(),
-          width: 1200,
-          height: 630,
-          alt: siteName,
-        },
-      ],
-    },
-    twitter: {
-      card: "summary_large_image",
-      title: siteName,
-      description,
-      images: [new URL("/og", origin).toString()],
-    },
-    robots: {
-      index: true,
-      follow: true,
-      googleBot: {
-        index: true,
-        follow: true,
-      },
-    },
+    robots: { index: true, follow: true, googleBot: { index: true, follow: true } },
   };
 }
 
@@ -121,37 +80,22 @@ export default async function RootLayout({
 }>) {
   const locale = await getRequestLocale();
 
-  const agencyHeader: HeaderBundle = {
-    navItems: [
-      { label: t(locale, "nav.services"), href: withLocale(locale, "/#services") },
-      { label: t(locale, "nav.publishing"), href: withLocale(locale, "/publishing"), teal: true },
-      { label: t(locale, "nav.our_cases"), href: withLocale(locale, "/our-cases") },
-      { label: t(locale, "nav.packages"), href: withLocale(locale, "/#packages") },
-      { label: t(locale, "nav.about_us"), href: withLocale(locale, "/about-us") },
-    ],
-    ctaHref: withLocale(locale, "/form"),
-    ctaLabel: t(locale, "cta.request_quote"),
-  };
-
-  const publishingHeader: HeaderBundle & { badge: string } = {
-    badge: "PUBLISHING",
-    navItems: [
-      { label: t(locale, "nav.why_us"), href: withLocale(locale, "/publishing#values") },
-      { label: t(locale, "nav.how_we_help"), href: withLocale(locale, "/publishing#how") },
-      { label: t(locale, "nav.your_ip"), href: withLocale(locale, "/publishing#ip") },
-      { label: t(locale, "nav.agency"), href: withLocale(locale, "/") },
-    ],
-    ctaHref: withLocale(locale, "/form"),
-    ctaLabel: t(locale, "cta.submit_game"),
-  };
+  const { nav } = PARTNER_COPY[locale];
+  const navItems: NavItem[] = [
+    { label: nav.deal, href: withLocale(locale, "/#deal") },
+    { label: nav.fit, href: withLocale(locale, "/#fit") },
+    { label: t(locale, "nav.our_cases"), href: withLocale(locale, "/our-cases") },
+    { label: t(locale, "nav.blog"), href: withLocale(locale, "/blog") },
+    { label: t(locale, "nav.about_us"), href: withLocale(locale, "/about-us") },
+  ];
 
   // suppressHydrationWarning: browser extensions and GTM may inject attributes before React hydrates
   return (
-    <html lang={locale} suppressHydrationWarning>
+    <html lang={locale} className={fontVariables} suppressHydrationWarning>
       <head>
         <StructuredData locale={locale} />
       </head>
-      <body className={`${fontVariables} antialiased`} suppressHydrationWarning>
+      <body className="antialiased" suppressHydrationWarning>
         <noscript>
           <iframe
             src="https://www.googletagmanager.com/ns.html?id=GTM-M72W2WJX"
@@ -166,11 +110,12 @@ export default async function RootLayout({
         >
           Skip to main content
         </a>
-        <HeaderSwitch
+        <HeaderView
           locale={locale}
           logoHref={withLocale(locale, "/")}
-          agency={agencyHeader}
-          publishing={publishingHeader}
+          navItems={navItems}
+          ctaHref={withLocale(locale, "/#submit")}
+          ctaLabel={t(locale, "cta.submit_game")}
         />
         <div id="main-content">{children}</div>
         <Analytics />

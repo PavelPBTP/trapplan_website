@@ -73,47 +73,6 @@ function avgMetricValue(r: InfluencerRow) {
   return (r.platform === "youtube" ? r.avgViews : r.ccv) ?? r.avgViews ?? r.ccv ?? "";
 }
 
-function buildTrapPlanMessage({
-  steamUrl,
-  steamAppId,
-  steamKeywords,
-  similarGames,
-  platform,
-  channel,
-  channelUrl,
-  metricLabel,
-  metricValue,
-}: {
-  steamUrl: string;
-  steamAppId: string;
-  steamKeywords: string[];
-  similarGames: string;
-  platform: string;
-  channel: string;
-  channelUrl: string;
-  metricLabel: string;
-  metricValue: string;
-}) {
-  const lines: string[] = [];
-  lines.push("Hi TrapPlan team,");
-  lines.push("");
-  lines.push("We want to run an influencer activation for our Steam game.");
-  lines.push("");
-  lines.push(`Steam page: ${steamUrl}`);
-  if (steamAppId) lines.push(`Steam AppID: ${steamAppId}`);
-  if (steamKeywords.length > 0) lines.push(`Steam keywords: ${steamKeywords.join(", ")}`);
-  if (similarGames.trim()) lines.push(`Similar games: ${similarGames}`);
-  lines.push("");
-  lines.push("Creator suggestion:");
-  lines.push(`- Platform: ${platform}`);
-  lines.push(`- Channel: ${channel}`);
-  lines.push(`- Link: ${channelUrl}`);
-  if (metricValue.trim()) lines.push(`- ${metricLabel}: ${metricValue}`);
-  lines.push("");
-  lines.push("Please suggest next steps and an estimate.");
-  return lines.join("\n");
-}
-
 function metricToNumber(v?: string) {
   const s = (v ?? "").trim();
   if (!s) return 0;
@@ -450,31 +409,6 @@ export default function SteamInfluencersPlannerClient({
                     </div>
 
                     <div className="mt-2 flex items-center justify-between gap-3">
-                      <a
-                        href={
-                          "/form?message=" +
-                          encodeURIComponent(
-                            (() => {
-                              const parsed = parseSteamUrl(submittedSteamUrl);
-                              return buildTrapPlanMessage({
-                                steamUrl: submittedSteamUrl,
-                                steamAppId: parsed.appId,
-                                steamKeywords: parsed.keywords,
-                                similarGames: submittedSimilarGames,
-                                platform: platformLabel(r.platform),
-                                channel: r.nick || r.name,
-                                channelUrl: r.link,
-                                metricLabel: avgMetricLabel(r.platform),
-                                metricValue: avgMetricValue(r),
-                              });
-                            })(),
-                          )
-                        }
-                        className="inline-flex items-center justify-center rounded-[6px] bg-[var(--accent)] px-4 py-2 font-display text-[12px] font-semibold text-[var(--accent-on)] transition hover:brightness-110"
-                      >
-                        Run with TrapPlan
-                      </a>
-
                       {r.link ? (
                         <a
                           href={r.link}
@@ -514,31 +448,6 @@ export default function SteamInfluencersPlannerClient({
                     </div>
 
                     <div className="mt-2 flex items-center justify-between gap-3">
-                      <a
-                        href={
-                          "/form?message=" +
-                          encodeURIComponent(
-                            (() => {
-                              const parsed = parseSteamUrl(submittedSteamUrl);
-                              return buildTrapPlanMessage({
-                                steamUrl: submittedSteamUrl,
-                                steamAppId: parsed.appId,
-                                steamKeywords: parsed.keywords,
-                                similarGames: submittedSimilarGames,
-                                platform: platformLabel(r.platform),
-                                channel: r.nick || r.name,
-                                channelUrl: r.link,
-                                metricLabel: avgMetricLabel(r.platform),
-                                metricValue: avgMetricValue(r),
-                              });
-                            })(),
-                          )
-                        }
-                        className="inline-flex items-center justify-center rounded-[6px] bg-[var(--accent)] px-4 py-2 font-display text-[12px] font-semibold text-[var(--accent-on)] transition hover:brightness-110"
-                      >
-                        Run with TrapPlan
-                      </a>
-
                       {r.link ? (
                         <a
                           href={r.link}

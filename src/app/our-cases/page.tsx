@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import Footer from "@/components/sections/Footer";
 import CaseFilterGrid, { type CaseCard } from "@/components/sections/CaseFilterGrid";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import Button from "@/components/ui/Button";
+import SubmitCta from "@/components/partner/SubmitCta";
 import { CASE_STUDIES } from "@/lib/data/cases";
 import { GAME_ART, CASE_ART, artGradient, type GameArt } from "@/lib/data/gameArt";
 import JsonLd from "@/components/seo/JsonLd";
@@ -102,19 +102,7 @@ export default async function OurCasesPage() {
         />
       </section>
 
-      <section className="border-t border-[rgba(244,241,234,0.07)]">
-        <div className="mx-auto max-w-[1240px] px-6 py-[90px] text-center lg:px-8">
-          <h2 className="mb-[18px] font-display text-[42px] font-bold tracking-[-0.025em] text-bone text-balance">
-            {t(locale, "our_cases.ui.next_step_title")}
-          </h2>
-          <p className="mx-auto mb-[34px] max-w-[520px] text-[17px] leading-[1.6] text-secondary">
-            {t(locale, "our_cases.ui.next_step_body")}
-          </p>
-          <Button href={withLocale(locale, "/form")} glow>
-            {t(locale, "cta.request_quote")} ↗
-          </Button>
-        </div>
-      </section>
+      <SubmitCta locale={locale} />
       <Footer />
     </main>
   );

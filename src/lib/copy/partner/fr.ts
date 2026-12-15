@@ -1,0 +1,110 @@
+import type { PartnerCopy } from "./en";
+
+const fr: PartnerCopy = {
+  meta: {
+    title: "TrapPlan | Marketing de lancement contre une part des revenus Steam",
+    description:
+      "Nous payons le marketing de lancement de votre jeu et gérons la campagne avec les créateurs. Vous gardez votre IP. Notre part des revenus Steam passe à 10 % une fois le double de notre mise récupéré.",
+  },
+  nav: { deal: "L'accord", fit: "Ce que nous cherchons" },
+  hero: {
+    line1: "Nous payons le marketing.",
+    line2: "Le jeu reste à vous.",
+    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 15 à 30 % des revenus Steam jusqu'à récupérer le double de notre mise. Ensuite, 10 %.",
+    secondary: "Tester vos chiffres",
+  },
+  deal: {
+    ourShare: "Notre part",
+    youKeep: "Vous gardez",
+    copiesSold: "copies vendues",
+    title: "Combien rapporterait votre jeu ?",
+    price: "Prix du jeu",
+    copies: "Copies vendues",
+    spend: "Notre mise",
+    share: "Notre part de départ",
+    studioTotal: "Vous recevez",
+    partnerTotal: "Nous recevons",
+    drops: "Notre part passe à 10 % après {n} copies.",
+    stays: "Notre part passerait à 10 % après {n} copies.",
+    note: "Une estimation, pas une offre. Les parts s'appliquent à ce que Steam verse. Nous supposons que 20 % des ventes partent en TVA et remboursements, et que Steam prélève 30 % du reste.",
+  },
+  sides: {
+    title: "Qui apporte quoi",
+    us: "Nous apportons",
+    usItems: [
+      ["Le budget", "En général 7 000 à 8 000 $ par jeu, entièrement dépensés en marketing."],
+      ["Les créateurs", "Nous choisissons, briefons et gérons des créateurs YouTube et Twitch qui jouent déjà à votre genre."],
+      ["Le plan de lancement", "Un seul calendrier pour la démo, le Next Fest, les vidéos et le jour de sortie."],
+    ],
+    you: "Vous apportez",
+    youItems: [
+      ["Un jeu presque fini", "Nous ne finançons pas le développement, le build doit donc être bien avancé."],
+      ["Une page Steam en ligne", "C'est là que la campagne envoie les joueurs."],
+      ["Une part des ventes", "Elle vient des revenus Steam. Votre IP reste à vous."],
+    ],
+  },
+  fit: {
+    title: "Les jeux que nous cherchons",
+    intro: "Nous soutenons peu de jeux à la fois. Voici le profil idéal.",
+    rows: [
+      ["Sortie", "Dans 2 à 6 mois"],
+      ["Wishlists", "3 000 à 15 000, avec une page Steam en ligne"],
+      ["Genre", "Coop, horreur, simulation, roguelike ou tout autre genre que les créateurs adorent"],
+      ["Demande des créateurs", "Au moins cinq créateurs l'ont demandé. Nous le vérifions nous-mêmes."],
+      ["Équipe", "Petite, sans éditeur"],
+      ["Build", "Presque terminé, avec une démo ou une place au Next Fest"],
+    ],
+  },
+  steps: {
+    title: "Comment ça marche",
+    items: [
+      ["Envoyez votre page Steam", "Ajoutez la date de sortie et vos wishlists."],
+      ["Nous vérifions la demande", "Nous regardons si des créateurs réclament déjà votre jeu."],
+      ["Nous fixons les conditions", "Un accord court précise le budget, notre part et le moment où elle passe à 10 %."],
+      ["Nous menons la campagne", "Nous la payons et la gérons. Notre part vient des ventes."],
+    ],
+  },
+  track: {
+    title: "Nos campagnes",
+    intro: "Le partage de revenus est nouveau pour nous. Les campagnes avec des créateurs, non. Celles-ci viennent de missions précédentes pour des clients.",
+    views: "vues",
+    creators: "créateurs",
+    players: "nouveaux joueurs",
+    streams: "streams",
+  },
+  faq: {
+    title: "Les questions des studios",
+    items: [
+      ["Êtes-vous un éditeur ?", "Pas au sens habituel. Nous ne versons pas d'avance de développement et ne prenons pas votre IP. Nous payons le marketing, le gérons et partageons les revenus."],
+      ["Et si le jeu ne se vend pas ?", "Nous perdons notre argent. Nous sommes payés uniquement sur les ventes, vous ne nous devez donc pas le budget marketing."],
+      ["De quoi dépend la part ?", "Surtout de notre mise et de l'avancement du jeu. Nous fixons le chiffre avant de commencer."],
+    ],
+  },
+  form: {
+    title: "Envoyez-nous votre jeu",
+    intro: "Votre page Steam nous dit presque tout.",
+    steam: "Page Steam",
+    steamHint: "Collez un lien qui commence par https://store.steampowered.com/app/",
+    name: "Votre nom",
+    studio: "Studio",
+    email: "E-mail",
+    release: "Sortie prévue",
+    wishlists: "Wishlists actuelles",
+    notes: "Autre chose (démo, festivals, vidéos de créateurs)",
+    send: "Envoyer le jeu",
+    sending: "Envoi…",
+    success: "Bien reçu. Nous regarderons votre page Steam et répondrons par e-mail.",
+    error: "L'envoi a échoué. Réessayez ou écrivez à hello@trapplan.com.",
+  },
+  about: {
+    title: "Nous soutenons les jeux que les créateurs veulent jouer",
+    body: [
+      "TrapPlan a commencé comme une équipe de marketing avec des créateurs pour le jeu vidéo. Nous avons mené des campagnes YouTube et Twitch pour des titres Wargaming et Gaijin, dont War Thunder, World of Tanks et Enlisted.",
+      "Ce travail nous montre quels jeux les créateurs réclament, souvent avant que le marché ne les remarque. Beaucoup viennent de petites équipes avec un bon jeu et aucun budget marketing.",
+      "Nous payons donc la campagne et gagnons sur les ventes. Si le jeu marche mal, nous aussi.",
+    ],
+  },
+  footer: "Nous finançons et gérons le marketing de lancement de petits jeux Steam contre une part des revenus.",
+};
+
+export default fr;

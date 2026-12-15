@@ -67,8 +67,7 @@ export default function MobileNav({ navItems, ctaHref, ctaLabel }: MobileNavProp
                 key={item.href}
                 href={item.href}
                 onClick={close}
-                className="border-b border-[rgba(244,241,234,0.07)] py-4 font-display text-[22px] font-semibold no-underline"
-                style={{ color: item.teal ? "#5BD6B0" : "#F4F1EA" }}
+                className="border-b border-[rgba(244,241,234,0.07)] py-4 font-display text-[22px] font-semibold text-bone no-underline"
               >
                 {item.label}
               </Link>

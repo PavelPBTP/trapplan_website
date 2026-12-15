@@ -14,9 +14,6 @@ interface HeaderViewProps {
   navItems: NavItem[];
   ctaHref: string;
   ctaLabel: string;
-  variant: "agency" | "publishing";
-  /** Cream "PUBLISHING" badge next to the logo (publishing variant). */
-  badge?: string;
 }
 
 export default function HeaderView({
@@ -25,12 +22,9 @@ export default function HeaderView({
   navItems,
   ctaHref,
   ctaLabel,
-  variant,
-  badge,
 }: HeaderViewProps) {
   return (
     <header
-      data-accent={variant === "publishing" ? "teal" : undefined}
       className="sticky top-0 z-50 border-b border-[rgba(244,241,234,0.07)] bg-[rgba(12,11,10,0.82)] backdrop-blur-[14px]"
     >
       <nav className="mx-auto flex h-[72px] max-w-[1280px] items-center justify-between gap-6 px-6 lg:px-8">
@@ -45,11 +39,6 @@ export default function HeaderView({
               className="h-[26px] w-auto"
             />
           </span>
-          {badge ? (
-            <span className="inline-flex h-[30px] items-center rounded-[7px] bg-bone px-[13px] font-display text-[13px] font-bold uppercase tracking-[0.14em] text-void">
-              {badge}
-            </span>
-          ) : null}
         </Link>
 
         <div className="flex items-center gap-[22px]">
@@ -58,11 +47,7 @@ export default function HeaderView({
               <Link
                 key={item.href}
                 href={item.href}
-                className={
-                  item.teal
-                    ? "text-[#5BD6B0] no-underline transition hover:brightness-110"
-                    : "text-secondary no-underline transition-colors hover:text-bone"
-                }
+                className="text-secondary no-underline transition-colors hover:text-bone"
               >
                 {item.label}
               </Link>

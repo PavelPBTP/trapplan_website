@@ -4,7 +4,7 @@ import Link from "next/link";
 import Footer from "@/components/sections/Footer";
 import ArtTile from "@/components/ui/ArtTile";
 import CountUp from "@/components/ui/CountUp";
-import Button from "@/components/ui/Button";
+import SubmitCta from "@/components/partner/SubmitCta";
 import Reveal from "@/components/ui/Reveal";
 import { stagger } from "@/lib/stagger";
 import { CASE_STUDIES } from "@/lib/data/cases";
@@ -96,7 +96,6 @@ export default async function StudiosCasesPage({
 
   const art: GameArt = GAME_ART[CASE_ART[c.slug]];
   const sections = c.body ?? [];
-  const formHref = withLocale(locale, "/form");
 
   return (
     <main>
@@ -177,9 +176,6 @@ export default async function StudiosCasesPage({
                 {t(locale, "studios_cases.ui.note_body")}
               </div>
             </div>
-            <Button href={formHref} glow className="mt-6 w-full">
-              {t(locale, "studios_cases.ui.work_with_us")} ↗
-            </Button>
           </aside>
         </div>
       </section>
@@ -233,20 +229,7 @@ export default async function StudiosCasesPage({
         </div>
       </section>
 
-      {/* CTA */}
-      <section className="border-t border-[rgba(244,241,234,0.07)]">
-        <div className="mx-auto max-w-[1240px] px-6 py-[90px] text-center lg:px-8">
-          <h2 className="mb-[18px] font-display text-[42px] font-bold tracking-[-0.025em] text-bone text-balance">
-            {t(locale, "studios_cases.ui.next_step_title")}
-          </h2>
-          <p className="mx-auto mb-[34px] max-w-[520px] text-[17px] leading-[1.6] text-secondary">
-            {t(locale, "studios_cases.ui.next_step_body")}
-          </p>
-          <Button href={formHref} glow>
-            {t(locale, "studios_cases.ui.contact_us")} ↗
-          </Button>
-        </div>
-      </section>
+      <SubmitCta locale={locale} />
       <Footer />
     </main>
   );

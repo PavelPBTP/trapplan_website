@@ -2,7 +2,7 @@ import Link from "next/link";
 import type { ReactNode } from "react";
 import Footer from "@/components/sections/Footer";
 import { Eyebrow } from "@/components/ui/Eyebrow";
-import Button from "@/components/ui/Button";
+import SubmitCta from "@/components/partner/SubmitCta";
 import { withLocale, type Locale } from "@/lib/i18n.shared";
 import { t, type CopyKey } from "@/lib/copy";
 
@@ -73,20 +73,7 @@ export default function ToolShell({ locale, activeHref, title, lede, children }:
       {/* Widget */}
       {children}
 
-      {/* CTA */}
-      <section className="border-t border-[rgba(244,241,234,0.07)]">
-        <div className="mx-auto max-w-[1240px] px-6 py-20 text-center lg:px-8">
-          <h2 className="mb-4 font-display text-[38px] font-bold tracking-[-0.025em] text-bone text-balance">
-            {t(locale, "tools.cta.title")}
-          </h2>
-          <p className="mx-auto mb-8 max-w-[520px] text-[17px] leading-[1.6] text-secondary">
-            {t(locale, "tools.cta.body")}
-          </p>
-          <Button href={withLocale(locale, "/form")} glow>
-            {t(locale, "cta.request_quote")} ↗
-          </Button>
-        </div>
-      </section>
+      <SubmitCta locale={locale} />
       <Footer />
     </main>
   );
