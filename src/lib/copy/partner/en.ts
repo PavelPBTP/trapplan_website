@@ -8,7 +8,7 @@ const en = {
   hero: {
     line1: "We pay for the marketing.",
     line2: "You keep the game.",
-    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 25% of what stores pay out for the game, its DLC and its sequels until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
+    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 25% of what stores pay out for the game, its DLC and any sequel we market until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
     secondary: "Try your numbers",
   },
   deal: {
@@ -37,7 +37,7 @@ const en = {
     youItems: [
       ["A nearly finished game", "We don't fund development, so the build has to be close."],
       ["A live Steam page", "That's where the campaign sends people."],
-      ["A share of sales", "It comes out of what stores pay for the game, its DLC and its sequels. Your IP stays with you."],
+      ["A share of sales", "It comes out of what stores pay for the game, its DLC and any sequel we market. Your IP stays with you."],
     ],
   },
   fit: {
@@ -102,7 +102,7 @@ const en = {
       ["What we pay for", "Creators, ads and other launch marketing, usually $7,000–8,000 per game. You approve the budget and the plan before you sign."],
       ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
       ["Our share", "25% of what stores pay out until we've earned back twice our spend. After that, 10% for as long as the game sells."],
-      ["What it covers", "The game on every store and platform, including consoles, plus its DLC and sequels. We help market those too, with a separate plan and budget for each."],
+      ["What it covers", "The game on every store and platform, including consoles, plus its DLC. Sequels count only if we market them. Each DLC or sequel campaign gets its own plan and budget."],
       ["Publisher on Steam", "You list TrapPlan as the publisher on the game's Steam page. You can't remove us while our share applies."],
       ["Reports", "You see every invoice. You send us monthly sales reports from Steam and every other store, and we work out the share from those."],
       ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],

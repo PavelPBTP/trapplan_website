@@ -10,7 +10,7 @@ const de: PartnerCopy = {
   hero: {
     line1: "Wir zahlen das Marketing.",
     line2: "Das Spiel bleibt deins.",
-    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 25 % von dem, was Stores für das Spiel, seine DLCs und Nachfolger auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
+    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 25 % von dem, was Stores für das Spiel, seine DLCs und von uns beworbene Nachfolger auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
     secondary: "Eigene Zahlen testen",
   },
   deal: {
@@ -39,7 +39,7 @@ const de: PartnerCopy = {
     youItems: [
       ["Ein fast fertiges Spiel", "Wir finanzieren keine Entwicklung, der Build muss also weit sein."],
       ["Eine aktive Steam-Seite", "Dorthin schickt die Kampagne die Leute."],
-      ["Einen Anteil am Umsatz", "Er kommt aus dem, was Stores für das Spiel, seine DLCs und Nachfolger auszahlen. Deine IP bleibt bei dir."],
+      ["Einen Anteil am Umsatz", "Er kommt aus dem, was Stores für das Spiel, seine DLCs und von uns beworbene Nachfolger auszahlen. Deine IP bleibt bei dir."],
     ],
   },
   fit: {
@@ -104,7 +104,7 @@ const de: PartnerCopy = {
       ["Was wir bezahlen", "Creator, Werbung und anderes Launch-Marketing, meist 7.000–8.000 $ pro Spiel. Du gibst Budget und Plan frei, bevor du unterschreibst."],
       ["Änderungen am Plan", "Wir überziehen das Budget nicht und nehmen keinen Kanal dazu ohne dein schriftliches Okay."],
       ["Unser Anteil", "25 % von dem, was die Stores auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft."],
-      ["Was er umfasst", "Das Spiel in allen Stores und auf allen Plattformen, auch Konsolen, dazu DLCs und Nachfolger. Auch dabei helfen wir mit Marketing, jeweils mit eigenem Plan und Budget."],
+      ["Was er umfasst", "Das Spiel in allen Stores und auf allen Plattformen, auch Konsolen, dazu seine DLCs. Nachfolger zählen nur, wenn wir sie bewerben. Jede Kampagne für einen DLC oder Nachfolger bekommt einen eigenen Plan und ein eigenes Budget."],
       ["Publisher auf Steam", "Du trägst TrapPlan auf der Steam-Seite des Spiels als Publisher ein. Solange unser Anteil gilt, darfst du uns nicht entfernen."],
       ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns jeden Monat die Verkaufsberichte von Steam und allen anderen Stores, und danach berechnen wir den Anteil."],
       ["Wenn sich der Release verschiebt", "Wir pausieren die Ausgaben und vereinbaren einen neuen Plan. Der Anteil bleibt gleich."],

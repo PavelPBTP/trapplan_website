@@ -10,7 +10,7 @@ const it: PartnerCopy = {
   hero: {
     line1: "Noi paghiamo il marketing.",
     line2: "Il gioco resta tuo.",
-    lede: "TrapPlan finanzia e gestisce campagne di lancio per piccoli giochi Steam. Prendiamo il 25% di ciò che gli store versano per il gioco, i DLC e i sequel finché non recuperiamo il doppio della spesa. Poi il 10%, finché il gioco vende.",
+    lede: "TrapPlan finanzia e gestisce campagne di lancio per piccoli giochi Steam. Prendiamo il 25% di ciò che gli store versano per il gioco, i DLC e i sequel che promuoviamo noi finché non recuperiamo il doppio della spesa. Poi il 10%, finché il gioco vende.",
     secondary: "Prova i tuoi numeri",
   },
   deal: {
@@ -39,7 +39,7 @@ const it: PartnerCopy = {
     youItems: [
       ["Un gioco quasi finito", "Non finanziamo lo sviluppo, quindi la build deve essere a buon punto."],
       ["Una pagina Steam attiva", "È lì che la campagna porta le persone."],
-      ["Una quota delle vendite", "Viene da ciò che gli store versano per il gioco, i DLC e i sequel. La tua IP resta tua."],
+      ["Una quota delle vendite", "Viene da ciò che gli store versano per il gioco, i DLC e i sequel che promuoviamo noi. La tua IP resta tua."],
     ],
   },
   fit: {
@@ -104,7 +104,7 @@ const it: PartnerCopy = {
       ["Cosa paghiamo", "Creator, annunci e altro marketing di lancio, di solito 7.000–8.000 $ per gioco. Approvi budget e piano prima di firmare."],
       ["Modifiche al piano", "Non superiamo il budget e non aggiungiamo canali senza il tuo ok scritto."],
       ["La nostra quota", "Il 25% di ciò che gli store versano finché non recuperiamo il doppio della spesa. Poi il 10%, finché il gioco vende."],
-      ["Cosa copre", "Il gioco su tutti gli store e le piattaforme, console comprese, più DLC e sequel. Aiutiamo anche con il loro marketing, con un piano e un budget separati per ciascuno."],
+      ["Cosa copre", "Il gioco su tutti gli store e le piattaforme, console comprese, più i DLC. I sequel contano solo se li promuoviamo noi. Ogni campagna per un DLC o un sequel ha un piano e un budget propri."],
       ["Publisher su Steam", "Indichi TrapPlan come publisher nella pagina Steam del gioco. Non puoi rimuoverci finché vale la nostra quota."],
       ["Rendiconti", "Vedi ogni fattura. Tu ci mandi ogni mese i report delle vendite di Steam e degli altri store, e da lì calcoliamo la quota."],
       ["Se l'uscita slitta", "Mettiamo in pausa la spesa e concordiamo un nuovo piano. La quota non cambia."],

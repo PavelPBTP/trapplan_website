@@ -10,7 +10,7 @@ const fr: PartnerCopy = {
   hero: {
     line1: "Nous payons le marketing.",
     line2: "Le jeu reste à vous.",
-    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 25 % de ce que les boutiques versent pour le jeu, ses DLC et ses suites jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend.",
+    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 25 % de ce que les boutiques versent pour le jeu, ses DLC et les suites dont nous faisons le marketing jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend.",
     secondary: "Tester vos chiffres",
   },
   deal: {
@@ -39,7 +39,7 @@ const fr: PartnerCopy = {
     youItems: [
       ["Un jeu presque fini", "Nous ne finançons pas le développement, le build doit donc être bien avancé."],
       ["Une page Steam en ligne", "C'est là que la campagne envoie les joueurs."],
-      ["Une part des ventes", "Elle vient de ce que les boutiques versent pour le jeu, ses DLC et ses suites. Votre IP reste à vous."],
+      ["Une part des ventes", "Elle vient de ce que les boutiques versent pour le jeu, ses DLC et les suites dont nous faisons le marketing. Votre IP reste à vous."],
     ],
   },
   fit: {
@@ -104,7 +104,7 @@ const fr: PartnerCopy = {
       ["Ce que nous payons", "Créateurs, publicité et autre marketing de lancement, en général 7 000 à 8 000 $ par jeu. Vous validez le budget et le plan avant de signer."],
       ["Changements de plan", "Nous ne dépassons pas le budget et n'ajoutons pas de canal sans votre accord écrit."],
       ["Notre part", "25 % de ce que les boutiques versent jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend."],
-      ["Ce qu'elle couvre", "Le jeu sur toutes les boutiques et plateformes, consoles comprises, ainsi que ses DLC et ses suites. Nous aidons aussi à leur marketing, avec un plan et un budget séparés pour chacun."],
+      ["Ce qu'elle couvre", "Le jeu sur toutes les boutiques et plateformes, consoles comprises, ainsi que ses DLC. Les suites ne comptent que si nous en faisons le marketing. Chaque campagne pour un DLC ou une suite a son propre plan et son propre budget."],
       ["Éditeur sur Steam", "Vous indiquez TrapPlan comme éditeur sur la page Steam du jeu. Vous ne pouvez pas nous retirer tant que notre part s'applique."],
       ["Suivi", "Vous voyez chaque facture. Vous nous envoyez chaque mois les rapports de ventes de Steam et des autres boutiques, qui servent à calculer notre part."],
       ["Si la sortie est repoussée", "Nous suspendons les dépenses et convenons d'un nouveau plan. La part ne change pas."],
