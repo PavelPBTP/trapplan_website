@@ -10,7 +10,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 5,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -95,10 +95,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Block out the two hours after you post to do nothing but reply. Thank people, answer the hard questions honestly, and link the Steam page conversationally when someone asks where to follow. The thread you nurture for two hours outperforms the one you abandon by a wide margin."
       },
-      {
-        "type": "p",
-        "text": "If you'd rather not navigate karma thresholds, automod rules, and timing windows while also shipping a game, that's exactly the kind of work our Reddit Launch Support is built to carry — so you can keep your runway pointed at the launch window that actually banks wishlists."
-      }
     ]
   },
   {
@@ -109,7 +105,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -192,7 +188,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Keep the three or four subs that pass this test and build your launch cadence around them. If you'd rather hand the vetting, posting, and timing to people who do it weekly, our Reddit Launch Support can run the campaign for you—and if you want to sanity-check how many wishlists that traffic needs to translate into a strong launch, the Steam Wishlist Calculator is a good next stop."
+        "text": "Keep the three or four subs that pass this test and build your launch cadence around them. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -204,7 +200,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -288,7 +284,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Promoting on Reddit without getting banned comes down to patience: a trusted account, real participation, and posts that earn their place. If you'd rather not learn those rules the hard way across a launch window, our Reddit Launch Support handles the account warming, subreddit targeting, and posting cadence for you — and pairing it with our Steam Wishlist Calculator gives you a realistic read on what that traffic should turn into."
+        "text": "Promoting on Reddit without getting banned comes down to patience: a trusted account, real participation, and posts that earn their place. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -300,7 +296,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -384,7 +380,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you set the account up early, behave like a member of the community, and treat self-promotion as the exception rather than the purpose, Reddit becomes one of the highest-intent traffic sources an indie can get. When you're ready to plan the launch beats around it, our Reddit Launch Support work is a good next read to see how the pieces fit together."
+        "text": "If you set the account up early, behave like a member of the community, and treat self-promotion as the exception rather than the purpose, Reddit becomes one of the highest-intent traffic sources an indie can get."
       }
     ]
   },
@@ -396,7 +392,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -487,7 +483,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start with one post, write the title as a real sentence a curious person would say, and check whether the wishlists followed the upvotes. If you'd rather have that dialed in across a launch window, our Reddit Launch Support team does exactly this kind of work — but even one carefully written post will teach you more than ten rushed ones."
+        "text": "Start with one post, write the title as a real sentence a curious person would say, and check whether the wishlists followed the upvotes."
       }
     ]
   },
@@ -499,7 +495,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 5,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -590,7 +586,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "When you are ready, treat the AMA as one beat inside a wider plan rather than a standalone stunt — it works best layered with consistent commenting and well-timed posts around your beats. If you want a second set of hands sizing the opportunity, the Steam Wishlist Calculator can help you model what a traffic spike is worth, and our Reddit Launch Support exists for exactly this kind of campaign when you would rather run it with people who have done it before."
+        "text": "When you are ready, treat the AMA as one beat inside a wider plan rather than a standalone stunt — it works best layered with consistent commenting and well-timed posts around your beats. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -602,7 +598,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -681,7 +677,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather not run this relay yourself, our Reddit Launch Support team handles the organic groundwork and the paid timing as one motion, so your wishlists peak when Steam is actually watching. Either way, get your Steam page launch-ready first — that's the lever every other tactic pulls against."
+        "text": "Either way, get your Steam page launch-ready first — that's the lever every other tactic pulls against."
       }
     ]
   },
@@ -693,7 +689,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -772,7 +768,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather not hand-tune all of this around a launch you're already stretched thin for, our Reddit Launch Support team builds and runs this kind of cadence with studios — but even doing it yourself, the principle holds: space your posts, keep the account healthy, and let the rhythm do the work. Start by mapping your six weeks today."
+        "text": "Start by mapping your six weeks today."
       }
     ]
   },
@@ -784,7 +780,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -872,7 +868,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather have this instrumented and read for you across a full campaign, our Reddit Launch Support service handles the tagging, posting, and weekly attribution reporting so you can keep building the game. Either way, set up your UTM scheme before the next post goes live — that's the step you can't add retroactively."
+        "text": "Either way, set up your UTM scheme before the next post goes live — that's the step you can't add retroactively."
       }
     ]
   },
@@ -884,7 +880,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -947,7 +943,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather not manage account warm-up, subreddit rules, and comment cadence yourself, our Reddit Launch Support handles the trust-building groundwork so your team can stay focused on the game. Either way, start commenting before you think you need to — the trust you build quietly now is the only kind that survives a launch."
+        "text": "Either way, start commenting before you think you need to — the trust you build quietly now is the only kind that survives a launch."
       }
     ]
   },
@@ -959,7 +955,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1043,7 +1039,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather not manage the warm-up, vetting, and per-community framing yourself, our Reddit Launch Support team does exactly this groundwork before a launch. Either way, start by listing the five subreddits where your ideal player already hangs out — that list is worth more than any front-page dream."
+        "text": "Either way, start by listing the five subreddits where your ideal player already hangs out — that list is worth more than any front-page dream."
       }
     ]
   },
@@ -1055,7 +1051,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1150,7 +1146,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of these mistakes require talent to avoid — just patience and a bit of process. If you'd rather not learn the filters the hard way during your actual launch window, our Reddit Launch Support work exists to handle exactly this. Either way, fix the page, build the account, and show up in the comments — that alone puts you ahead of most of the indie devs posting today."
+        "text": "None of these mistakes require talent to avoid — just patience and a bit of process. Either way, fix the page, build the account, and show up in the comments — that alone puts you ahead of most of the indie devs posting today."
       }
     ]
   },
@@ -1162,7 +1158,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1225,7 +1221,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you are staring at a blank document before your first announcement, start small and concrete: one strong hook, one tidy page, one honest release. When you want a structured way to pull the pieces together, our PR Starter Pack walks through the whole sequence so your next send actually gets opened."
+        "text": "If you are staring at a blank document before your first announcement, start small and concrete: one strong hook, one tidy page, one honest release."
       }
     ]
   },
@@ -1237,7 +1233,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1319,7 +1315,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Once your list is qualified and tiered, the next move is the pitch itself and a clean set of assets — a tight press kit, a polished Steam page, and a clear hook tied to wishlists. If you'd rather start from a proven framework than from a blank spreadsheet, our PR Starter Pack lays out the list, the assets, and the outreach cadence in one place."
+        "text": "Once your list is qualified and tiered, the next move is the pitch itself and a clean set of assets — a tight press kit, a polished Steam page, and a clear hook tied to wishlists."
       }
     ]
   },
@@ -1331,7 +1327,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1397,10 +1393,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
           "Stop re-pitching anyone who's gone silent twice"
         ]
       },
-      {
-        "type": "p",
-        "text": "If you'd rather not build all of this from scratch, our PR Starter Pack lays out the pitch templates, list structure, and timing we use when we run these campaigns for studios—so you can borrow the system instead of learning it the hard way."
-      }
     ]
   },
   {
@@ -1411,7 +1403,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1489,7 +1481,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're sizing up your first launch and want a sane sequence — assets, outreach list, embargo timing, and key delivery — our PR Starter Pack lays it out in the order that actually works for a Steam release. No pressure; it's there when you're ready to plan the run."
+        "text": "No pressure; it's there when you're ready to plan the run."
       }
     ]
   },
@@ -1501,7 +1493,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1563,10 +1555,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
           "A simple tracking sheet so you know who you contacted and who responded"
         ]
       },
-      {
-        "type": "p",
-        "text": "If you'd rather not build all of that from zero, our PR Starter Pack covers the assets and outreach groundwork that make a Next Fest push land. Whenever you're ready to map your demo week, we're happy to talk it through, no pressure to commit."
-      }
     ]
   },
   {
@@ -1577,7 +1565,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1668,7 +1656,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather not build all this from scratch — the inventory, the tracking, the timing — a structured PR Starter Pack gives you the templates and the send schedule so your keys land with people who'll actually open them. Whenever you're ready, that's a sensible next step."
+        "text": "Whenever you're ready, that's a sensible next step."
       }
     ]
   },
@@ -1680,7 +1668,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1771,7 +1759,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Follow-ups are a small, learnable craft, and most of it comes down to timing, a real reason to email, and knowing when to stop. If you'd rather start from a structured template than build the whole sequence yourself, our PR Starter Pack lays out the pitch-and-follow-up flow alongside the assets that make journalists say yes — a calmer way to turn those pitches into wishlists."
+        "text": "Follow-ups are a small, learnable craft, and most of it comes down to timing, a real reason to email, and knowing when to stop."
       }
     ]
   },
@@ -1783,7 +1771,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1841,7 +1829,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Most indie studios don't have to choose one channel — they have to choose an order. Spend your earliest effort on PR groundwork while it's cheap: a clean press kit, a tight pitch, a short list of outlets that genuinely cover your genre. Build that with something like a PR Starter Pack so the assets exist before you need them. Then reserve cash for a small, sharp burst of influencer placements timed to a moment that matters — a demo, a Next Fest, a launch."
+        "text": "Most indie studios don't have to choose one channel — they have to choose an order. Spend your earliest effort on PR groundwork while it's cheap: a clean press kit, a tight pitch, a short list of outlets that genuinely cover your genre. Then reserve cash for a small, sharp burst of influencer placements timed to a moment that matters — a demo, a Next Fest, a launch."
       },
       {
         "type": "ul",
@@ -1862,7 +1850,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're not sure which lever to pull first for your specific game, the fastest way to find out is to run one small, tagged test of each and let your own wishlist data settle the argument. When you want a second pair of eyes on that plan, we're happy to look at where your game actually is and tell you honestly which channel to lead with."
+        "text": "If you're not sure which lever to pull first for your specific game, the fastest way to find out is to run one small, tagged test of each and let your own wishlist data settle the argument."
       }
     ]
   },
@@ -1874,7 +1862,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -1937,7 +1925,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a head start without building the whole machine yourself, our PR Starter Pack lays out the assets, timeline, and outreach groundwork for a launch like yours. Map your dates first, then decide how much you want to run in-house and where a hand would help."
+        "text": "Map your dates first, then decide how much you want to run in-house and where a hand would help."
       }
     ]
   },
@@ -1949,7 +1937,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2006,10 +1994,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Review it after each campaign phase, not at the very end. If your demo announcement got picked up by general news sites but barely moved wishlists, that's a signal to shift toward genre-specific outlets and creators before your launch beat. Measurement is only useful if it changes what you do next, so treat every report as feedback on your targeting."
       },
-      {
-        "type": "p",
-        "text": "If you're setting this up for the first time and want a clean structure to start from, our PR Starter Pack lays out the tracking and outreach foundations so your next coverage push has numbers behind it, not just hope."
-      }
     ]
   },
   {
@@ -2020,7 +2004,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2124,7 +2108,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather start from a structured checklist than a blank page, our PR Starter Pack lays out the angle, list, and outreach steps in the order we run them ourselves. Take what's useful and pitch your next ten writers this week."
+        "text": "Take what's useful and pitch your next ten writers this week."
       }
     ]
   },
@@ -2136,7 +2120,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2222,7 +2206,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather have a second set of hands the first time you go through this — drafting responses, triaging the feed, deciding what's worth answering — that's exactly the kind of thing a PR Starter Pack covers. Either way, the goal is the same: a calmer launch, a healthier store page, and a community that trusts you handled it like a grown-up."
+        "text": "Either way, the goal is the same: a calmer launch, a healthier store page, and a community that trusts you handled it like a grown-up."
       }
     ]
   },
@@ -2234,7 +2218,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2285,7 +2269,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The natural moments are the honest ones: when you ship a demo, when you reveal a release date, when a playtest weekend wraps. \"Loved the demo? Wishlisting tells Steam to show it to more players like you\" converts because it's true and it explains the mechanism. You can amplify these same beats off-platform too — coordinated pushes on Reddit, for instance, pair well with Discord momentum, which is where something like Reddit Launch Support fits into a broader plan."
+        "text": "The natural moments are the honest ones: when you ship a demo, when you reveal a release date, when a playtest weekend wraps. \"Loved the demo? Wishlisting tells Steam to show it to more players like you\" converts because it's true and it explains the mechanism."
       },
       {
         "type": "p",
@@ -2302,7 +2286,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this requires a big budget — it requires showing up consistently for months, which is harder than it sounds when you're also shipping a game. If you'd rather keep your head down on development while someone handles the community rhythm, demo beats, and wishlist conversion, that's exactly the kind of work we do alongside studios. Either way, start small, stay present, and let the community grow at the pace of your game."
+        "text": "None of this requires a big budget — it requires showing up consistently for months, which is harder than it sounds when you're also shipping a game. Either way, start small, stay present, and let the community grow at the pace of your game."
       }
     ]
   },
@@ -2314,7 +2298,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2388,10 +2372,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "text": "Reddit punishes drive-by self-promotion and rewards developers who show up for months. It's also where some of the most engaged pre-launch communities form, because the discussion format keeps people coming back. The mistake studios make is posting once, getting downvoted for reading as an ad, and concluding 'Reddit doesn't work.' It works — it just demands an account with history and posts that lead with the game, not the pitch."
       },
       {
-        "type": "p",
-        "text": "If you don't have the bandwidth to build that presence credibly, this is exactly the kind of thing structured Reddit Launch Support is built for — establishing trust in the right subreddits before you ever need them to carry a launch."
-      },
-      {
         "type": "h2",
         "text": "Measure The Right Things Early"
       },
@@ -2410,7 +2390,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this needs to happen all at once. Pick one platform, start capturing your dev process this week, and point everything at your store page. If you'd rather have a partner handle the playbook while you keep shipping, that's a conversation worth having before your launch window — not after it."
+        "text": "None of this needs to happen all at once. Pick one platform, start capturing your dev process this week, and point everything at your store page."
       }
     ]
   },
@@ -2422,7 +2402,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2481,7 +2461,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Your Discord is the engine room, but it's a closed garden — wishlists come from pushing the event somewhere with discovery. Reddit is the highest-leverage public channel for most indie genres because event posts (votes, challenges, reveals) are exactly what subreddits reward, and the traffic lands warm. If your team doesn't have the time or standing to run those threads well, Reddit Launch Support exists for exactly this. Wherever the event lives, every announcement should end on the same call to action: the link to your Steam page."
+        "text": "Your Discord is the engine room, but it's a closed garden — wishlists come from pushing the event somewhere with discovery. Reddit is the highest-leverage public channel for most indie genres because event posts (votes, challenges, reveals) are exactly what subreddits reward, and the traffic lands warm. Wherever the event lives, every announcement should end on the same call to action: the link to your Steam page."
       },
       {
         "type": "h2",
@@ -2505,7 +2485,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2600,7 +2580,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this requires a big team — it requires showing up consistently and deciding in advance how you'll react under pressure. If you'd rather have experienced hands set up the structure and absorb the launch-week chaos with you, our Reddit Launch Support and community work might be a good next conversation whenever you're ready."
+        "text": "None of this requires a big team — it requires showing up consistently and deciding in advance how you'll react under pressure."
       }
     ]
   },
@@ -2612,7 +2592,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2690,11 +2670,11 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Don't astroturf — it's transparent and it backfires. Instead, lower the barrier: tell your community when a relevant subreddit thread is live, make it easy to leave a Steam review at the right moment, and celebrate the players who post organically so others follow. If you want help building those external footholds without it reading as spam, structured Reddit Launch Support exists precisely to convert genuine enthusiasm into discovery and wishlists."
+        "text": "Don't astroturf — it's transparent and it backfires. Instead, lower the barrier: tell your community when a relevant subreddit thread is live, make it easy to leave a Steam review at the right moment, and celebrate the players who post organically so others follow."
       },
       {
         "type": "p",
-        "text": "Pick one of these to tighten this week — your one-liner, your screenshot moment, or your reply discipline. Advocacy compounds slowly, then suddenly, and the studios that win it simply started treating their first hundred players like the most important people in the room. When you're ready to scale it, that's a conversation we're always up for."
+        "text": "Pick one of these to tighten this week — your one-liner, your screenshot moment, or your reply discipline. Advocacy compounds slowly, then suddenly, and the studios that win it simply started treating their first hundred players like the most important people in the room."
       }
     ]
   },
@@ -2706,7 +2686,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2764,7 +2744,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Don't drag players to a new platform to give feedback—meet them where they already debate your genre. For a lot of indie titles that's a specific subreddit, and getting authentic traction there is its own craft; this is exactly the kind of work Reddit Launch Support is built for, because feedback gathered on hostile or skeptical turf is more honest than anything from your home Discord."
+        "text": "Don't drag players to a new platform to give feedback—meet them where they already debate your genre."
       },
       {
         "type": "p",
@@ -2792,7 +2772,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start with one question this week, one channel, and one public reply. If you'd like a second set of eyes on where your community energy is actually converting—and where it's leaking—that's the kind of thing we're always happy to dig into with a studio."
+        "text": "Start with one question this week, one channel, and one public reply."
       }
     ]
   },
@@ -2804,7 +2784,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2880,11 +2860,11 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Neither platform creates demand from nothing — they convert and hold attention you've already won. If your Discord is quiet and your Hub feels empty, the bottleneck is usually upstream reach, not your posting cadence. That is the moment to drive traffic from places people actually discover new games, then let your community channels catch and keep it. For many indies the highest-leverage source is a focused push through Reddit Launch Support, which sends genuinely interested players toward your Steam page where they can add wishlists and find both your Hub and your Discord."
+        "text": "Neither platform creates demand from nothing — they convert and hold attention you've already won. If your Discord is quiet and your Hub feels empty, the bottleneck is usually upstream reach, not your posting cadence. That is the moment to drive traffic from places people actually discover new games, then let your community channels catch and keep it."
       },
       {
         "type": "p",
-        "text": "If you're weighing where to put your limited hours, start by feeding the Hub for discovery and running a lean, human Discord for the people who already care — and revisit the balance after launch. If you'd like a second pair of eyes on which channel deserves your attention first for your specific game, we're always happy to talk it through."
+        "text": "If you're weighing where to put your limited hours, start by feeding the Hub for discovery and running a lean, human Discord for the people who already care — and revisit the balance after launch."
       }
     ]
   },
@@ -2896,7 +2876,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -2974,7 +2954,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A community that only talks to itself slowly shrinks. Steady, low-key visibility on the platforms where your players already gather keeps fresh faces walking in. Posting your milestones, fan art, and patch highlights into the right subreddits — the kind of ongoing presence our Reddit Launch Support is built around — refills the top of the funnel so your core members aren't talking into an emptying room."
+        "text": "A community that only talks to itself slowly shrinks. Steady, low-key visibility on the platforms where your players already gather keeps fresh faces walking in."
       },
       {
         "type": "p",
@@ -2994,7 +2974,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd like a second pair of eyes on your post-launch cadence — what to schedule, where to post, and how to turn updates into re-engagement moments — that's the kind of plan we help studios put together. Start by writing down your three retention numbers this week and watching where they drift."
+        "text": "Start by writing down your three retention numbers this week and watching where they drift."
       }
     ]
   },
@@ -3006,7 +2986,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3072,10 +3052,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "When in doubt, weight trust over reach. The creator your target player already believes is worth more than the one with a bigger banner."
       },
-      {
-        "type": "p",
-        "text": "If you'd rather not build the shortlist from scratch, that's exactly the part we handle every day — matching games to creators who actually convert. When you're ready to pressure-test your list against real campaign data, we're happy to take a look."
-      }
     ]
   },
   {
@@ -3086,7 +3062,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3168,7 +3144,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're sketching out a creator plan for an upcoming launch and want a second opinion on the Twitch-to-YouTube split for your specific genre, that's exactly the kind of thing we're happy to talk through. No pitch required, just bring your Steam page."
+        "text": "No pitch required, just bring your Steam page."
       }
     ]
   },
@@ -3180,7 +3156,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3265,7 +3241,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start with your next campaign's brief and cut it in half — most of what slows creators down is the stuff you can delete. If you'd like a second pair of eyes on a brief before it goes out, that's the kind of thing we do every week with studios; reach out whenever it's useful."
+        "text": "Start with your next campaign's brief and cut it in half — most of what slows creators down is the stuff you can delete."
       }
     ]
   },
@@ -3277,7 +3253,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3370,7 +3346,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start by line-item pricing your next campaign and setting a walk-away number for each creator before you reach out. If you'd like a second pair of eyes on those numbers, we're happy to sanity-check them against what we've seen actually convert for games like yours."
+        "text": "Start by line-item pricing your next campaign and setting a walk-away number for each creator before you reach out."
       }
     ]
   },
@@ -3382,7 +3358,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3466,7 +3442,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're staring at a fixed budget and unsure where to start, default to micro first, measure what converts, and only then decide whether a macro amplifier earns its keep. When you want a second pair of eyes on the split for your specific game and genre, we're happy to look at the numbers with you."
+        "text": "If you're staring at a fixed budget and unsure where to start, default to micro first, measure what converts, and only then decide whether a macro amplifier earns its keep."
       }
     ]
   },
@@ -3478,7 +3454,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3565,10 +3541,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Keep a simple running ledger across campaigns so cost per wishlist becomes a trendline, not a one-off. Over time you'll know which genres, formats, and creator tiers reliably clear your benchmark, and a lightweight Influencer Micro Campaign becomes the cheap, repeatable way to test new creators before committing real budget to them."
       },
-      {
-        "type": "p",
-        "text": "If you'd rather pressure-test your numbers with someone who has run these reads across dozens of Steam launches, we're happy to look at your last campaign's data and tell you honestly what it's telling you."
-      }
     ]
   },
   {
@@ -3579,7 +3551,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3646,7 +3618,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're setting up your first proper creator push and want a second set of eyes on the key tracking and rights tiers before you send anything, that's exactly the kind of thing we untangle with studios every week. No pressure, just a sane checklist before the keys go out."
+        "text": "No pressure, just a sane checklist before the keys go out."
       }
     ]
   },
@@ -3658,7 +3630,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3757,7 +3729,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 5,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3840,7 +3812,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're mapping out your next campaign window, start by locking the Steam beat you'll anchor to and the wishlist number you're trying to move — everything else, from roster to CTA, falls out of those two decisions. When you want a second set of eyes on the plan, we're happy to look at it with you."
+        "text": "If you're mapping out your next campaign window, start by locking the Steam beat you'll anchor to and the wishlist number you're trying to move — everything else, from roster to CTA, falls out of those two decisions."
       }
     ]
   },
@@ -3852,7 +3824,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Influencers",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -3943,7 +3915,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're planning your next creator push, start by mapping your beats and setting a realistic wishlist target, then build the creator list to match. When you want a second set of eyes on the plan, we're happy to walk through it with you."
+        "text": "If you're planning your next creator push, start by mapping your beats and setting a realistic wishlist target, then build the creator list to match."
       }
     ]
   },
@@ -3955,7 +3927,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4017,7 +3989,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Saying no is a legitimate strategy. If your game is pre-traction with thin wishlists, your money is better spent proving the game converts in English first — through community, festivals, or a focused Paid Ads Setup — than spreading a tiny budget across half-finished translations. Localization multiplies demand; it doesn't create it. Multiplying zero is still zero."
+        "text": "Saying no is a legitimate strategy. Localization multiplies demand; it doesn't create it. Multiplying zero is still zero."
       },
       {
         "type": "p",
@@ -4038,7 +4010,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're still unsure where your demand actually sits, start by reading the data you already have — a quick pass through a Steam Wishlist Calculator and your regional wishlist split usually points to the one or two languages worth funding first. From there the decision mostly makes itself, and we're happy to sanity-check your numbers whenever you want a second set of eyes."
+        "text": "If you're still unsure where your demand actually sits, start by reading the data you already have — a quick pass through a Steam Wishlist Calculator and your regional wishlist split usually points to the one or two languages worth funding first."
       }
     ]
   },
@@ -4050,7 +4022,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4138,7 +4110,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a second set of eyes on your wishlist map before committing budget, the Steam Wishlist Calculator is a quick way to sanity-check the regional numbers — and we are always happy to look at your specific breakdown and help you draw the line between tier one and tier two."
+        "text": "The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -4150,7 +4122,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4213,7 +4185,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're already running Paid Ads Setup into a market, the localized store page isn't optional polish; it's the difference between a wasted click and a wishlist. Sequence it so the page is translated before the spend starts."
+        "text": "Sequence it so the page is translated before the spend starts."
       },
       {
         "type": "h2",
@@ -4234,7 +4206,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: pull your traffic-by-region data, pick your top few languages, and get the short description and About hook professionally done first. If you'd like a second set of eyes on which markets are worth the spend and how to sequence it against your launch beats, we're happy to take a look."
+        "text": "Start small: pull your traffic-by-region data, pick your top few languages, and get the short description and About hook professionally done first."
       }
     ]
   },
@@ -4246,7 +4218,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4297,7 +4269,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A newly localized page proves nothing without visitors. The cleanest way to validate a language is to send a controlled burst of regional traffic at it and measure the wishlist response. Modest geo-targeted Paid Ads Setup spend into a freshly localized region gives you a fast, attributable read on whether the language is pulling its weight, and it surfaces pricing problems too — if conversion stays flat, check your regional price points with the Steam Pricing Planner before blaming the translation."
+        "text": "A newly localized page proves nothing without visitors. The cleanest way to validate a language is to send a controlled burst of regional traffic at it and measure the wishlist response."
       },
       {
         "type": "ul",
@@ -4322,7 +4294,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4397,11 +4369,11 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're running paid acquisition, treat China as its own channel with its own creatives and its own Paid Ads Setup, not a line item in a global campaign. The creative, the platform, and the call-to-action all have to be native. Use the Steam Wishlist Calculator to model how an incremental block of Chinese wishlists feeds into your launch-day and sale-day sales, so you know what the localization and outreach spend is actually buying."
+        "text": "The creative, the platform, and the call-to-action all have to be native. Use the Steam Wishlist Calculator to model how an incremental block of Chinese wishlists feeds into your launch-day and sale-day sales, so you know what the localization and outreach spend is actually buying."
       },
       {
         "type": "p",
-        "text": "If you want a second set of eyes on your China plan — localization quality, Bilibili outreach, or regional pricing — that's exactly the kind of thing we work through with studios. Start with the part that's cheapest to fix and most visible to players: the Simplified Chinese on your store page, and build outward from there."
+        "text": "Start with the part that's cheapest to fix and most visible to players: the Simplified Chinese on your store page, and build outward from there."
       }
     ]
   },
@@ -4413,7 +4385,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4425,7 +4397,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A clean paid ads setup for indie games starts with infrastructure, not creative. If you skip this, every number you see afterward is noise, and you'll make scaling decisions on data that lies to you."
+        "text": "If you skip this, every number you see afterward is noise, and you'll make scaling decisions on data that lies to you."
       },
       {
         "type": "p",
@@ -4512,7 +4484,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Get the plumbing right and the rest is iteration. If you want a second pair of eyes on your account structure and budget phasing before you spend, that's exactly the kind of thing our Paid Ads Setup work is built around — and the Steam Wishlist Calculator can help you set a realistic target to aim that budget at."
+        "text": "Get the plumbing right and the rest is iteration. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -4524,7 +4496,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4583,7 +4555,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Pick the one channel that best fits your hook, fund it past its learning threshold, and judge it against a number you set in advance. When you're ready to turn that decision into a live campaign with proper structure and tracking, our Paid Ads Setup is a sensible next step."
+        "text": "Pick the one channel that best fits your hook, fund it past its learning threshold, and judge it against a number you set in advance."
       }
     ]
   },
@@ -4595,7 +4567,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 3,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4654,7 +4626,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're not sure which lever your game needs right now, start by pressure-testing the funnel you already have, then decide where a budget actually buys you leverage. When you're ready to put real spend behind a proven hook, our Paid Ads Setup is a sensible next step — but only after the organic groundwork says the audience is there."
+        "text": "If you're not sure which lever your game needs right now, start by pressure-testing the funnel you already have, then decide where a budget actually buys you leverage."
       }
     ]
   },
@@ -4666,7 +4638,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4728,7 +4700,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Your media budget is not your marketing budget. Ad platforms only do their job when the assets feeding them are strong, so reserve real money for the things that make spend efficient: trailers, capsule art, a handful of static and video ad variants, and the time to manage campaigns. A clean Paid Ads Setup with proper conversion tracking and a tested creative set will routinely cut your cost per wishlist in half — which means production spend is acquisition spend in disguise."
+        "text": "Your media budget is not your marketing budget. Ad platforms only do their job when the assets feeding them are strong, so reserve real money for the things that make spend efficient: trailers, capsule art, a handful of static and video ad variants, and the time to manage campaigns."
       },
       {
         "type": "ul",
@@ -4749,7 +4721,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Sizing a budget is mostly about honesty: a real wishlist goal, a real cost per wishlist, and a real reserve for what you'll learn after launch. If you'd like a second pair of eyes on those numbers before you commit, that's exactly the kind of thing we're happy to look at with you."
+        "text": "Sizing a budget is mostly about honesty: a real wishlist goal, a real cost per wishlist, and a real reserve for what you'll learn after launch."
       }
     ]
   },
@@ -4761,7 +4733,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4821,7 +4793,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Once that sheet exists, your weekly decisions get obvious: shift budget toward the utm_content rows with the lowest CPW, and quietly retire the rest. This is also the foundation a clean Paid Ads Setup is built on — measurement first, then scale."
+        "text": "Once that sheet exists, your weekly decisions get obvious: shift budget toward the utm_content rows with the lowest CPW, and quietly retire the rest."
       },
       {
         "type": "p",
@@ -4831,10 +4803,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "It's also worth sanity-checking the economics before you scale spend. A low CPW means little if your launch price and discount strategy don't turn those wishlists into revenue — running the numbers through a Steam Pricing Planner keeps the back half of the funnel honest while your tracking handles the front."
       },
-      {
-        "type": "p",
-        "text": "If you're setting up tracking for the first time or trying to make sense of numbers that don't add up, that's exactly the kind of thing we untangle with studios every week — happy to look at your funnel and point you at the leaks whenever you're ready."
-      }
     ]
   },
   {
@@ -4845,7 +4813,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -4925,7 +4893,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: pick one game, write four genuinely different hooks, and run them clean for a week. If you'd rather have someone build the testing structure and read the signals with you, our Paid Ads Setup work is built around exactly this loop."
+        "text": "Start small: pick one game, write four genuinely different hooks, and run them clean for a week."
       }
     ]
   },
@@ -4937,7 +4905,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5018,10 +4986,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Timing also depends on your launch runway and your price strategy. If you're still deciding positioning, the Steam Pricing Planner is worth a pass before you pour budget into warm traffic, since the urgency angle you'll lean on at launch depends on it. And if you want a rough sense of how many wishlists this volume of spend should produce, the Steam Wishlist Calculator gives you a sane baseline to judge results against."
       },
-      {
-        "type": "p",
-        "text": "If you're setting this up for the first time and want a second pair of eyes on the audience structure and creative split, our Paid Ads Setup process is built for exactly this kind of wishlist-driven funnel — start there when you're ready to take the next step."
-      }
     ]
   },
   {
@@ -5032,7 +4996,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5113,10 +5077,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
           "Numbers all over the place: your sample is too small. Extend the window before drawing conclusions."
         ]
       },
-      {
-        "type": "p",
-        "text": "If you want a second pair of eyes on a pre-launch test before you scale it, that is exactly the kind of read our team does every week — happy to look at your numbers and tell you, plainly, whether they hold up."
-      }
     ]
   },
   {
@@ -5127,7 +5087,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5193,10 +5153,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "This is why a thoughtful launch discount and a clean pricing structure matter beyond their direct revenue: they shape the velocity signal Steam uses to decide how much free exposure you've earned. A Steam Pricing Planner can help you stress-test where the discount-versus-visibility trade-off actually lands for your game."
       },
-      {
-        "type": "p",
-        "text": "If you want a second set of eyes on which signals your store page is currently leaking, that's exactly the kind of audit we run with studios every week — start by pressure-testing your capsule and wishlist velocity, and the rest of the loop tends to follow."
-      }
     ]
   },
   {
@@ -5207,7 +5163,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5286,7 +5242,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5356,10 +5312,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
           "A/B the hook informally by watching wishlist conversion after each edit"
         ]
       },
-      {
-        "type": "p",
-        "text": "If you want a second set of eyes on your hook or help timing description refreshes around your launch beats, that's exactly the kind of thing we work on with studios every week — start wherever your page feels weakest and tighten from there."
-      }
     ]
   },
   {
@@ -5370,7 +5322,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5427,10 +5379,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Your asset order is a living thing. New trailer, new key art, a fresh boss reveal — each is a chance to re-sequence, not just append. When a major beat lands (a demo, a price reveal you mapped out with the Steam Pricing Planner, a content update), revisit slot one and ask whether it still answers the first-question test. Pages that get re-ordered around milestones tend to hold their click-through far better than pages frozen since the Coming Soon phase."
       },
-      {
-        "type": "p",
-        "text": "If you want a second set of eyes on your sequence before a big visibility moment, that's exactly the kind of thing we sanity-check with studios all the time — start by running your first three screenshots through the muted-viewer test above, and reorder from there."
-      }
     ]
   },
   {
@@ -5441,7 +5389,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5538,7 +5486,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5598,7 +5546,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're mapping out which Fest to target and how to sequence the demo, trailer, and outreach around it, our Steam Festival Planner is a good next step — or reach out and we'll help you build the calendar that fits your launch window."
+        "text": "The Steam Festival Planner can help you pick a date."
       }
     ]
   },
@@ -5610,7 +5558,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5694,7 +5642,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5783,7 +5731,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a second pair of eyes on your Steam page before you announce, or help mapping the wishlist target and campaign that gets you there, that's the kind of work we do with studios every week. No pressure, just send the link when it's ready."
+        "text": "No pressure, just send the link when it's ready."
       }
     ]
   },
@@ -5795,7 +5743,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5855,10 +5803,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Keep the depth disciplined. Jumping straight to 50% in month two tells everyone the real price is half what you're asking. A measured ladder — say 10%, then 20%, then a deeper holiday cut — preserves perceived value and gives latecomers a reason to buy now rather than wait for the inevitable. If you align those cuts with festival participation, a Steam Festival Planner keeps the timing from colliding with your own launch window."
       },
-      {
-        "type": "p",
-        "text": "If you'd rather pressure-test your numbers against real launch data before committing, that's exactly the kind of thing we help studios model — start with the planners above and bring your wishlist figures."
-      }
     ]
   },
   {
@@ -5869,7 +5813,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -5944,7 +5888,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6026,7 +5970,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this requires a relaunch budget—it requires showing up consistently after the noise dies down. Pick one lever from above, run it cleanly for a month, and measure what it does to your wishlist additions and conversion before adding the next. If you'd like a second set of eyes on your post-launch plan, that's the kind of thing we're always happy to look at."
+        "text": "None of this requires a relaunch budget—it requires showing up consistently after the noise dies down. Pick one lever from above, run it cleanly for a month, and measure what it does to your wishlist additions and conversion before adding the next."
       }
     ]
   },
@@ -6038,7 +5982,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6118,7 +6062,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6188,7 +6132,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a second set of eyes on which hooks suit your game — or help turning raw capture into a steady run of clips — that's the kind of thing our TikTok Package is built for. Either way, start by trimming the front of your next clip and watch what happens to retention."
+        "text": "Either way, start by trimming the front of your next clip and watch what happens to retention."
       }
     ]
   },
@@ -6200,7 +6144,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6288,7 +6232,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: pick one rising sound this week, cut it against your strongest three seconds of gameplay, and post it. If you'd rather have a team running the discovery and editing rhythm for you, our TikTok Package is built around exactly this kind of week-over-week cadence."
+        "text": "Start small: pick one rising sound this week, cut it against your strongest three seconds of gameplay, and post it."
       }
     ]
   },
@@ -6300,7 +6244,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6397,7 +6341,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a sanity check on whether your short-form effort is translating into actual demand, our Steam Wishlist Calculator gives you a baseline to measure against, and our TikTok Package is built around exactly this one-shoot, many-shorts approach. Start with one good moment this week and cut it three different ways — the feed will tell you the rest."
+        "text": "The Steam Wishlist Calculator can help you set a wishlist target. Start with one good moment this week and cut it three different ways — the feed will tell you the rest."
       }
     ]
   },
@@ -6409,7 +6353,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6488,7 +6432,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you'd rather have this planned and shot for you, our TikTok Package builds the full launch calendar around your wishlist goal and Steam page. Either way, start the schedule early — the studios that win on TikTok are the ones already posting while everyone else is still waiting for launch week."
+        "text": "Either way, start the schedule early — the studios that win on TikTok are the ones already posting while everyone else is still waiting for launch week."
       }
     ]
   },
@@ -6500,7 +6444,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6574,11 +6518,11 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're running this at volume, our TikTok Package handles the caption-and-CTA layer as part of a tested system. And before you set a wishlist goal, the Steam Wishlist Calculator gives you a realistic target so you know what your captions actually need to deliver."
+        "text": "And before you set a wishlist goal, the Steam Wishlist Calculator gives you a realistic target so you know what your captions actually need to deliver."
       },
       {
         "type": "p",
-        "text": "Pick your three best-performing videos, rewrite only the caption and the spoken CTA using these patterns, and repost as fresh uploads. You'll learn more from that one experiment than from a month of guessing — and when you want a hand turning the wins into a repeatable funnel, we're around."
+        "text": "Pick your three best-performing videos, rewrite only the caption and the spoken CTA using these patterns, and repost as fresh uploads."
       }
     ]
   },
@@ -6590,7 +6534,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6677,7 +6621,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Warming up an account is unglamorous but it's the cheapest growth work you'll ever do, and it pays off every single time you post afterward. If you'd rather hand the daily posting and format testing to a team that's done it across dozens of game launches, our TikTok Package is built exactly for that, but even doing it yourself, the two-week patience is the part that separates accounts that grow from accounts that stall."
+        "text": "Warming up an account is unglamorous but it's the cheapest growth work you'll ever do, and it pays off every single time you post afterward."
       }
     ]
   },
@@ -6689,7 +6633,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6773,7 +6717,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're staring at a pile of creator footage and not sure how to sequence it into a campaign, that's exactly the kind of thing our TikTok Package is built to handle — but even a solo dev can run the playbook above with a weekend, a stack of keys, and a little patience. Start with five creators and one game moment, and let the data tell you where to push next."
+        "text": "Start with five creators and one game moment, and let the data tell you where to push next."
       }
     ]
   },
@@ -6785,7 +6729,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6876,7 +6820,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: try one capture session and one editing afternoon this week, and ship a single two-week batch. Once the rhythm clicks, you'll wonder how you ever posted daily. If you'd rather hand the whole pipeline off, our TikTok Package runs this batching workflow for your game end to end."
+        "text": "Start small: try one capture session and one editing afternoon this week, and ship a single two-week batch. Once the rhythm clicks, you'll wonder how you ever posted daily."
       }
     ]
   },
@@ -6888,7 +6832,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -6938,10 +6882,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If your team has zero bandwidth to film and edit consistently, a managed TikTok Package buys you the in-house output without the in-house staffing — same owned-account benefit, someone else holding the camera and the calendar."
-      },
-      {
-        "type": "p",
         "text": "Tie the choice to your wishlist math. Estimate how many wishlists a milestone needs, then ask which model delivers them per dollar. A creator's flat fee is easy to divide by realistic conversion; an in-house channel costs salaried hours plus a slow ramp but trends toward near-zero marginal cost."
       },
       {
@@ -6971,7 +6911,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7062,7 +7002,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you want a faster read on whether your game is a fit, start with one organic clip and a tagged Steam page, watch the wishlist line for a week, and only then decide where the budget goes. When you're ready to scale the production side, our TikTok Package handles the batching and creative testing so you can spend your time judging results instead of editing them."
+        "text": "If you want a faster read on whether your game is a fit, start with one organic clip and a tagged Steam page, watch the wishlist line for a week, and only then decide where the budget goes."
       }
     ]
   },
@@ -7074,7 +7014,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7158,7 +7098,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "You don't need a perfect attribution model to run TikTok well for a Steam game — you need a baseline, a tracked link, and the discipline to read three-day windows instead of daily noise. If you'd rather hand the measurement and the posting cadence to a team that already runs this loop, our TikTok Package is built around exactly this kind of feedback cycle. Either way, start the spreadsheet today; the data compounds."
+        "text": "You don't need a perfect attribution model to run TikTok well for a Steam game — you need a baseline, a tracked link, and the discipline to read three-day windows instead of daily noise. Either way, start the spreadsheet today; the data compounds."
       }
     ]
   },
@@ -7170,7 +7110,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "TikTok",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7233,7 +7173,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Once a clip earns attention, the job shifts to conversion — sending that curiosity to your Steam page so a view becomes a wishlist. If you'd rather hand the whole capture-to-posting loop to a team that runs it for studios, our TikTok Package is built around exactly this cadence, and you can sanity-check what that attention is worth using the Steam Wishlist Calculator before you commit a single weekend to filming."
+        "text": "Once a clip earns attention, the job shifts to conversion — sending that curiosity to your Steam page so a view becomes a wishlist. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -7245,7 +7185,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7316,7 +7256,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The cut that lives on your Steam page is not the cut you push through paid channels. On the store, the viewer already clicked, so you can spend a beat establishing tone. In feeds and pre-rolls behind a Paid Ads Setup, you're interrupting someone, so the first two seconds have to earn the next two. Repurposing one master edit everywhere is convenient and consistently underperforms."
+        "text": "The cut that lives on your Steam page is not the cut you push through paid channels. On the store, the viewer already clicked, so you can spend a beat establishing tone. Repurposing one master edit everywhere is convenient and consistently underperforms."
       },
       {
         "type": "ul",
@@ -7341,7 +7281,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start with the thesis sentence, cut to it ruthlessly, and let the systems prove themselves on a muted, scrubbing screen. When you're ready to pressure-test your cut against real retention and conversion data, that's the moment to bring in a second set of eyes rather than another round of internal opinions."
+        "text": "Start with the thesis sentence, cut to it ruthlessly, and let the systems prove themselves on a muted, scrubbing screen."
       }
     ]
   },
@@ -7353,7 +7293,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7426,7 +7366,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The same trailer rarely earns its first 5 seconds in every placement. The version that lives on your Steam page can afford a hair more setup because the viewer already clicked through with some intent. A paid social cut needs the hook even harder and even sooner, because that viewer never asked to be there. When you run a Paid Ads Setup campaign, the front-loaded variant almost always outperforms the cinematic one on cost-per-wishlist."
+        "text": "The same trailer rarely earns its first 5 seconds in every placement. The version that lives on your Steam page can afford a hair more setup because the viewer already clicked through with some intent. A paid social cut needs the hook even harder and even sooner, because that viewer never asked to be there."
       },
       {
         "type": "p",
@@ -7444,10 +7384,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Keep the through-line tight: the fantasy you open with is the fantasy your Steam page reinforces, and it is the same promise that converts a viewer into a wishlist. Consistency across that path is what turns views into the numbers that actually move a launch. If you want to sanity-check how many of those wishlists you'll realistically need, the Steam Wishlist Calculator is a quick gut-check."
       },
-      {
-        "type": "p",
-        "text": "If you want a second set of eyes on your open before you commit the edit, send us your current cut and the raw footage. We'll tell you, candidly, whether the first 5 seconds are doing their job — and where they're leaking the audience you worked so hard to reach."
-      }
     ]
   },
   {
@@ -7458,7 +7394,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7478,7 +7414,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Building gameplay-first also de-risks everything downstream. The clips you cut become your capsule loop, your store-page b-roll, and the raw material for paid creative. When you eventually run a Paid Ads Setup, the assets that perform are almost always gameplay fragments, not the cinematic hook — so you want those tested and ready early."
+        "text": "Building gameplay-first also de-risks everything downstream. The clips you cut become your capsule loop, your store-page b-roll, and the raw material for paid creative."
       },
       {
         "type": "ul",
@@ -7537,7 +7473,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "YouTube",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7620,7 +7556,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: pick one upcoming beat, build a focused creator list around your genre, and run a single tight wave. Watch what it does to your Steam page, then double down on the channels that delivered. If you want a second set of eyes on the plan before you send the first key, that is exactly the kind of thing we are happy to talk through."
+        "text": "Start small: pick one upcoming beat, build a focused creator list around your genre, and run a single tight wave. Watch what it does to your Steam page, then double down on the channels that delivered."
       }
     ]
   },
@@ -7632,7 +7568,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "YouTube",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7728,7 +7664,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7791,7 +7727,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A demo that converts is mostly a demo that's been edited with intent and measured honestly. Ship it, watch where players drop, cut the friction, and re-test. If you'd like a second set of eyes on your funnel or your store page before you publish, that's exactly the kind of work we do with studios every day."
+        "text": "A demo that converts is mostly a demo that's been edited with intent and measured honestly. Ship it, watch where players drop, cut the friction, and re-test."
       }
     ]
   },
@@ -7803,7 +7739,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7892,10 +7828,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Run those projections through the Steam Wishlist Calculator before you lock anything in, and price the launch discount that demo audience expects with the Steam Pricing Planner so the conversion you're building toward actually lands."
       },
-      {
-        "type": "p",
-        "text": "If you'd like a second set of eyes on which fest fits your roadmap and how to build the run-up around it, that's the kind of timing call we map out with studios every cycle — start with the planners above, and bring us the dates you're weighing."
-      }
     ]
   },
   {
@@ -7906,7 +7838,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -7978,7 +7910,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this requires a big team — just the discipline to read your demo as a marketing brief rather than a bug report. Start with one buckets pass this week, rewrite the line players keep using, and watch what it does to your conversion. When you're ready to turn that signal into a plan, we're happy to look at your numbers with you."
+        "text": "None of this requires a big team — just the discipline to read your demo as a marketing brief rather than a bug report. Start with one buckets pass this week, rewrite the line players keep using, and watch what it does to your conversion."
       }
     ]
   },
@@ -7990,7 +7922,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8084,7 +8016,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Steam",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8171,7 +8103,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're mapping out which event to target and what realistic lift to expect, the Steam Festival Planner is a sensible next stop — and when you're ready, we're happy to help you turn a single slot into a campaign that keeps paying off."
+        "text": "The Steam Festival Planner can help you pick a date."
       }
     ]
   },
@@ -8183,7 +8115,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8230,7 +8162,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Watch your store conversion rate alongside spend, not just clicks. A campaign sending cheap traffic that doesn't wishlist or buy is actively hurting you, because Steam reads low-converting visits as a weak signal. If you haven't modeled your numbers yet, our Steam Wishlist Calculator and a sober Paid Ads Setup the month before will tell you whether the math even works."
+        "text": "Watch your store conversion rate alongside spend, not just clicks. A campaign sending cheap traffic that doesn't wishlist or buy is actively hurting you, because Steam reads low-converting visits as a weak signal. The Steam Wishlist Calculator can help you set a wishlist target."
       },
       {
         "type": "p",
@@ -8245,10 +8177,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
           "Any build or store fix queued, with a named owner and a deploy time outside peak hours."
         ]
       },
-      {
-        "type": "p",
-        "text": "If you'd rather not run this solo while also fixing crashes, this is exactly the kind of week where having an operator in your corner pays for itself — we're happy to walk through your launch plan whenever you're ready."
-      }
     ]
   },
   {
@@ -8259,7 +8187,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8309,7 +8237,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Hold paid spend until you've watched at least a few hours of organic conversion. If your Steam page is converting wishlist holders well, scale Paid Ads Setup against it; if it's converting poorly, you have a page problem that more traffic will only make more expensive. Treat the first hours as a live read on whether the page earns the right to scale."
+        "text": "Hold paid spend until you've watched at least a few hours of organic conversion. Treat the first hours as a live read on whether the page earns the right to scale."
       },
       {
         "type": "callout",
@@ -8362,7 +8290,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8386,7 +8314,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The cadence I run with studios is layered: small things weekly, medium things monthly, big things quarterly. The small layer is cheap and constant — it's what keeps the heartbeat visible. The big layer is what earns you a second wave of coverage and a re-entry into wishlists conversations months later."
+        "text": "The small layer is cheap and constant — it's what keeps the heartbeat visible. The big layer is what earns you a second wave of coverage and a re-entry into wishlists conversations months later."
       },
       {
         "type": "ul",
@@ -8446,11 +8374,11 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're putting money behind any of these beats, a quarterly update with a refreshed Gameplay Trailer is the moment that justifies a Paid Ads Setup, not a random Tuesday. Spend behind a beat that already has organic momentum, and let your Steam page do the converting. If you're still mapping the funnel, the Steam Wishlist Calculator helps you sanity-check how much a given update needs to move to be worth the production cost."
+        "text": "Spend behind a beat that already has organic momentum, and let your Steam page do the converting. If you're still mapping the funnel, the Steam Wishlist Calculator helps you sanity-check how much a given update needs to move to be worth the production cost."
       },
       {
         "type": "p",
-        "text": "You don't have to build all of this before launch — you just need the first month's rhythm sketched out and a habit of reading what players tell you. If you want a second set of eyes on a cadence that fits your team's actual capacity, that's the kind of thing we're happy to walk through."
+        "text": "You don't have to build all of this before launch — you just need the first month's rhythm sketched out and a habit of reading what players tell you."
       }
     ]
   },
@@ -8462,7 +8390,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8557,7 +8485,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8644,10 +8572,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Fixing this is less about creativity and more about honesty. The hook is usually already true about your game; you just have to stop hiding it behind everything else you're proud of."
       },
-      {
-        "type": "p",
-        "text": "If you've got a candidate sentence and want a sanity check before you pour budget into it, that's exactly the kind of thing we pressure-test with studios every week. No pitch needed — bring your five clips and your one sentence, and we'll help you find the version players actually repeat."
-      }
     ]
   },
   {
@@ -8658,7 +8582,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8674,7 +8598,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The test we use with studios: read the pitch to someone who doesn't play your genre. If their next sentence is a question about what kind of game it is, you're describing vibes, not the game."
+        "text": "If their next sentence is a question about what kind of game it is, you're describing vibes, not the game."
       },
       {
         "type": "h2",
@@ -8770,7 +8694,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8847,14 +8771,14 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "ul",
         "items": [
           "Run a 5-second test: show the capsule, then ask \"what kind of game is this and would you click?\"",
-          "A/B different capsules in low-budget Paid Ads Setup campaigns and compare click-through rates",
+          "",
           "Post variants to relevant subreddits or Discords and watch which sparks unprompted questions",
           "Check whether the winner lifts your wishlists rate, not just likes"
         ]
       },
       {
         "type": "p",
-        "text": "Once a direction wins, you can model what that improved capsule is worth in real terms — a few percentage points of click-through compounds across an entire campaign. If you want a rough projection before committing budget, our Steam Wishlist Calculator is a good place to sketch the math, and we're always happy to look at a capsule with you."
+        "text": "Once a direction wins, you can model what that improved capsule is worth in real terms — a few percentage points of click-through compounds across an entire campaign. The Steam Wishlist Calculator can help you set a wishlist target."
       }
     ]
   },
@@ -8866,7 +8790,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8938,7 +8862,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're starting from zero, pick one hook and one incentive this week and put a single-field form behind it. Everything else compounds from there — and when you're ready to turn early audience-building into a real launch plan, that's exactly the kind of work we do with studios every day."
+        "text": "If you're starting from zero, pick one hook and one incentive this week and put a single-field form behind it."
       }
     ]
   },
@@ -8950,7 +8874,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "Community",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -8984,7 +8908,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "This is also the hardest surface to do solo because it rewards being a known, trusted member of a community, not a drive-by poster. If you don't have the bandwidth to be present in those spaces week after week, Reddit Launch Support exists to run that channel without torching your reputation."
+        "text": "This is also the hardest surface to do solo because it rewards being a known, trusted member of a community, not a drive-by poster."
       },
       {
         "type": "callout",
@@ -9014,7 +8938,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "None of this needs to be perfect on day one. Pick one platform, commit to a cadence you can hold, and start narrating the process you're already living. When you want a second set of eyes on which channels are worth your limited hours, that's a conversation worth having before launch, not after."
+        "text": "None of this needs to be perfect on day one. Pick one platform, commit to a cadence you can hold, and start narrating the process you're already living."
       }
     ]
   },
@@ -9026,7 +8950,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 5,
     "category": "Marketing",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -9127,7 +9051,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Start small: pick one adjacent studio whose players feel like yours, propose a same-day social swap with tagged links, and see what converts. If the numbers look good, that single relationship becomes the template for a whole network. When you're ready to scale it deliberately, we're happy to help you map the partners and timing that fit your launch."
+        "text": "Start small: pick one adjacent studio whose players feel like yours, propose a same-day social swap with tagged links, and see what converts. If the numbers look good, that single relationship becomes the template for a whole network."
       }
     ]
   },
@@ -9139,7 +9063,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
     "readingMinutes": 4,
     "category": "PR",
     "authorName": "Pavel Beresnev",
-    "authorRole": "CEO Trap Plan Agency, Marketing Expert",
+    "authorRole": "CEO TrapPlan, Marketing Expert",
     "content": [
       {
         "type": "p",
@@ -9205,10 +9129,6 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "type": "p",
         "text": "Keep one master ZIP that contains everything, and update it the moment anything changes — a new trailer, a confirmed date, a price. Send the same link to everyone so there's a single source of truth, and so you're never digging through old emails to find which version you sent which outlet."
       },
-      {
-        "type": "p",
-        "text": "If you're assembling your first kit and want a second set of eyes before you start pitching, our PR Starter Pack is a sensible next step — it's built to turn a checklist like this into outreach that actually lands coverage."
-      }
     ]
   }
 ];

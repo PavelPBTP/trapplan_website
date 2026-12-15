@@ -62,7 +62,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras intento convertir vistas de TikTok en trafico de Steam?",
           answer:
-            "Mantienes la cordura tratando TikTok como parte de un sistema estructurado de crecimiento en Steam. Define hipotesis, prueba formatos en lotes, monitorea la Conversion Rate y la Wishlist Velocity dentro de Steamworks, y refina basandote en la respuesta de la Discovery Queue. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si necesitas apoyo practico, nuestro desglose de quien puede ayudarte con TikTok para tu juego de Steam explica como es una asociacion estructurada con una agencia. Aqui es donde TrapPlan tipicamente apoya a equipos de PC y Consola, alineando la experimentacion en TikTok con la optimizacion de la pagina de la tienda, la claridad del Capsule Art y la logica de precios para que la atencion se convierta en trafico cualificado y el trafico cualificado se componga en crecimiento sostenible.",
+            "Mantienes la cordura tratando TikTok como parte de un sistema estructurado de crecimiento en Steam. Define hipotesis, prueba formatos en lotes, monitorea la Conversion Rate y la Wishlist Velocity dentro de Steamworks, y refina basandote en la respuesta de la Discovery Queue. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si necesitas apoyo practico, nuestro desglose de quien puede ayudarte con TikTok para tu juego de Steam explica como es una asociacion estructurada con una agencia.",
         },
       ],
     },
@@ -128,7 +128,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura al elegir formatos de TikTok para mi juego?",
           answer:
-            "Mantienes la cordura tratando los formatos como hipotesis vinculadas a resultados medibles de Steam. Cuando los desarrolladores buscan formatos de video de TikTok para juegos, a menudo esperan un atajo creativo. El verdadero atajo es la estructura. Los formatos deben probarse en lotes coordinados lo suficientemente grandes para generar datos comparables. Si aun estas decidiendo si el formato corto es adecuado para tu proyecto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que hayas elegido tus formatos, esa guia conecta la seleccion de formato con los resultados de Steamworks.\\n\\nEsto es exactamente por lo que TrapPlan construye campanas de TikTok alrededor de paquetes estructurados como nuestra linea base de veinte videos. Esos veinte videos estan disenados para probar multiples hooks, angulos narrativos y encuadres de gameplay mientras mapean el CTR de salida a la Conversion Rate y la Wishlist Velocity dentro de Steamworks. A partir de ahi, oleadas adicionales refinan lo que funciona. La seleccion de formato deja de ser adivinanza y se convierte en entrenamiento algoritmico que se compone a traves de la exposicion en la Discovery Queue.",
+            "Mantienes la cordura tratando los formatos como hipotesis vinculadas a resultados medibles de Steam. Cuando los desarrolladores buscan formatos de video de TikTok para juegos, a menudo esperan un atajo creativo. El verdadero atajo es la estructura. Los formatos deben probarse en lotes coordinados lo suficientemente grandes para generar datos comparables. Si aun estas decidiendo si el formato corto es adecuado para tu proyecto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que hayas elegido tus formatos, esa guia conecta la seleccion de formato con los resultados de Steamworks.\\n\\nEsos veinte videos estan disenados para probar multiples hooks, angulos narrativos y encuadres de gameplay mientras mapean el CTR de salida a la Conversion Rate y la Wishlist Velocity dentro de Steamworks. A partir de ahi, oleadas adicionales refinan lo que funciona. La seleccion de formato deja de ser adivinanza y se convierte en entrenamiento algoritmico que se compone a traves de la exposicion en la Discovery Queue.",
         },
       ],
     },
@@ -194,7 +194,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras construyo descubrimiento a traves de plataformas de video corto?",
           answer:
-            "Mantienes la cordura tratando el video corto, incluyendo TikTok y YouTube Shorts, como parte de una arquitectura de crecimiento mas amplia en lugar de una apuesta en una sola plataforma. Si estas invirtiendo en marketing de juegos indie en TikTok, mide su impacto a traves de tendencias de Wishlist Velocity, estabilidad de la Conversion Rate y expansion de la Discovery Queue dentro de Steamworks. Si esas senales se mueven juntas, el descubrimiento TikTok Steam esta funcionando. Si aun estas decidiendo si comprometerte, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si necesitas apoyo estructurado, nuestro desglose de quien puede ayudarte con TikTok para tu juego de Steam explica como es la asociacion con una agencia.\\n\\nEl descubrimiento funciona cuando la experimentacion de formato corto, la optimizacion de la pagina de tienda, la logica de Regional Pricing y la secuenciacion del lanzamiento estan integradas y medidas a traves de Steamworks. Aqui es donde TrapPlan tipicamente apoya a los equipos indie, alineando la estrategia de video corto con la alfabetizacion algoritmica para que el descubrimiento se vuelva repetible, no accidental.",
+            "Mantienes la cordura tratando el video corto, incluyendo TikTok y YouTube Shorts, como parte de una arquitectura de crecimiento mas amplia en lugar de una apuesta en una sola plataforma. Si estas invirtiendo en marketing de juegos indie en TikTok, mide su impacto a traves de tendencias de Wishlist Velocity, estabilidad de la Conversion Rate y expansion de la Discovery Queue dentro de Steamworks. Si esas senales se mueven juntas, el descubrimiento TikTok Steam esta funcionando. Si aun estas decidiendo si comprometerte, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si necesitas apoyo estructurado, nuestro desglose de quien puede ayudarte con TikTok para tu juego de Steam explica como es la asociacion con una agencia.\\n\\nEl descubrimiento funciona cuando la experimentacion de formato corto, la optimizacion de la pagina de tienda, la logica de Regional Pricing y la secuenciacion del lanzamiento estan integradas y medidas a traves de Steamworks.",
         },
       ],
     },
@@ -260,7 +260,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras decido cuantos videos cortos producir?",
           answer:
-            "Mantienes la cordura reemplazando la obsesion con un solo numero por un marco estructurado. La pregunta de cuantos videos cortos para wishlists de Steam solo tiene sentido cuando esta vinculada a resultados medibles de Steamworks. Diez videos prueban el posicionamiento. Veinte comienzan a revelar patrones. Treinta o mas subidas estructuradas a menudo crean la densidad requerida para una Wishlist Velocity estable y un escalado confiable de Discovery Queue. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que tengas el volumen, esa guia conecta la cantidad de contenido con los resultados de Steamworks.\\n\\nPor eso TrapPlan construye campanas de formato corto en lotes coordinados, incluyendo nuestro paquete de TikTok estructurado alrededor de veinte videos como capa base de prueba. Esos veinte no son la meta final, son la base para la generacion de senales. A partir de ahi, el refinamiento y el escalado continuan basandose en el comportamiento de la Conversion Rate, la respuesta de Regional Pricing y la retroalimentacion del algoritmo. El objetivo no es alcanzar una cuota de contenido. El objetivo es producir datos consistentes que el algoritmo de Steam pueda componer en crecimiento sostenible de wishlists.",
+            "Mantienes la cordura reemplazando la obsesion con un solo numero por un marco estructurado. La pregunta de cuantos videos cortos para wishlists de Steam solo tiene sentido cuando esta vinculada a resultados medibles de Steamworks. Diez videos prueban el posicionamiento. Veinte comienzan a revelar patrones. Treinta o mas subidas estructuradas a menudo crean la densidad requerida para una Wishlist Velocity estable y un escalado confiable de Discovery Queue. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que tengas el volumen, esa guia conecta la cantidad de contenido con los resultados de Steamworks.\\n\\nEsos veinte no son la meta final, son la base para la generacion de senales. A partir de ahi, el refinamiento y el escalado continuan basandose en el comportamiento de la Conversion Rate, la respuesta de Regional Pricing y la retroalimentacion del algoritmo. El objetivo no es alcanzar una cuota de contenido. El objetivo es producir datos consistentes que el algoritmo de Steam pueda componer en crecimiento sostenible de wishlists.",
         },
       ],
     },
@@ -326,7 +326,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras pruebo videos cortos para el crecimiento de wishlists de Steam?",
           answer:
-            "Mantienes la cordura tratando los videos cortos como parte de un marco mas amplio de crecimiento en Steam. Si ya has explorado nuestro desglose sobre si TikTok puede aumentar las wishlists de Steam o nuestro analisis de como promocionar un juego de Steam en TikTok en 2026, conoces el patron. El trafico es util solo cuando produce comportamiento estable dentro de la plataforma que el algoritmo de Steam puede escalar.\\n\\nDefine hipotesis, prueba ganchos en lotes, monitorea la Conversion Rate y mapea las oleadas de trafico a la Wishlist Velocity dentro de Steamworks. La influencia del formato corto se vuelve visible solo cuando se mide contra la respuesta del algoritmo. Aqui es donde TrapPlan tipicamente apoya a equipos de PC y Consola, integrando la experimentacion de TikTok y Shorts con datos de Steam para que los videos cortos generen senales estructuradas que se acumulen a traves de la exposicion en Discovery Queue y el crecimiento de wishlists a largo plazo.",
+            "Mantienes la cordura tratando los videos cortos como parte de un marco mas amplio de crecimiento en Steam. Si ya has explorado nuestro desglose sobre si TikTok puede aumentar las wishlists de Steam o nuestro analisis de como promocionar un juego de Steam en TikTok en 2026, conoces el patron. El trafico es util solo cuando produce comportamiento estable dentro de la plataforma que el algoritmo de Steam puede escalar.\\n\\nDefine hipotesis, prueba ganchos en lotes, monitorea la Conversion Rate y mapea las oleadas de trafico a la Wishlist Velocity dentro de Steamworks. La influencia del formato corto se vuelve visible solo cuando se mide contra la respuesta del algoritmo.",
         },
       ],
     },
@@ -392,7 +392,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras promociono mi juego de Steam en TikTok?",
           answer:
-            "Mantienes la cordura tratando TikTok como parte de un sistema estructurado de crecimiento en Steam, no como un experimento social separado. Si ya has explorado si el video de formato corto puede impulsar wishlists o por que el trafico externo a veces no convierte, conoces el patron. El trafico solo importa cuando produce comportamiento consistente dentro de la plataforma. Nuestra guia sobre los formatos de video de TikTok que mejor funcionan para juegos de Steam cubre que estructuras producen la Conversion Rate mas estable. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam, ese desglose conecta las decisiones creativas con los resultados de Steamworks. Si necesitas apoyo practico, nuestro analisis de quien puede ayudarte con TikTok para tu juego de Steam explica como es una asociacion estructurada con una agencia.\\n\\nLa promocion funciona cuando el creativo de formato corto, las pruebas de Capsule Art, la claridad de Metadata, la logica de Regional Pricing y la secuenciacion del lanzamiento estan alineados alrededor de objetivos medibles de Conversion Rate y Wishlist Velocity. Aqui es donde TrapPlan tipicamente opera como una agencia de TikTok para juegos de Steam, integrando pruebas de formato corto directamente con datos de Steamworks para que la atencion se convierta en senal y la senal se convierta en crecimiento escalable.",
+            "Mantienes la cordura tratando TikTok como parte de un sistema estructurado de crecimiento en Steam, no como un experimento social separado. Si ya has explorado si el video de formato corto puede impulsar wishlists o por que el trafico externo a veces no convierte, conoces el patron. El trafico solo importa cuando produce comportamiento consistente dentro de la plataforma. Nuestra guia sobre los formatos de video de TikTok que mejor funcionan para juegos de Steam cubre que estructuras producen la Conversion Rate mas estable. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam, ese desglose conecta las decisiones creativas con los resultados de Steamworks. Si necesitas apoyo practico, nuestro analisis de quien puede ayudarte con TikTok para tu juego de Steam explica como es una asociacion estructurada con una agencia.\\n\\nLa promocion funciona cuando el creativo de formato corto, las pruebas de Capsule Art, la claridad de Metadata, la logica de Regional Pricing y la secuenciacion del lanzamiento estan alineados alrededor de objetivos medibles de Conversion Rate y Wishlist Velocity.",
         },
       ],
     },
@@ -400,7 +400,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
   "who-can-help-you-with-tiktok-for-your-steam-game": {
     title: "Quien puede ayudarte con TikTok para tu juego de Steam",
     excerpt:
-      "Buscas una agencia de TikTok para juegos de Steam? Este desglose en tarjetas cubre que significa realmente TikTok para marketing de juegos en 2026, por que las agencias genericas fallan, como las pruebas estructuradas de formato corto se conectan con la Wishlist Velocity y la Conversion Rate, y como TrapPlan construye campanas de TikTok alineadas con datos de Steamworks.",
+      "Buscas una agencia de TikTok para juegos de Steam? Este desglose en tarjetas cubre que significa realmente TikTok para marketing de juegos en 2026, por que las agencias genericas fallan y como las pruebas estructuradas de formato corto se conectan con la Wishlist Velocity y la Conversion Rate.",
     category: "Steam",
     cardArticle: {
       title: "Quien puede ayudarte con TikTok para tu juego de Steam",
@@ -452,13 +452,13 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "who-can-help",
           question: "Entonces, quien puede realmente ayudarme a hacer esto correctamente?",
           answer:
-            "Necesitas un socio que opere como una agencia de TikTok para juegos de Steam, no un estudio de contenido generico. En TrapPlan, TikTok se trata como parte de un sistema mas amplio de adquisicion de wishlists que tambien incluye optimizacion de pagina de tienda, pruebas de Capsule Art y refinamiento de Metadata. Nuestro paquete de TikTok esta organizado alrededor de veinte videos coordinados que prueban multiples ganchos y angulos de gameplay mientras mapean el comportamiento de salida a la Conversion Rate y la Wishlist Velocity dentro de Steamworks. El objetivo no es contenido por el contenido, son TikTok Steam wishlists medibles respaldadas por aprendizaje del algoritmo y expansion de Discovery Queue.\\n\\nSi has leido nuestros analisis sobre si el formato corto puede impulsar wishlists o por que el trafico externo a veces no convierte, ya conoces el principio central. El trafico solo es valioso cuando produce comportamiento consistente dentro de la plataforma. TrapPlan construye campanas de TikTok alrededor de ese principio exacto.",
+            "Necesitas un socio que opere como una agencia de TikTok para juegos de Steam, no un estudio de contenido generico. Trata TikTok como parte de un sistema mas amplio de adquisicion de wishlists que tambien incluye optimizacion de pagina de tienda, pruebas de Capsule Art y refinamiento de Metadata. El objetivo no es contenido por el contenido, son TikTok Steam wishlists medibles respaldadas por aprendizaje del algoritmo y expansion de Discovery Queue.\\n\\nSi has leido nuestros analisis sobre si el formato corto puede impulsar wishlists o por que el trafico externo a veces no convierte, ya conoces el principio central. El trafico solo es valioso cuando produce comportamiento consistente dentro de la plataforma.",
         },
         {
           id: "stay-sane",
           question: "Como mantengo la cordura mientras lanzo TikTok para mi juego?",
           answer:
-            "Mantienes la cordura eliminando las conjeturas y trabajando con un sistema que conecta las pruebas creativas con los datos de Steam. TikTok para marketing de juegos funciona cuando esta integrado con la optimizacion de la pagina de tienda, pruebas de Capsule Art, claridad de Metadata, logica de Regional Pricing y secuenciacion del lanzamiento. Esa integracion es lo que convierte el formato corto de una tendencia en un motor de crecimiento repetible. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que te comprometas, esa guia conecta las decisiones creativas con los resultados de Steamworks. Nuestro desglose de los formatos de video de TikTok que mejor funcionan para juegos de Steam explica que estructuras producen la Conversion Rate mas estable a escala.\\n\\nTrapPlan existe para construir ese motor. En lugar de perseguir vistas aleatorias, alineamos la produccion de formato corto con las metricas de Steamworks para que tus TikToks generen senales estructuradas que el algoritmo de Steam pueda escalar en Wishlist Velocity sostenible antes y durante el lanzamiento.",
+            "Mantienes la cordura eliminando las conjeturas y trabajando con un sistema que conecta las pruebas creativas con los datos de Steam. TikTok para marketing de juegos funciona cuando esta integrado con la optimizacion de la pagina de tienda, pruebas de Capsule Art, claridad de Metadata, logica de Regional Pricing y secuenciacion del lanzamiento. Esa integracion es lo que convierte el formato corto de una tendencia en un motor de crecimiento repetible. Si aun estas decidiendo si invertir en formato corto, nuestra guia sobre si deberias lanzar TikTok para tu juego de Steam cubre el marco de decision. Y si quieres entender como convertir las vistas de TikTok en trafico real de Steam una vez que te comprometas, esa guia conecta las decisiones creativas con los resultados de Steamworks. Nuestro desglose de los formatos de video de TikTok que mejor funcionan para juegos de Steam explica que estructuras producen la Conversion Rate mas estable a escala.\\n\\nEn lugar de perseguir vistas aleatorias, alineamos la produccion de formato corto con las metricas de Steamworks para que tus TikToks generen senales estructuradas que el algoritmo de Steam pueda escalar en Wishlist Velocity sostenible antes y durante el lanzamiento.",
         },
       ],
     },
@@ -524,7 +524,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "¿Cómo mantengo la cordura mientras pruebo TikTok y YouTube Shorts?",
           answer:
-            "Mantienes la cordura tratando el video corto como un sistema de adquisición estructurado, no como una apuesta creativa. TikTok para marketing de juegos funciona cuando las pruebas son deliberadas. En lugar de subir clips aleatorios, construye lotes de experimentos controlados que prueben diferentes ganchos, ángulos de gameplay y segmentos de audiencia mientras rastreas el CTR de salida y la Wishlist Velocity resultante dentro de Steamworks. Si quieres entender cómo los videos cortos influyen en las wishlists de Steam a nivel conductual, ese análisis explica el mecanismo completo. Y si quieres entender cómo convertir las vistas de TikTok en tráfico real de Steam, ese desglose conecta las decisiones creativas con los resultados de Steamworks. Entender por qué TikTok y YouTube Shorts se convirtieron en el principal canal de descubrimiento para juegos indie ayuda a explicar por qué el formato corto amplifica cualquier base que ya exista.\\n\\nEsto es exactamente por lo que estructuramos nuestro paquete de TikTok alrededor de veinte videos diseñados para generar datos comparables en múltiples direcciones creativas. El objetivo no es perseguir la viralidad sino entender qué formato produce TikTok Steam wishlists cualificadas sin dañar la Conversion Rate. Cuando las campañas de formato corto están alineadas con el Capsule Art, la claridad de Metadata, las expectativas de Regional Pricing y la secuenciación del lanzamiento, el algoritmo de Steam recibe señales consistentes. La atención se convierte en intención medible, y la intención medible se convierte en crecimiento sostenible de wishlists antes del lanzamiento.",
+            "Mantienes la cordura tratando el video corto como un sistema de adquisición estructurado, no como una apuesta creativa. TikTok para marketing de juegos funciona cuando las pruebas son deliberadas. En lugar de subir clips aleatorios, construye lotes de experimentos controlados que prueben diferentes ganchos, ángulos de gameplay y segmentos de audiencia mientras rastreas el CTR de salida y la Wishlist Velocity resultante dentro de Steamworks. Si quieres entender cómo los videos cortos influyen en las wishlists de Steam a nivel conductual, ese análisis explica el mecanismo completo. Y si quieres entender cómo convertir las vistas de TikTok en tráfico real de Steam, ese desglose conecta las decisiones creativas con los resultados de Steamworks. Entender por qué TikTok y YouTube Shorts se convirtieron en el principal canal de descubrimiento para juegos indie ayuda a explicar por qué el formato corto amplifica cualquier base que ya exista.\\n\\nEl objetivo no es perseguir la viralidad sino entender qué formato produce TikTok Steam wishlists cualificadas sin dañar la Conversion Rate. Cuando las campañas de formato corto están alineadas con el Capsule Art, la claridad de Metadata, las expectativas de Regional Pricing y la secuenciación del lanzamiento, el algoritmo de Steam recibe señales consistentes. La atención se convierte en intención medible, y la intención medible se convierte en crecimiento sostenible de wishlists antes del lanzamiento.",
         },
       ],
     },
@@ -590,7 +590,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "¿Cómo mantengo la cordura mientras decido si lanzar TikTok?",
           answer:
-            "Mantienes la cordura tratando TikTok para marketing de videojuegos como una capa de adquisición medible, no como una obligación cultural. Si tus fundamentos de Steam son fuertes, TikTok puede acelerar la Wishlist Velocity, generar TikTok Steam wishlists calificados y reforzar el aprendizaje de Discovery Queue. Si tus fundamentos son débiles, arregla primero la Conversion Rate, la claridad del Capsule Art y el posicionamiento de Metadata. TikTok amplifica lo que ya existe. Si quieres entender cómo los videos cortos influyen en las wishlists de Steam a nivel conductual, ese análisis explica el mecanismo completo. Entender por qué TikTok y YouTube Shorts se convirtieron en el principal canal de descubrimiento para juegos indie ayuda a explicar por qué el formato corto amplifica cualquier base que ya exista. Y si necesitas apoyo práctico, nuestro análisis de quien puede ayudarte con TikTok para tu juego de Steam explica cómo es una asociación estructurada con una agencia.\n\nAquí es donde Trap Plan generalmente apoya a los equipos, alineando la estrategia de formato corto con los datos de Steamworks, la lógica de precios, las expectativas de Regional Pricing y la secuenciación de lanzamiento para que TikTok se convierta en una palanca de crecimiento estructurada en lugar de una distracción.",
+            "Mantienes la cordura tratando TikTok para marketing de videojuegos como una capa de adquisición medible, no como una obligación cultural. Si tus fundamentos de Steam son fuertes, TikTok puede acelerar la Wishlist Velocity, generar TikTok Steam wishlists calificados y reforzar el aprendizaje de Discovery Queue. Si tus fundamentos son débiles, arregla primero la Conversion Rate, la claridad del Capsule Art y el posicionamiento de Metadata. TikTok amplifica lo que ya existe. Si quieres entender cómo los videos cortos influyen en las wishlists de Steam a nivel conductual, ese análisis explica el mecanismo completo. Entender por qué TikTok y YouTube Shorts se convirtieron en el principal canal de descubrimiento para juegos indie ayuda a explicar por qué el formato corto amplifica cualquier base que ya exista. Y si necesitas apoyo práctico, nuestro análisis de quien puede ayudarte con TikTok para tu juego de Steam explica cómo es una asociación estructurada con una agencia.",
         },
       ],
     },
@@ -656,7 +656,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "¿Cómo mantengo la cordura mientras resuelvo esto?",
           answer:
-            "Mantienes la cordura tratando el precio como parte de un sistema, no como un juicio moral sobre tu juego. El crecimiento se vuelve predecible cuando el pricing, Metadata, Regional Pricing, configuración de Steamworks, pruebas de Capsule Art y secuenciación de lanzamiento se diseñan juntos. Si aún estás decidiendo si invertir en formato corto, nuestra guía sobre si deberías lanzar TikTok para tu juego de Steam cubre el marco de decisión. Y si necesitas apoyo práctico, nuestro análisis de quien puede ayudarte con TikTok para tu juego de Steam explica cómo es una asociación estructurada con una agencia. Aquí es donde Trap Plan generalmente interviene, no para adivinar el número perfecto, sino para construir las condiciones donde el precio correcto se revela a través de Wishlist Velocity, estabilidad del Conversion Rate y feedback del Algoritmo de Steam.",
+            "Mantienes la cordura tratando el precio como parte de un sistema, no como un juicio moral sobre tu juego. El crecimiento se vuelve predecible cuando el pricing, Metadata, Regional Pricing, configuración de Steamworks, pruebas de Capsule Art y secuenciación de lanzamiento se diseñan juntos. Si aún estás decidiendo si invertir en formato corto, nuestra guía sobre si deberías lanzar TikTok para tu juego de Steam cubre el marco de decisión. Y si necesitas apoyo práctico, nuestro análisis de quien puede ayudarte con TikTok para tu juego de Steam explica cómo es una asociación estructurada con una agencia.",
         },
       ],
     },
@@ -722,7 +722,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "¿Cómo mantengo la cordura mientras leo todos estos datos?",
           answer:
-            "Mantienes la cordura reemplazando la superstición con señal. No hay una respuesta mágica a cuántos wishlists antes del lanzamiento garantizan el éxito en PC o consola. La confianza pre-lanzamiento viene de entender las tendencias de Wishlist Velocity, el comportamiento del Conversion Rate y cómo responde el Algoritmo de Steam dentro de Steamworks. Aquí es donde Trap Plan generalmente interviene, ayudando a los equipos a traducir datos de wishlists en decisiones en lugar de mitos.",
+            "Mantienes la cordura reemplazando la superstición con señal. No hay una respuesta mágica a cuántos wishlists antes del lanzamiento garantizan el éxito en PC o consola. La confianza pre-lanzamiento viene de entender las tendencias de Wishlist Velocity, el comportamiento del Conversion Rate y cómo responde el Algoritmo de Steam dentro de Steamworks.",
         },
       ],
     },
@@ -782,7 +782,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           id: "stay-sane",
           question: "¿Cómo mantengo la cordura mientras pruebo TikTok y YouTube Shorts?",
           answer:
-            "Mantienes la cordura tratando TikTok y YouTube Shorts como campañas estructuradas, no subidas aleatorias. La consistencia importa más que un pico viral, por eso los marcos de producción estructurados superan a los experimentos aislados. Así es exactamente como abordamos el formato corto en Trap Plan a través de nuestro paquete de TikTok construido alrededor de veinte videos diseñados para probar múltiples hooks, ángulos de gameplay y segmentos de audiencia de manera controlada.\n\nCuando los wishlists de TikTok Steam comienzan a subir en correlación con comportamiento estable de Discovery Queue y CR saludable, sabes que el sistema está aprendiendo. Cuando las vistas suben pero las señales de Steam se mantienen planas, el creativo es entretenido pero no califica. El objetivo no es hacerse viral, es enseñarle al Algoritmo de Steam quién se interesa por tu juego.",
+            "Mantienes la cordura tratando TikTok y YouTube Shorts como campañas estructuradas, no subidas aleatorias. La consistencia importa más que un pico viral, por eso los marcos de producción estructurados superan a los experimentos aislados.\n\nCuando los wishlists de TikTok Steam comienzan a subir en correlación con comportamiento estable de Discovery Queue y CR saludable, sabes que el sistema está aprendiendo. Cuando las vistas suben pero las señales de Steam se mantienen planas, el creativo es entretenido pero no califica. El objetivo no es hacerse viral, es enseñarle al Algoritmo de Steam quién se interesa por tu juego.",
         },
       ],
     },
@@ -856,7 +856,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
           question:
             "¿Cómo mantengo la cordura intentando controlar todas las métricas solo?",
           answer:
-            "El marketing de juegos en 2026 se ha convertido en un trabajo operacional de datos donde es fácil enterrarse en hojas de cálculo y perder de vista el juego. Exactamente por esto existe Trap Plan: es tu navegador en el mundo del marketing de Steam que traduce las cifras de Steamworks a lenguaje humano.\n\nEn lugar de cambiar tags intuitivamente o adivinar por qué cayó tu CTR, obtienes una hoja de ruta clara desde auditorías de página y optimización de Metadata hasta estrategias de lanzamiento en festivales. En Trap Plan ya hemos cometido todos los errores posibles, así que te ayudamos a enfocarte en el desarrollo mientras manejamos el crecimiento de tu Wishlist Velocity.",
+            "El marketing de juegos en 2026 se ha convertido en un trabajo operacional de datos donde es fácil enterrarse en hojas de cálculo y perder de vista el juego.\n\nEn lugar de cambiar tags intuitivamente o adivinar por qué cayó tu CTR, obtienes una hoja de ruta clara desde auditorías de página y optimización de Metadata hasta estrategias de lanzamiento en festivales.",
         },
       ],
     },
@@ -5937,7 +5937,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "Seguir cooperando con los mismos creadores de contenido ofrece numerosos beneficios. Si necesitas ayuda para encontrar a los creadores adecuados o gestionar tus alianzas actuales, TrapPlan puede guiarte en el proceso de construir colaboraciones duraderas y exitosas.",
+        text: "Seguir cooperando con los mismos creadores de contenido ofrece numerosos beneficios.",
       },
     ],
   },
@@ -7276,7 +7276,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       { type: "h2", text: "Resumen" },
       {
         type: "p",
-        text: "El influencer marketing en Twitter aporta ventajas sustanciales, incluyendo mayor visibilidad de marca, engagement y tasas de conversión, especialmente dentro del sector gaming. Esta afirmación se respalda con case studies convincentes, como las colaboraciones exitosas de TrapPlan que llevaron a una adquisición notable de jugadores y crecimiento en ventas. Estos ejemplos muestran cómo la credibilidad de los influencers y su alcance segmentado pueden impulsar los resultados de marketing, reforzando el argumento a favor de integrar estratégicamente asociaciones con influencers en gaming.",
+        text: "El influencer marketing en Twitter aporta ventajas sustanciales, incluyendo mayor visibilidad de marca, engagement y tasas de conversión, especialmente dentro del sector gaming. Estos ejemplos muestran cómo la credibilidad de los influencers y su alcance segmentado pueden impulsar los resultados de marketing, reforzando el argumento a favor de integrar estratégicamente asociaciones con influencers en gaming.",
       },
       { type: "h2", text: "Puntos clave:" },
       {
@@ -7367,7 +7367,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "Como destaca TrapPlan, construir comunidad a través de partnerships con figuras clave puede mejorar significativamente la adquisición y el engagement. TrapPlan aborda retos específicos en campañas con creadores creando briefs personalizados e implementando campañas UGC, asegurando que el contenido conecte con la comunidad gaming. Además, TrapPlan monitorea KPIs de forma meticulosa para optimizar el retorno (ROI) de sus clientes.",
+        text: "Construir comunidad a través de partnerships con figuras clave puede mejorar significativamente la adquisición y el engagement.",
       },
       {
         type: "p",
@@ -7435,7 +7435,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "Por ejemplo, la iniciativa de TrapPlan para Burger King, que implicó a 141 creadores de la comunidad de Call of Duty, produjo 1.430.000 vistas y 3.012 pedidos online del Whopper kit en una semana. Esto demuestra cómo usar advocates confiables mejora el engagement y la adquisición, destacando la efectividad de estrategias basadas en performance. La experiencia de TrapPlan en briefs y ejecución de campañas a escala permite resolver retos propios del influencer marketing.",
+        text: "Por ejemplo, la iniciativa de TrapPlan para Burger King, que implicó a 141 creadores de la comunidad de Call of Duty, produjo 1.430.000 vistas y 3.012 pedidos online del Whopper kit en una semana. Esto demuestra cómo usar advocates confiables mejora el engagement y la adquisición, destacando la efectividad de estrategias basadas en performance.",
       },
       {
         type: "p",
@@ -7506,7 +7506,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "A medida que el panorama evoluciona, comprender estos modelos de precios y sus implicaciones será clave para desarrollar iniciativas coste-eficientes. Además, la experiencia de TrapPlan en estrategias a medida —incluyendo comunicación, gestión de creadores y análisis de performance— la posiciona como partner clave para adquirir jugadores y aumentar visibilidad. Más del 60% de marketers busca integrar IA en campañas con creadores, y el 63% planea usar IA para selección, lo cual puede mejorar aún más el targeting y la efectividad.",
+        text: "A medida que el panorama evoluciona, comprender estos modelos de precios y sus implicaciones será clave para desarrollar iniciativas coste-eficientes. Más del 60% de marketers busca integrar IA en campañas con creadores, y el 63% planea usar IA para selección, lo cual puede mejorar aún más el targeting y la efectividad.",
       },
       {
         type: "p",
@@ -7527,7 +7527,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "La iniciativa incluyó streamers de Twitch que compartieron contenido exclusivo y códigos promocionales, llegando a audiencias muy dedicadas. La capacidad de TrapPlan para crear briefs y ejecutar campañas a gran escala aseguró que el contenido conectara, generando resultados relevantes.",
+        text: "La iniciativa incluyó streamers de Twitch que compartieron contenido exclusivo y códigos promocionales, llegando a audiencias muy dedicadas.",
       },
       {
         type: "p",
@@ -7562,7 +7562,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "Las ventajas son múltiples: mayor engagement, mejores conversiones y capacidad de apuntar a nichos. Los ejemplos de TrapPlan muestran cómo asociaciones estratégicas producen resultados impresionantes, incluyendo adquisición de jugadores y mayor awareness. A medida que las marcas reconocen el valor de la credibilidad, cultivar relaciones genuinas con influencers alineados a valores seguirá siendo esencial.",
+        text: "Las ventajas son múltiples: mayor engagement, mejores conversiones y capacidad de apuntar a nichos. A medida que las marcas reconocen el valor de la credibilidad, cultivar relaciones genuinas con influencers alineados a valores seguirá siendo esencial.",
       },
       {
         type: "p",
@@ -7675,7 +7675,7 @@ export const BLOG_ES_TRANSLATIONS: BlogTranslationsBySlug = {
       },
       {
         type: "p",
-        text: "¿Qué estrategias usan empresas como TrapPlan para mejorar campañas?",
+        text: "¿Qué estrategias ayudan a mejorar las campañas?",
       },
       {
         type: "p",

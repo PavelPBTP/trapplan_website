@@ -46,7 +46,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog12.avif",
     cardArticle: {
       title: "How To Turn TikTok Views Into Real Steam Traffic",
@@ -104,7 +104,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while trying to convert TikTok views into Steam traffic?",
           answer:
-            "You stay sane by treating TikTok as part of a structured Steam growth system. Define hypotheses, test formats in batches, monitor Conversion Rate and Wishlist Velocity inside Steamworks, and refine based on Discovery Queue response. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you need hands on support, our breakdown of who can help you with TikTok for your Steam game explains what structured agency partnership looks like. This is where TrapPlan typically supports PC and Console teams, aligning TikTok experimentation with store page optimization, Capsule Art clarity, and pricing logic so attention turns into qualified traffic and qualified traffic compounds into sustainable growth.",
+            "You stay sane by treating TikTok as part of a structured Steam growth system. Define hypotheses, test formats in batches, monitor Conversion Rate and Wishlist Velocity inside Steamworks, and refine based on Discovery Queue response. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you need hands on support, our breakdown of who can help you with TikTok for your Steam game explains what structured agency partnership looks like.",
         },
       ],
     },
@@ -120,7 +120,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog11.avif",
     cardArticle: {
       title: "TikTok Video Formats That Work Best For Steam Games",
@@ -178,7 +178,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while choosing TikTok formats for my game?",
           answer:
-            "You stay sane by treating formats as hypotheses tied to measurable Steam outcomes. When developers search TikTok video formats for games, they often expect a creative shortcut. The real shortcut is structure. Formats should be tested in coordinated batches large enough to generate comparable data. If you are still deciding whether short form is right for your project, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you have chosen your formats, that guide connects format selection to Steamworks outcomes.\\n\\nThis is exactly why TrapPlan builds TikTok campaigns around structured packages such as our twenty video baseline. Those twenty videos are designed to test multiple hooks, storytelling angles, and gameplay framings while mapping outbound CTR to Conversion Rate and Wishlist Velocity inside Steamworks. From there, additional waves refine what works. Format selection stops being guesswork and becomes algorithm training that compounds across Discovery Queue exposure.",
+            "You stay sane by treating formats as hypotheses tied to measurable Steam outcomes. When developers search TikTok video formats for games, they often expect a creative shortcut. The real shortcut is structure. Formats should be tested in coordinated batches large enough to generate comparable data. If you are still deciding whether short form is right for your project, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you have chosen your formats, that guide connects format selection to Steamworks outcomes.\\n\\nThose twenty videos are designed to test multiple hooks, storytelling angles, and gameplay framings while mapping outbound CTR to Conversion Rate and Wishlist Velocity inside Steamworks. From there, additional waves refine what works. Format selection stops being guesswork and becomes algorithm training that compounds across Discovery Queue exposure.",
         },
       ],
     },
@@ -194,7 +194,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog10.avif",
     cardArticle: {
       title: "Why TikTok and YouTube Shorts Became The Main Discovery Channel For Indie Games",
@@ -252,7 +252,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while building discovery through short video platforms?",
           answer:
-            "You stay sane by treating short video, including TikTok and YouTube Shorts, as part of a broader growth architecture rather than a single platform bet. If you are investing in TikTok indie game marketing, measure its impact through Wishlist Velocity trends, Conversion Rate stability, and Discovery Queue expansion inside Steamworks. If those signals move together, TikTok Steam discovery is working. If you are still deciding whether to commit, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you need structured support, our breakdown of who can help you with TikTok for your Steam game explains what agency partnership looks like.\\n\\nDiscovery works when short form experimentation, store page optimization, Regional Pricing logic, and launch sequencing are integrated and measured through Steamworks. This is where TrapPlan typically supports indie teams, aligning short video strategy with algorithm literacy so discovery becomes repeatable, not accidental.",
+            "You stay sane by treating short video, including TikTok and YouTube Shorts, as part of a broader growth architecture rather than a single platform bet. If you are investing in TikTok indie game marketing, measure its impact through Wishlist Velocity trends, Conversion Rate stability, and Discovery Queue expansion inside Steamworks. If those signals move together, TikTok Steam discovery is working. If you are still deciding whether to commit, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you need structured support, our breakdown of who can help you with TikTok for your Steam game explains what agency partnership looks like.\\n\\nDiscovery works when short form experimentation, store page optimization, Regional Pricing logic, and launch sequencing are integrated and measured through Steamworks.",
         },
       ],
     },
@@ -268,7 +268,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 11,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog9.avif",
     cardArticle: {
       title: "How Many Short Videos Does A Steam Game Need For Stable Wishlist Growth",
@@ -326,7 +326,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while deciding how many short videos to produce?",
           answer:
-            "You stay sane by replacing the obsession with a single number with a structured framework. The question how many short videos for Steam wishlists only makes sense when tied to measurable Steamworks outcomes. Ten videos test positioning. Twenty begin to reveal patterns. Thirty or more structured uploads often create the density required for stable Wishlist Velocity and confident Discovery Queue scaling. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you have the volume, that guide connects content quantity to Steamworks outcomes.\\n\\nThis is why TrapPlan builds short form campaigns in coordinated batches, including our TikTok package structured around twenty videos as a baseline testing layer. Those twenty are not the finish line, they are the foundation for signal generation. From there, refinement and scaling continue based on Conversion Rate behavior, Regional Pricing response, and algorithm feedback. The goal is not to hit a content quota. The goal is to produce consistent data that the Steam Algorithm can compound into sustainable wishlist growth.",
+            "You stay sane by replacing the obsession with a single number with a structured framework. The question how many short videos for Steam wishlists only makes sense when tied to measurable Steamworks outcomes. Ten videos test positioning. Twenty begin to reveal patterns. Thirty or more structured uploads often create the density required for stable Wishlist Velocity and confident Discovery Queue scaling. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you have the volume, that guide connects content quantity to Steamworks outcomes.\\n\\nThose twenty are not the finish line, they are the foundation for signal generation. From there, refinement and scaling continue based on Conversion Rate behavior, Regional Pricing response, and algorithm feedback. The goal is not to hit a content quota. The goal is to produce consistent data that the Steam Algorithm can compound into sustainable wishlist growth.",
         },
       ],
     },
@@ -342,7 +342,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog8.avif",
     cardArticle: {
       title: "How Short Videos Influence Steam Wishlists",
@@ -400,7 +400,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while testing short videos for Steam wishlist growth?",
           answer:
-            "You stay sane by treating short videos as part of a broader Steam growth framework. If you have already explored our breakdown on whether TikTok can increase Steam wishlists or our analysis of how to promote a Steam game on TikTok in 2026, you know the pattern. Traffic is useful only when it produces stable in platform behavior that the Steam Algorithm can scale.\\n\\nDefine hypotheses, test hooks in batches, monitor Conversion Rate, and map traffic waves to Wishlist Velocity inside Steamworks. Short form influence becomes visible only when measured against algorithm response. This is where TrapPlan typically supports PC and Console teams, integrating TikTok and Shorts experimentation with Steam data so short videos generate structured signals that compound across Discovery Queue exposure and long term wishlist growth.",
+            "You stay sane by treating short videos as part of a broader Steam growth framework. If you have already explored our breakdown on whether TikTok can increase Steam wishlists or our analysis of how to promote a Steam game on TikTok in 2026, you know the pattern. Traffic is useful only when it produces stable in platform behavior that the Steam Algorithm can scale.\\n\\nDefine hypotheses, test hooks in batches, monitor Conversion Rate, and map traffic waves to Wishlist Velocity inside Steamworks. Short form influence becomes visible only when measured against algorithm response.",
         },
       ],
     },
@@ -416,7 +416,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog7.avif",
     cardArticle: {
       title: "How To Promote A Steam Game On TikTok In 2026",
@@ -474,7 +474,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while promoting my Steam game on TikTok?",
           answer:
-            "You stay sane by treating TikTok as part of a structured Steam growth system, not as a separate social experiment. If you have already explored whether short form video can drive wishlists or why external traffic sometimes fails to convert, you know the pattern. Traffic only matters when it produces consistent in platform behavior. Our guide on TikTok video formats that work best for Steam games covers which structures produce the most stable Conversion Rate. And if you want to understand how to turn TikTok views into real Steam traffic, that breakdown connects creative decisions to Steamworks outcomes. If you need hands on support, our analysis of who can help you with TikTok for your Steam game explains what structured agency partnership looks like.\\n\\nPromotion works when short form creative, Capsule Art testing, Metadata clarity, Regional Pricing logic, and launch sequencing are aligned around measurable Conversion Rate and Wishlist Velocity goals. This is where TrapPlan typically operates as a TikTok agency for Steam games, integrating short form testing directly with Steamworks data so attention becomes signal and signal becomes scalable growth.",
+            "You stay sane by treating TikTok as part of a structured Steam growth system, not as a separate social experiment. If you have already explored whether short form video can drive wishlists or why external traffic sometimes fails to convert, you know the pattern. Traffic only matters when it produces consistent in platform behavior. Our guide on TikTok video formats that work best for Steam games covers which structures produce the most stable Conversion Rate. And if you want to understand how to turn TikTok views into real Steam traffic, that breakdown connects creative decisions to Steamworks outcomes. If you need hands on support, our analysis of who can help you with TikTok for your Steam game explains what structured agency partnership looks like.\\n\\nPromotion works when short form creative, Capsule Art testing, Metadata clarity, Regional Pricing logic, and launch sequencing are aligned around measurable Conversion Rate and Wishlist Velocity goals.",
         },
       ],
     },
@@ -486,11 +486,11 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     emoji: "🤝",
     date: "2026-02-12",
     excerpt:
-      "Looking for a TikTok agency for Steam games? This card-style breakdown covers what TikTok for game marketing actually means in 2026, why generic agencies fail, how structured short form testing connects to Wishlist Velocity and Conversion Rate, and how TrapPlan builds TikTok campaigns aligned with Steamworks data.",
+      "Looking for a TikTok agency for Steam games? This card-style breakdown covers what TikTok for game marketing actually means in 2026, why generic agencies fail, and how structured short form testing connects to Wishlist Velocity and Conversion Rate.",
     readingMinutes: 9,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog6.avif",
     cardArticle: {
       title: "Who Can Help You With TikTok For Your Steam Game",
@@ -542,13 +542,13 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "who-can-help",
           question: "So who can actually help me do this properly?",
           answer:
-            "You need a partner who operates as a TikTok agency for Steam games, not a generic content studio. At TrapPlan, TikTok is treated as part of a broader wishlist acquisition system that also includes store page optimization, Capsule Art testing, and Metadata refinement. Our TikTok package is organized around twenty coordinated videos that test multiple hooks and gameplay angles while mapping outbound behavior to Conversion Rate and Wishlist Velocity inside Steamworks. The objective is not content for the sake of content, it is measurable TikTok Steam wishlists supported by algorithm learning and Discovery Queue expansion.\\n\\nIf you have read our breakdowns on whether short form can drive wishlists or why external traffic sometimes fails to convert, you already know the core principle. Traffic is only valuable when it produces consistent in platform behavior. TrapPlan builds TikTok campaigns around that exact principle.",
+            "You need a partner who operates as a TikTok agency for Steam games, not a generic content studio. Treat TikTok as part of a broader wishlist acquisition system that also includes store page optimization, Capsule Art testing, and Metadata refinement. The objective is not content for the sake of content, it is measurable TikTok Steam wishlists supported by algorithm learning and Discovery Queue expansion.\\n\\nIf you have read our breakdowns on whether short form can drive wishlists or why external traffic sometimes fails to convert, you already know the core principle. Traffic is only valuable when it produces consistent in platform behavior.",
         },
         {
           id: "stay-sane",
           question: "How do I stay sane while launching TikTok for my game?",
           answer:
-            "You stay sane by removing guesswork and working with a system that connects creative testing to Steam data. TikTok for game marketing works when it is integrated with store page optimization, Capsule Art testing, Metadata clarity, Regional Pricing logic, and launch sequencing. That integration is what turns short form from a trend into a repeatable growth engine. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you commit, that guide connects creative decisions to Steamworks outcomes. Our breakdown of TikTok video formats that work best for Steam games explains which structures produce the most stable Conversion Rate at scale.\\n\\nTrapPlan exists to build that engine. Instead of chasing random views, we align short form production with Steamworks metrics so your TikToks generate structured signals that the Steam Algorithm can scale into sustainable Wishlist Velocity before and during launch.",
+            "You stay sane by removing guesswork and working with a system that connects creative testing to Steam data. TikTok for game marketing works when it is integrated with store page optimization, Capsule Art testing, Metadata clarity, Regional Pricing logic, and launch sequencing. That integration is what turns short form from a trend into a repeatable growth engine. If you are still deciding whether to invest in short form at all, our guide on should you launch TikTok for your Steam game covers the decision framework. And if you want to understand how to turn TikTok views into real Steam traffic once you commit, that guide connects creative decisions to Steamworks outcomes. Our breakdown of TikTok video formats that work best for Steam games explains which structures produce the most stable Conversion Rate at scale.\\n\\nInstead of chasing random views, we align short form production with Steamworks metrics so your TikToks generate structured signals that the Steam Algorithm can scale into sustainable Wishlist Velocity before and during launch.",
         },
       ],
     },
@@ -564,7 +564,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 9,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog5.avif",
     cardArticle: {
       title: "Can TikTok and YouTube Shorts Increase Steam Wishlists",
@@ -622,7 +622,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while testing TikTok and YouTube Shorts?",
           answer:
-            "You stay sane by treating short form video as a structured acquisition system, not a creative gamble. TikTok for game marketing works when testing is deliberate. Instead of uploading random clips, build batches of controlled experiments that test different hooks, gameplay angles, and audience segments while tracking outbound CTR and resulting Wishlist Velocity inside Steamworks.\\n\\nThis is exactly why we structured our TikTok package around twenty videos designed to generate comparable data across multiple creative directions. The goal is not to chase virality but to understand which format produces qualified TikTok Steam wishlists without damaging Conversion Rate. When short form campaigns are aligned with Capsule Art, Metadata clarity, Regional Pricing expectations, and launch sequencing, the Steam Algorithm receives consistent signals. Attention becomes measurable intent, and measurable intent becomes sustainable wishlist growth before launch.",
+            "You stay sane by treating short form video as a structured acquisition system, not a creative gamble. TikTok for game marketing works when testing is deliberate. Instead of uploading random clips, build batches of controlled experiments that test different hooks, gameplay angles, and audience segments while tracking outbound CTR and resulting Wishlist Velocity inside Steamworks.\\n\\nThe goal is not to chase virality but to understand which format produces qualified TikTok Steam wishlists without damaging Conversion Rate. When short form campaigns are aligned with Capsule Art, Metadata clarity, Regional Pricing expectations, and launch sequencing, the Steam Algorithm receives consistent signals. Attention becomes measurable intent, and measurable intent becomes sustainable wishlist growth before launch.",
         },
       ],
     },
@@ -638,7 +638,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 8,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog3.avif",
     cardArticle: {
       title: "Should You Launch TikTok For Your Steam Game",
@@ -696,7 +696,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while deciding whether to launch TikTok?",
           answer:
-            "You stay sane by treating TikTok for game marketing as a measurable acquisition layer, not a cultural obligation. If your Steam fundamentals are strong, TikTok can accelerate Wishlist Velocity, generate qualified TikTok Steam wishlists, and reinforce Discovery Queue learning. If your fundamentals are weak, fix Conversion Rate, Capsule Art clarity, and Metadata positioning first. TikTok amplifies what already exists.\\n\\nThis is where Trap Plan usually supports teams, aligning short form strategy with Steamworks data, pricing logic, Regional Pricing expectations, and launch sequencing so TikTok becomes a structured growth lever instead of a distraction.",
+            "You stay sane by treating TikTok for game marketing as a measurable acquisition layer, not a cultural obligation. If your Steam fundamentals are strong, TikTok can accelerate Wishlist Velocity, generate qualified TikTok Steam wishlists, and reinforce Discovery Queue learning. If your fundamentals are weak, fix Conversion Rate, Capsule Art clarity, and Metadata positioning first. TikTok amplifies what already exists.",
         },
       ],
     },
@@ -713,7 +713,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 9,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/blog4.avif",
     cardArticle: {
       title:
@@ -771,7 +771,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           question:
             "How do I stay sane while testing TikTok and YouTube Shorts?",
           answer:
-            "You stay sane by treating TikTok and YouTube Shorts as structured campaigns, not random uploads. Consistency matters more than one viral spike, which is why structured production frameworks outperform isolated experiments. This is exactly how we approach short form at Trap Plan through our TikTok package built around twenty videos designed to test multiple hooks, gameplay angles, and audience segments in a controlled way. Instead of hoping for viral luck, the goal is to generate comparable data across creatives, measure outbound CTR, track Wishlist Velocity after each wave, and observe how Conversion Rate behaves inside Steamworks.\n\nWhen TikTok Steam wishlists start rising in correlation with stable Discovery Queue behavior and healthy CR, you know the system is learning. When views rise but Steam signals stay flat, the creative is entertaining but not qualifying. The goal is not to go viral, it is to teach the Steam Algorithm who cares about your game. That is where disciplined short form strategy turns attention into signal, and signal into sustainable wishlist growth before launch.",
+            "You stay sane by treating TikTok and YouTube Shorts as structured campaigns, not random uploads. Consistency matters more than one viral spike, which is why structured production frameworks outperform isolated experiments. Instead of hoping for viral luck, the goal is to generate comparable data across creatives, measure outbound CTR, track Wishlist Velocity after each wave, and observe how Conversion Rate behaves inside Steamworks.\n\nWhen TikTok Steam wishlists start rising in correlation with stable Discovery Queue behavior and healthy CR, you know the system is learning. When views rise but Steam signals stay flat, the creative is entertaining but not qualifying. The goal is not to go viral, it is to teach the Steam Algorithm who cares about your game. That is where disciplined short form strategy turns attention into signal, and signal into sustainable wishlist growth before launch.",
         },
       ],
     },
@@ -787,7 +787,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 7,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/how-to-know-marketing-for-your-games-works-before-release.avif",
     cardArticle: {
       title: "How To Know Marketing for your games Works Before Release",
@@ -845,7 +845,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while reading all this data?",
           answer:
-            "You stay sane by replacing superstition with signal. There is no magic answer to how many wishlists before launch guarantees success on PC or Console. Pre release confidence comes from understanding Wishlist Velocity trends, Conversion Rate behavior, and how the Steam Algorithm responds inside Steamworks. This is where Trap Plan usually comes in, helping teams translate wishlist data into decisions instead of myths, so launch expectations stay grounded long before release.",
+            "You stay sane by replacing superstition with signal. There is no magic answer to how many wishlists before launch guarantees success on PC or Console. Pre release confidence comes from understanding Wishlist Velocity trends, Conversion Rate behavior, and how the Steam Algorithm responds inside Steamworks.",
         },
       ],
     },
@@ -866,7 +866,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 7,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/how-important-is-price-in-a-pc-console-game-growth-strategy.avif",
     cardArticle: {
       title: "How Important Is Price In A PC Console Game Growth Strategy",
@@ -924,7 +924,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while figuring this out?",
           answer:
-            "You stay sane by treating price as part of a system, not a moral judgment on your game. Growth becomes predictable when pricing, Metadata, Regional Pricing, Steamworks configuration, Capsule Art testing, and launch sequencing are designed together. This is where Trap Plan usually steps in, not to guess the perfect number, but to build the conditions where the right price reveals itself through Wishlist Velocity, Conversion Rate stability, and Steam Algorithm feedback instead of anxiety.",
+            "You stay sane by treating price as part of a system, not a moral judgment on your game. Growth becomes predictable when pricing, Metadata, Regional Pricing, Steamworks configuration, Capsule Art testing, and launch sequencing are designed together.",
         },
       ],
     },
@@ -945,7 +945,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 9,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/promote-a-game-without-a-budget-cover.avif",
     cardArticle: {
       title: "Can you actually promote a game without a budget, relying solely on \"virality\"?",
@@ -1003,7 +1003,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
           id: "stay-sane",
           question: "How do I stay sane while trying to control all metrics and feedback alone?",
           answer:
-            "Game marketing in 2026 has become a full scale operational data job where it is easy to get buried in spreadsheets and lose sight of the game itself. This is exactly why Trap Plan exists: it is your navigator in the world of Steam marketing that translates dry Steamworks figures into human language.\n\nInstead of intuitively changing tags or guessing why your CTR dropped, you get a clear roadmap from page audits and Metadata optimization to festival release strategies. We at Trap Plan have already made every possible mistake while working with algorithms, so we help you focus on the most important part, development, while we handle the growth of your Wishlist Velocity.",
+            "Game marketing in 2026 has become a full scale operational data job where it is easy to get buried in spreadsheets and lose sight of the game itself.\n\nInstead of intuitively changing tags or guessing why your CTR dropped, you get a clear roadmap from page audits and Metadata optimization to festival release strategies.",
         },
       ],
     },
@@ -1025,7 +1025,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 10,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/make-a-great-game-avoid-a-flop-cover.avif",
     cardArticle: {
       title:
@@ -1130,7 +1130,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 7,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/driving-traffic-but-wishlists-cover.avif",
     cardArticle: {
       title: "I am driving traffic but my wishlists are standing still",
@@ -1209,7 +1209,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 8,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/steam-next-fest-the-masterclass-in-discovery.avif",
     content: [
       {
@@ -1228,7 +1228,7 @@ export const MANUAL_BLOG_POSTS: BlogPost[] = [
     readingMinutes: 7,
     category: "Steam",
     authorName: "Pavel Beresnev",
-    authorRole: "CEO Trap Plan Agency, Marketing Expert",
+    authorRole: "CEO TrapPlan, Marketing Expert",
     cover: "/images/steam-next-fest-2026-the-ultimate-strategy-guide.avif",
     cardArticle: {
       title: "Steam Next Fest 2026: The Ultimate Strategy Guide",
