@@ -7,8 +7,6 @@ import { trackOnce } from "@/lib/track";
 import type { Locale } from "@/lib/i18n.shared";
 
 const START: DealInput = { price: 15, copies: 12000, spend: 7000 };
-/** Columns narrower than this (percent) can't hold their label. */
-const MIN_LABEL_WIDTH = 22;
 /** Lines the chart's first column up with the page container. */
 const CONTAINER_INSET = "max(24px, calc((100vw - 1280px) / 2 + 32px))";
 
@@ -50,8 +48,8 @@ function Slider({ id, label, value, shown, min, max, step, onChange }: SliderPro
 }
 
 /**
- * The pink block hanging from the hero is TrapPlan's share of Steam revenue,
- * drawn to scale: depth is the percentage, width is copies sold.
+ * The pink blocks hanging from the page header are our share, with depth drawn
+ * to scale. The columns keep equal widths so both stages stay readable.
  */
 export default function DealCalculator({
   locale,
@@ -72,54 +70,36 @@ export default function DealCalculator({
 
   const hasSwitched = result.switchCopies < input.copies;
   const columns = [
-    { share: DEAL.shareStart, from: 0, until: Math.min(result.switchCopies, input.copies) },
-    { share: DEAL.shareAfter, from: result.switchCopies, until: input.copies },
-  ]
-    .filter((col) => col.until > col.from)
-    .map((col) => ({ ...col, width: ((col.until - col.from) / input.copies) * 100 }));
+    { share: DEAL.shareStart, label: copy.firstCopies.replace("{n}", number.format(result.switchCopies)) },
+    { share: DEAL.shareAfter, label: copy.laterCopies },
+  ];
 
   return (
     <section id="deal" className="border-b border-[rgba(244,241,234,0.1)]">
-      <div className="-mt-px flex h-[300px] md:h-[380px]" aria-hidden="true">
-        {columns.map((col, i) => (
-          <div
-            key={i}
-            className="relative flex min-w-0 flex-col transition-[width] duration-200"
-            style={{ width: `${col.width}%` }}
-          >
-            <div
-              className="flex items-end overflow-hidden bg-brand px-4 pb-1 transition-[height] duration-200 md:px-8"
-              style={{ height: `${col.share}%`, paddingLeft: i === 0 ? CONTAINER_INSET : undefined, marginLeft: i > 0 ? -1 : undefined }}
-            >
-              {col.width >= MIN_LABEL_WIDTH ? (
-                <span className="whitespace-nowrap font-display text-[14px] font-bold leading-tight text-void md:text-[18px]">
-                  {i === 0 ? `${copy.ourShare} ` : ""}
-                  {col.share}%
+      <div className="-mt-px grid h-[250px] grid-cols-2 md:h-[320px]" aria-hidden="true">
+        {columns.map((col, i) => {
+          const inset = { paddingLeft: i === 0 ? CONTAINER_INSET : undefined };
+          return (
+            <div key={col.share} className="flex min-w-0 flex-col">
+              <div
+                className={`flex items-end bg-brand px-4 pb-1 md:px-8 ${i > 0 ? "-ml-px" : ""}`}
+                style={{ height: `${col.share}%`, ...inset }}
+              >
+                <span className="font-display text-[14px] font-bold leading-tight text-void md:text-[18px]">
+                  {copy.ourShare} {col.share}%
                 </span>
-              ) : null}
+              </div>
+              <div
+                className={`flex-1 px-4 pt-5 md:px-8 md:pt-7 ${i > 0 ? "border-l border-[rgba(244,241,234,0.2)]" : ""}`}
+                style={inset}
+              >
+                <div className="text-[14px] leading-[1.35] text-bone md:text-[18px]">{col.label}</div>
+                <div className="mt-3 text-[14px] text-[#b6b0a6] md:text-[16px]">{copy.youKeep}</div>
+                <div className="font-anton text-[52px] leading-none text-bone md:text-[96px]">{100 - col.share}%</div>
+              </div>
             </div>
-            <div
-              className={`flex flex-1 flex-col justify-between overflow-hidden px-4 py-4 md:px-8 md:py-6 ${
-                i > 0 ? "border-l border-dashed border-[rgba(244,241,234,0.3)]" : ""
-              }`}
-              style={{ paddingLeft: i === 0 ? CONTAINER_INSET : undefined }}
-            >
-              {col.width >= MIN_LABEL_WIDTH ? (
-                <>
-                  <div>
-                    <div className="text-[14px] text-[#b6b0a6] md:text-[16px]">{copy.youKeep}</div>
-                    <div className="font-anton text-[52px] leading-none text-bone md:text-[104px]">
-                      {100 - col.share}%
-                    </div>
-                  </div>
-                  <div className="text-right text-[13px] leading-tight tabular-nums text-[#b6b0a6] md:text-[15px]">
-                    {number.format(col.until)} {copy.copiesSold}
-                  </div>
-                </>
-              ) : null}
-            </div>
-          </div>
-        ))}
+          );
+        })}
       </div>
 
       <div className="border-t border-[rgba(244,241,234,0.1)]">
