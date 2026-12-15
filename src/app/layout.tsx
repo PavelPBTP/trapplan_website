@@ -89,21 +89,13 @@ export default async function RootLayout({
     { label: t(locale, "nav.about_us"), href: withLocale(locale, "/about-us") },
   ];
 
-  // suppressHydrationWarning: browser extensions and GTM may inject attributes before React hydrates
+  // suppressHydrationWarning: browser extensions may inject attributes before React hydrates
   return (
     <html lang={locale} className={fontVariables} suppressHydrationWarning>
       <head>
         <StructuredData locale={locale} />
       </head>
       <body className="antialiased" suppressHydrationWarning>
-        <noscript>
-          <iframe
-            src="https://www.googletagmanager.com/ns.html?id=GTM-M72W2WJX"
-            height="0"
-            width="0"
-            style={{ display: "none", visibility: "hidden" }}
-          />
-        </noscript>
         <a
           href="#main-content"
           className="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-[#F0224E] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
