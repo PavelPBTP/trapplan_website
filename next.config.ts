@@ -1,4 +1,5 @@
 import type { NextConfig } from "next";
+import { SHOW_CASES } from "./src/lib/flags";
 
 const RETIRED_PATHS = [
   "/publishing",
@@ -17,6 +18,8 @@ const RETIRED_PATHS = [
   "/paid-ads-setup",
   "/gameplay-trailer",
 ];
+
+const CASE_PATHS = ["/our-cases", "/studios-cases/:slug*", "/studios/:slug*"];
 
 const nextConfig: NextConfig = {
   /* config options here */
@@ -59,6 +62,11 @@ const nextConfig: NextConfig = {
       ...RETIRED_PATHS.flatMap((path) => [
         { source: path, destination: "/en", permanent: true },
         { source: `/:locale(en|es|it|fr|de|zh)${path}`, destination: "/:locale", permanent: true },
+      ]),
+      // Temporary on purpose: the case pages may come back, see src/lib/flags.ts.
+      ...(SHOW_CASES ? [] : CASE_PATHS).flatMap((path) => [
+        { source: path, destination: "/en", permanent: false },
+        { source: `/:locale(en|es|it|fr|de|zh)${path}`, destination: "/:locale", permanent: false },
       ]),
       {
         source: "/wishlist-calculator",

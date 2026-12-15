@@ -5,6 +5,7 @@ import { t } from "@/lib/copy";
 import { PARTNER_COPY } from "@/lib/copy/partner";
 import { CAMPAIGNS, NEW_PLAYERS } from "@/lib/data/campaigns";
 import { TOOLS } from "@/lib/data/tools";
+import { SHOW_CASES } from "@/lib/flags";
 import { getRequestLocale } from "@/lib/i18n.server";
 import { withLocale } from "@/lib/i18n.shared";
 
@@ -62,33 +63,37 @@ export default async function Home() {
           </div>
         </section>
 
-        <section className="border-b border-[rgba(244,241,234,0.14)]">
-          <div className={`${wrap} grid grid-cols-2 gap-x-6 gap-y-7 py-10 sm:grid-cols-3 lg:grid-cols-[1.1fr_1.3fr_1fr_0.7fr] lg:items-center`}>
-            <div className="col-span-2 sm:col-span-3 lg:col-span-1">
-              <h2 className="font-display text-[21px] font-semibold text-bone">{home.figures.title}</h2>
-              <p className="mt-1 max-w-[34ch] text-[14px] leading-[1.45] text-[#b6b0a6]">{home.figures.note}</p>
-            </div>
-            {figures.map(([value, label], i) => (
-              <p key={label} className={`text-[15px] leading-[1.4] text-[#b6b0a6] ${i === 0 ? "col-span-2 sm:col-span-1" : ""}`}>
-                <span className="block font-anton text-[44px] leading-[1.1] tabular-nums text-bone lg:text-[52px]">{number.format(value)}</span>
-                {label}
-              </p>
-            ))}
-          </div>
-        </section>
+        {SHOW_CASES ? (
+          <>
+            <section className="border-b border-[rgba(244,241,234,0.14)]">
+              <div className={`${wrap} grid grid-cols-2 gap-x-6 gap-y-7 py-10 sm:grid-cols-3 lg:grid-cols-[1.1fr_1.3fr_1fr_0.7fr] lg:items-center`}>
+                <div className="col-span-2 sm:col-span-3 lg:col-span-1">
+                  <h2 className="font-display text-[21px] font-semibold text-bone">{home.figures.title}</h2>
+                  <p className="mt-1 max-w-[34ch] text-[14px] leading-[1.45] text-[#b6b0a6]">{home.figures.note}</p>
+                </div>
+                {figures.map(([value, label], i) => (
+                  <p key={label} className={`text-[15px] leading-[1.4] text-[#b6b0a6] ${i === 0 ? "col-span-2 sm:col-span-1" : ""}`}>
+                    <span className="block font-anton text-[44px] leading-[1.1] tabular-nums text-bone lg:text-[52px]">{number.format(value)}</span>
+                    {label}
+                  </p>
+                ))}
+              </div>
+            </section>
 
-        <section className={`${wrap} py-16 lg:py-20`}>
-          <div className="mb-9 flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
-            <div>
-              <h2 className={`${h2} text-bone`}>{copy.track.title}</h2>
-              <p className="mt-3 max-w-[64ch] text-[16px] leading-[1.55] text-[#b6b0a6]">{copy.track.intro}</p>
-            </div>
-            <Link href={withLocale(locale, "/our-cases")} className={`text-[16px] text-bone ${textLink}`}>
-              {t(locale, "cases.cta_view_all")}
-            </Link>
-          </div>
-          <CampaignGrid locale={locale} copy={home.catalog} viewsLabel={home.figures.views} />
-        </section>
+            <section className={`${wrap} py-16 lg:py-20`}>
+              <div className="mb-9 flex flex-wrap items-end justify-between gap-x-10 gap-y-4">
+                <div>
+                  <h2 className={`${h2} text-bone`}>{copy.track.title}</h2>
+                  <p className="mt-3 max-w-[64ch] text-[16px] leading-[1.55] text-[#b6b0a6]">{copy.track.intro}</p>
+                </div>
+                <Link href={withLocale(locale, "/our-cases")} className={`text-[16px] text-bone ${textLink}`}>
+                  {t(locale, "cases.cta_view_all")}
+                </Link>
+              </div>
+              <CampaignGrid locale={locale} copy={home.catalog} viewsLabel={home.figures.views} />
+            </section>
+          </>
+        ) : null}
 
         <div className="bg-bone text-void">
           <section id="fit" className={`${wrap} grid gap-14 pb-16 pt-16 lg:grid-cols-2 lg:gap-20 lg:pt-20`}>

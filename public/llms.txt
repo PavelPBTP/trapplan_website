@@ -38,11 +38,6 @@ This file is an AI-oriented directory of the most useful, up-to-date pages on ht
 - [Steam Influencer Planner](https://www.trapplan.com/steam-influencers-planner)
 - [Steam Festival Planner](https://www.trapplan.com/steam-festival-planner)
 
-## Case studies
-- [Our cases](https://www.trapplan.com/our-cases)
-- [Studio cases](https://www.trapplan.com/studios-cases/*)
-- [Studios](https://www.trapplan.com/studios/*)
-
 ## Blog (guides and articles)
 - [Blog index](https://www.trapplan.com/blog)
 - [Blog post pages](https://www.trapplan.com/blog/*)
