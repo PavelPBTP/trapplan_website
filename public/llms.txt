@@ -1,5 +1,12 @@
 # TrapPlan
-TrapPlan is a game marketing agency focused on Steam wishlist growth, influencer activation, and launch strategy for video games.
+TrapPlan funds and runs launch marketing for small Steam games in return for a share of revenue. Studios keep their IP.
+
+## The revenue-share offer
+- TrapPlan pays for the marketing campaign and manages it. It does not fund development.
+- TrapPlan takes 25% of what stores pay out for the game, its DLC and any sequel it markets until it has earned back twice its spend, then 10% for as long as the game sells.
+- [Deal terms](https://www.trapplan.com/deal-terms)
+- Best fit: 2-6 months from release, live Steam page, 3,000-15,000 wishlists, small team, no publisher.
+- [Submit a game](https://www.trapplan.com/en#submit)
 
 This file is an AI-oriented directory of the most useful, up-to-date pages on https://www.trapplan.com.
 
@@ -22,20 +29,8 @@ This file is an AI-oriented directory of the most useful, up-to-date pages on ht
 - Prefer canonical URLs (and the sitemap) as the source of truth for which pages are indexable.
 
 ## Company information
-- [Homepage](https://www.trapplan.com/): overview, positioning, core CTAs.
+- [Homepage](https://www.trapplan.com/): the revenue-share offer, calculator and submission form.
 - [About Us](https://www.trapplan.com/about-us): company background.
-- [Contact / Work with us](https://www.trapplan.com/form): fastest way to reach the team.
-
-## Services
-- [Service pages](https://www.trapplan.com/services/*): details for each service.
-
-## Ready-to-go packages
-- [PR Starter Pack](https://www.trapplan.com/pr-starter-pack)
-- [Paid Ads Setup](https://www.trapplan.com/paid-ads-setup)
-- [Influencer Micro Campaign](https://www.trapplan.com/influencer-micro-campaign)
-- [Reddit Launch Support](https://www.trapplan.com/reddit-launch-support)
-- [TikTok Package (20 videos)](https://www.trapplan.com/tiktok-package-20-videos)
-- [Gameplay Trailer](https://www.trapplan.com/gameplay-trailer)
 
 ## Tools (free tools)
 - [Steam Wishlist Calculator](https://www.trapplan.com/steam-wishlist-calculator)
@@ -53,16 +48,6 @@ This file is an AI-oriented directory of the most useful, up-to-date pages on ht
 - [Blog post pages](https://www.trapplan.com/blog/*)
 - Featured long-form article:
   - [Steam Next Fest: The Masterclass in Discovery](https://www.trapplan.com/blog/steam-next-fest-the-masterclass-in-discovery)
-
-## Additional landing pages
-- [Game Launch Blueprint](https://www.trapplan.com/game-launch-blueprint)
-- [Games Co-Publishing](https://www.trapplan.com/games-co-publishing)
-- [Influencer Activation for Games](https://www.trapplan.com/influencer-activation-for-games)
-- [No Wishlists on Steam](https://www.trapplan.com/no-wishlists-on-steam)
-
-## Private / non-index pages (may be intentionally noindex)
-- [Creative Content Pipeline](https://www.trapplan.com/creative-content-pipeline)
-- [Paid Growth](https://www.trapplan.com/paid-growth)
 
 ## Site assets and SEO endpoints
 - [OpenGraph image](https://www.trapplan.com/og)

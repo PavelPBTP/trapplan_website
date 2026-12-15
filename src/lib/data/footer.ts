@@ -7,17 +7,6 @@ export const FOOTER_LINKS: {
   links: FooterLink[];
 }[] = [
   {
-    titleKey: "footer.group.ready_packages",
-    links: [
-      { labelKey: "packages.card.reddit.title", href: "/reddit-launch-support" },
-      { labelKey: "packages.card.pr_starter.title", href: "/pr-starter-pack" },
-      { labelKey: "packages.card.influencer_micro.title", href: "/influencer-micro-campaign" },
-      { labelKey: "packages.card.tiktok_20.title", href: "/tiktok-package-20-videos" },
-      { labelKey: "packages.card.paid_ads_setup.title", href: "/paid-ads-setup" },
-      { labelKey: "packages.card.gameplay_trailer.title", href: "/gameplay-trailer" },
-    ],
-  },
-  {
     titleKey: "footer.group.free_tools",
     links: [
       { labelKey: "tools.steam_wishlist_calculator.name", href: "/steam-wishlist-calculator" },
@@ -32,8 +21,6 @@ export const FOOTER_LINKS: {
       { labelKey: "nav.about_us", href: "/about-us" },
       { labelKey: "nav.our_cases", href: "/our-cases" },
       { labelKey: "nav.blog", href: "/blog" },
-      { labelKey: "footer.link.no_wishlists", href: "/no-wishlists-on-steam" },
-      { labelKey: "cta.work_with_us", href: "/form" },
     ],
   },
   {

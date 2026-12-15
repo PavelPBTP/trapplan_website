@@ -1,118 +1,43 @@
-/* eslint-disable @next/next/no-img-element */
-import Script from "next/script";
+"use client";
 
+import { useEffect } from "react";
+import { allowedTracking, type ConsentPreference } from "@/lib/consent";
+import { applyConsent } from "@/lib/trackers";
+
+const IUBENDA_SRC = "https://cdn.iubenda.com/cs/iubenda_cs.js";
+
+type IubendaWindow = Window & { _iub?: unknown[] & { csConfiguration?: unknown } };
+
+/**
+ * Shows the iubenda cookie banner and starts trackers only after the visitor agrees.
+ * Google Tag Manager is left out on purpose: its container loads a second banner
+ * and fires the Reddit pixel without asking.
+ */
 export default function Analytics() {
-  return (
-    <>
-      {/* Google Tag Manager */}
-      <Script id="gtm-script" strategy="lazyOnload">
-        {`(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
-new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
-j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
-'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
-})(window,document,'script','dataLayer','GTM-M72W2WJX');`}
-      </Script>
+  useEffect(() => {
+    if (document.querySelector(`script[src="${IUBENDA_SRC}"]`)) return;
 
-      {/* Google Analytics 4 */}
-      <Script
-        src="https://www.googletagmanager.com/gtag/js?id=G-7WXJZK7F4L"
-        strategy="lazyOnload"
-      />
-      <Script id="ga4-script" strategy="lazyOnload">
-        {`
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-          gtag('config', 'G-7WXJZK7F4L');
-        `}
-      </Script>
+    const w = window as IubendaWindow;
+    w._iub = w._iub ?? [];
+    // Banner texts, purposes and US rules come from the iubenda dashboard.
+    w._iub.csConfiguration = {
+      siteId: 3887270,
+      cookiePolicyId: 24291473,
+      lang: "en",
+      storage: { useSiteId: true },
+      googleConsentMode: false,
+      callback: {
+        onPreferenceExpressedOrNotNeeded: (preference: ConsentPreference | null) =>
+          applyConsent(allowedTracking(preference)),
+      },
+    };
 
-      {/* Facebook Pixel */}
-      <Script id="fb-pixel" strategy="lazyOnload">
-        {`
-          !function(f,b,e,v,n,t,s)
-          {if(f.fbq)return;n=f.fbq=function(){n.callMethod?
-          n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-          if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-          n.queue=[];t=b.createElement(e);t.async=!0;
-          t.src=v;s=b.getElementsByTagName(e)[0];
-          s.parentNode.insertBefore(t,s)}(window, document,'script',
-          'https://connect.facebook.net/en_US/fbevents.js');
-          fbq('init', '716455854423705');
-          fbq('track', 'PageView');
-        `}
-      </Script>
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style={{ display: "none" }}
-          src="https://www.facebook.com/tr?id=716455854423705&ev=PageView&noscript=1"
-          alt=""
-        />
-      </noscript>
+    const script = document.createElement("script");
+    script.src = IUBENDA_SRC;
+    script.async = true;
+    script.charset = "UTF-8";
+    document.head.appendChild(script);
+  }, []);
 
-      {/* LinkedIn Insight Tag - Partner ID 7168089 */}
-      <Script id="linkedin-insight-1" strategy="lazyOnload">
-        {`
-          _linkedin_partner_id = "7168089";
-          window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-          window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-        `}
-      </Script>
-      <Script id="linkedin-insight-1-load" strategy="lazyOnload">
-        {`
-          (function(l) {
-            if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
-            window.lintrk.q=[]}
-            var s = document.getElementsByTagName("script")[0];
-            var b = document.createElement("script");
-            b.type = "text/javascript";b.async = true;
-            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-            s.parentNode.insertBefore(b, s);
-          })(window.lintrk);
-        `}
-      </Script>
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style={{ display: "none" }}
-          alt=""
-          src="https://px.ads.linkedin.com/collect/?pid=7168089&fmt=gif"
-        />
-      </noscript>
-
-      {/* LinkedIn Insight Tag - Partner ID 7050836 */}
-      <Script id="linkedin-insight-2" strategy="lazyOnload">
-        {`
-          _linkedin_partner_id = "7050836";
-          window._linkedin_data_partner_ids = window._linkedin_data_partner_ids || [];
-          window._linkedin_data_partner_ids.push(_linkedin_partner_id);
-        `}
-      </Script>
-      <Script id="linkedin-insight-2-load" strategy="lazyOnload">
-        {`
-          (function(l) {
-            if (!l){window.lintrk = function(a,b){window.lintrk.q.push([a,b])};
-            window.lintrk.q=[]}
-            var s = document.getElementsByTagName("script")[0];
-            var b = document.createElement("script");
-            b.type = "text/javascript";b.async = true;
-            b.src = "https://snap.licdn.com/li.lms-analytics/insight.min.js";
-            s.parentNode.insertBefore(b, s);
-          })(window.lintrk);
-        `}
-      </Script>
-      <noscript>
-        <img
-          height="1"
-          width="1"
-          style={{ display: "none" }}
-          alt=""
-          src="https://px.ads.linkedin.com/collect/?pid=7050836&fmt=gif"
-        />
-      </noscript>
-    </>
-  );
+  return null;
 }

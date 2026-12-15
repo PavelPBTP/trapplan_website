@@ -112,8 +112,8 @@ export default async function StudioPage({
           </h1>
           <p className="mt-5 max-w-3xl text-[18px] leading-[1.6] text-secondary">{s.excerpt}</p>
           <div className="mt-9 flex flex-wrap gap-[14px]">
-            <Button href={withLocale(locale, "/form")} glow>
-              {t(locale, "cta.request_quote")} ↗
+            <Button href={withLocale(locale, "/#submit")} glow>
+              {t(locale, "cta.submit_game")} ↗
             </Button>
             <Button href={withLocale(locale, "/our-cases")} variant="secondary">
               {t(locale, "cases.cta_view_all")} →

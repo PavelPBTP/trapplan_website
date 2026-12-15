@@ -1,4 +1,5 @@
 import { NextResponse } from "next/server";
+import { assessGame, fetchSteamApp, parseAppId, toSteamGame } from "@/lib/steam";
 
 const WINDOW_MS = 60_000;
 const MAX_REQUESTS = 5;
@@ -44,6 +45,21 @@ function isRateLimited(ip: string): boolean {
   return false;
 }
 
+/** Steam facts and fit checks for a submitted game. A failed lookup never blocks the lead. */
+async function describeGame(steamUrl: string, wishlists: string, requestId: string): Promise<string[]> {
+  const appId = parseAppId(steamUrl);
+  if (!appId) return [];
+  try {
+    const data = await fetchSteamApp(appId, AbortSignal.timeout(4000));
+    if (!data) return ["❔ Steam has no public data for this game"];
+    const game = toSteamGame(data);
+    return [`${game.name} (${game.genres.join(", ") || "no genres"})`, ...assessGame(game, wishlists, new Date())];
+  } catch (error) {
+    console.error("Steam lookup failed", { requestId, appId, error });
+    return ["❔ Steam lookup failed, check the page by hand"];
+  }
+}
+
 export async function POST(request: Request) {
   const requestId =
     typeof crypto !== "undefined" && "randomUUID" in crypto
@@ -60,7 +76,7 @@ export async function POST(request: Request) {
 
   try {
     const body = await request.json();
-    const { name, company, email, source, budget, message: leadMessage } = body;
+    const { name, company, email, source, budget, message: leadMessage, steamUrl, wishlists, release } = body;
 
     if (!name || !email) {
       return NextResponse.json(
@@ -76,7 +92,9 @@ export async function POST(request: Request) {
     const valid =
       typeof name === "string" && name.trim().length > 0 && name.length <= 120 &&
       typeof email === "string" && emailRe.test(email) && email.length <= 200 &&
-      within(company, 200) && within(source, 300) && within(budget, 80) && within(leadMessage, 4000);
+      within(company, 200) && within(source, 300) && within(budget, 80) && within(leadMessage, 3000) &&
+      within(wishlists, 40) && within(release, 80) && within(steamUrl, 300) &&
+      (!steamUrl || parseAppId(steamUrl) !== null);
     if (!valid) {
       return NextResponse.json({ error: "Invalid input", requestId }, { status: 400 });
     }
@@ -96,8 +114,13 @@ export async function POST(request: Request) {
       );
     }
 
+    const gameLines = steamUrl ? await describeGame(steamUrl, wishlists ?? "", requestId) : [];
     const receivedAt = new Date().toISOString();
     const optionalLines = [
+      steamUrl ? `🕹 <b>Steam:</b> ${escapeHtml(steamUrl)}` : null,
+      release ? `📅 <b>Release (from form):</b> ${escapeHtml(release)}` : null,
+      wishlists && gameLines.length === 1 ? `⭐ <b>Wishlists:</b> ${escapeHtml(wishlists)}` : null,
+      ...gameLines.map(escapeHtml),
       budget ? `💰 <b>Budget:</b> ${escapeHtml(budget)}` : null,
       leadMessage ? `📝 <b>Message:</b> ${escapeHtml(leadMessage)}` : null,
     ]

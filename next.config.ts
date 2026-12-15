@@ -1,5 +1,24 @@
 import type { NextConfig } from "next";
 
+const RETIRED_PATHS = [
+  "/publishing",
+  "/games-co-publishing",
+  "/form",
+  "/services/:slug*",
+  "/game-launch-blueprint",
+  "/paid-growth",
+  "/creative-content-pipeline",
+  "/influencer-activation-for-games",
+  "/no-wishlists-on-steam",
+  "/reddit-launch-support",
+  "/redditlaunch-support",
+  "/pr-starter-pack",
+  "/influencer-micro-campaign",
+  "/tiktok-package-20-videos",
+  "/paid-ads-setup",
+  "/gameplay-trailer",
+];
+
 const nextConfig: NextConfig = {
   /* config options here */
   turbopack: {
@@ -35,14 +54,14 @@ const nextConfig: NextConfig = {
   },
   async redirects() {
     return [
+      // Retired agency and publishing pages. The revenue-share offer on the home page replaced them.
+      ...RETIRED_PATHS.flatMap((path) => [
+        { source: path, destination: "/en", permanent: true },
+        { source: `/:locale(en|es|it|fr|de|zh)${path}`, destination: "/:locale", permanent: true },
+      ]),
       {
         source: "/wishlist-calculator",
         destination: "/steam-wishlist-calculator",
-        permanent: true,
-      },
-      {
-        source: "/redditlaunch-support",
-        destination: "/reddit-launch-support",
         permanent: true,
       },
     ];

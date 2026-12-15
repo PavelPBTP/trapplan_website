@@ -1,5 +1,5 @@
 import type { Locale } from "@/lib/i18n";
-import { t } from "@/lib/copy";
+import { PARTNER_COPY } from "@/lib/copy/partner";
 
 export default function StructuredData({ locale }: { locale: Locale }) {
   const organizationSchema = {
@@ -9,7 +9,7 @@ export default function StructuredData({ locale }: { locale: Locale }) {
     url: "https://www.trapplan.com",
     logo: "https://www.trapplan.com/images/logo.png",
     description:
-      t(locale, "structured.organization.description"),
+      PARTNER_COPY[locale].meta.description,
     email: "pb@trapplan.com",
     foundingDate: "2020",
     sameAs: [
@@ -20,12 +20,6 @@ export default function StructuredData({ locale }: { locale: Locale }) {
       "@type": "PostalAddress",
     },
     areaServed: "Worldwide",
-    serviceType: [
-      t(locale, "structured.organization.service_type.01"),
-      t(locale, "structured.organization.service_type.02"),
-      t(locale, "structured.organization.service_type.03"),
-      t(locale, "structured.organization.service_type.04"),
-    ],
   };
 
   const websiteSchema = {
@@ -34,7 +28,7 @@ export default function StructuredData({ locale }: { locale: Locale }) {
     name: "TrapPlan",
     url: "https://www.trapplan.com",
     description:
-      t(locale, "structured.website.description"),
+      PARTNER_COPY[locale].meta.description,
     potentialAction: {
       "@type": "SearchAction",
       target: {
@@ -42,75 +36,6 @@ export default function StructuredData({ locale }: { locale: Locale }) {
         urlTemplate: "https://www.trapplan.com/blog?q={search_term_string}",
       },
       "query-input": "required name=search_term_string",
-    },
-  };
-
-  const professionalServiceSchema = {
-    "@context": "https://schema.org",
-    "@type": "ProfessionalService",
-    name: t(locale, "structured.professional_service.name"),
-    image: "https://www.trapplan.com/images/logo.png",
-    "@id": "https://www.trapplan.com",
-    url: "https://www.trapplan.com",
-    email: "pb@trapplan.com",
-    priceRange: "$$",
-    openingHoursSpecification: {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: [
-        "Monday",
-        "Tuesday",
-        "Wednesday",
-        "Thursday",
-        "Friday",
-      ],
-      opens: "09:00",
-      closes: "18:00",
-    },
-    sameAs: [
-      "https://www.linkedin.com/company/trapplan",
-      "https://twitter.com/trapplan",
-    ],
-  };
-
-  const serviceSchema = {
-    "@context": "https://schema.org",
-    "@type": "Service",
-    serviceType: "Game Marketing",
-    provider: {
-      "@type": "Organization",
-      name: "TrapPlan",
-      url: "https://www.trapplan.com",
-    },
-    areaServed: "Worldwide",
-    hasOfferCatalog: {
-      "@type": "OfferCatalog",
-      name: t(locale, "structured.service_catalog.name"),
-      itemListElement: [
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: t(locale, "structured.service.blueprint.name"),
-            description: t(locale, "structured.service.blueprint.desc"),
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: t(locale, "structured.service.paid_growth.name"),
-            description: t(locale, "structured.service.paid_growth.desc"),
-          },
-        },
-        {
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: t(locale, "structured.service.creative.name"),
-            description: t(locale, "structured.service.creative.desc"),
-          },
-        },
-      ],
     },
   };
 
@@ -123,16 +48,6 @@ export default function StructuredData({ locale }: { locale: Locale }) {
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(websiteSchema) }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{
-          __html: JSON.stringify(professionalServiceSchema),
-        }}
-      />
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceSchema) }}
       />
     </>
   );

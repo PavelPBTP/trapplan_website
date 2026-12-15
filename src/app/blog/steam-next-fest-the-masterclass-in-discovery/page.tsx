@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 
+import ArticleOffer from "@/components/partner/ArticleOffer";
 import CardArticle from "@/components/ui/CardArticle";
 import { getRequestLocale, withLocale } from "@/lib/i18n.server";
 import { SUPPORTED_LOCALES } from "@/lib/i18n.shared";
@@ -115,6 +116,9 @@ export default async function SteamNextFestMasterclassPage() {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }} />
       <CardArticle data={data} cover={{ src: coverPath, alt: "Steam Next Fest February 2026" }} />
+      <div className="mx-auto max-w-[800px] px-6 pb-20">
+        <ArticleOffer locale={locale} />
+      </div>
     </>
   );
 }

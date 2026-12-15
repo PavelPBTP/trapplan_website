@@ -47,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 1,
     })),
+    ...localize("/deal-terms").map((url) => ({
+      url: toAbs(url),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     ...localize("/about-us").map((url) => ({
       url: toAbs(url),
       lastModified: now,
@@ -71,47 +77,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "monthly" as const,
       priority: 0.4,
     })),
-    ...localize("/no-wishlists-on-steam").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.5,
-    })),
-    ...localize("/influencer-activation-for-games").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
     ...localize("/blog").map((url) => ({
       url: toAbs(url),
       lastModified: now,
       changeFrequency: "daily" as const,
       priority: 0.9,
-    })),
-    ...localize("/form").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/reddit-launch-support").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/pr-starter-pack").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/tiktok-package-20-videos").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
     })),
     ...localize("/steam-wishlist-calculator").map((url) => ({
       url: toAbs(url),
@@ -136,48 +106,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
       lastModified: now,
       changeFrequency: "monthly" as const,
       priority: 0.6,
-    })),
-    ...localize("/influencer-micro-campaign").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/paid-ads-setup").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/gameplay-trailer").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.6,
-    })),
-    ...localize("/game-launch-blueprint").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
-    ...localize("/publishing").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.8,
-    })),
-    ...localize("/paid-growth").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
-    })),
-    ...localize("/creative-content-pipeline").map((url) => ({
-      url: toAbs(url),
-      lastModified: now,
-      changeFrequency: "monthly" as const,
-      priority: 0.7,
     })),
   ];
 

@@ -285,7 +285,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         paragraphs: [
           "This strategic approach, combining careful creator selection, data-driven insights, and a focus on authentic enthusiasm, yielded impressive results.",
           "Within just one month, the campaign attracted around 192 new players to Enlisted, demonstrating the effectiveness of influencer marketing in driving player acquisition.",
-          "Furthermore, the campaign generated over a third of a thousand views across all videos, increasing Enlisted's visibility within the European gaming community.",
+          "The campaign also increased Enlisted's visibility within the European gaming community.",
           "The Enlisted campaign serves as a compelling case study in the power of strategic influencer marketing within the gaming industry.",
         ],
       },
@@ -362,7 +362,7 @@ export const CASE_STUDIES: CaseStudy[] = [
         paragraphs: [
           "We started working on the project from scratch, the audience knew about the game, but didn't fully understand why they should start playing.",
           "We made content within six months. During this time we made 11 YouTube Integrations and 9 Youtube Dedicated videos.",
-          "We finished cooperation on this campaign in this year with the World of Warships team when we achieved these results ↓",
+          "We finished cooperation on this campaign with the War Thunder team when we achieved these results ↓",
         ],
         kpis: [
           { label: "Creators", value: "20" },
@@ -416,7 +416,7 @@ export const CASE_STUDIES: CaseStudy[] = [
           "Initially, we faced the challenge of raising awareness and generating excitement for the game among an audience already familiar with it but lacking a compelling reason to play.",
           "Within two months, we developed and executed a content strategy that yielded impressive results.",
           "This included the creation of 4 integrated YouTube videos and 6 dedicated YouTube videos.",
-          "We finished cooperation on this campaign in this year with the World of Warships team when we achieved these results ↓",
+          "We finished cooperation on this campaign with the World of Tanks team when we achieved these results ↓",
         ],
         kpis: [
           { label: "Creators", value: "10" },

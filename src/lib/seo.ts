@@ -1,3 +1,6 @@
+import type { Metadata } from "next";
+import { SUPPORTED_LOCALES, withLocale, type Locale } from "@/lib/i18n.shared";
+
 export function clampText(s: string, maxLen: number): string {
   const t = (s ?? "").trim();
   if (t.length <= maxLen) return t;
@@ -5,6 +8,29 @@ export function clampText(s: string, maxLen: number): string {
 }
 
 export const SITE_ORIGIN = "https://www.trapplan.com";
+
+/** Canonical, hreflang, Open Graph and Twitter metadata for a localized page. */
+export function pageMetadata(locale: Locale, path: string, title: string, description: string): Metadata {
+  const abs = (l: Locale) => new URL(withLocale(l, path), SITE_ORIGIN).toString();
+  const image = new URL("/og", SITE_ORIGIN).toString();
+  return {
+    title,
+    description,
+    alternates: {
+      canonical: abs(locale),
+      languages: { ...Object.fromEntries(SUPPORTED_LOCALES.map((l) => [l, abs(l)])), "x-default": abs("en") },
+    },
+    openGraph: {
+      type: "website",
+      siteName: "TrapPlan",
+      url: abs(locale),
+      title,
+      description,
+      images: [{ url: image, width: 1200, height: 630, alt: title }],
+    },
+    twitter: { card: "summary_large_image", title, description, images: [image] },
+  };
+}
 
 export interface Crumb {
   name: string;
