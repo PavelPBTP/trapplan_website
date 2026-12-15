@@ -103,6 +103,7 @@ const en = {
       ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
       ["Our share", "25% of what stores pay out until we've earned back twice our spend. After that, 10% for as long as the game sells."],
       ["What it covers", "The game on every store and platform, including consoles, plus its DLC. Sequels count only if we market them. Each DLC or sequel campaign gets its own plan and budget."],
+      ["If we market a sequel", "The share starts again at 25% for that sequel, until we've earned back twice what we spent on it. After that, 10% for as long as it sells."],
       ["Publisher on Steam", "You list TrapPlan as the publisher on the game's Steam page. You can't remove us while our share applies."],
       ["Reports", "You see every invoice. You send us monthly sales reports from Steam and every other store, and we work out the share from those."],
       ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],

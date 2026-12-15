@@ -105,6 +105,7 @@ const it: PartnerCopy = {
       ["Modifiche al piano", "Non superiamo il budget e non aggiungiamo canali senza il tuo ok scritto."],
       ["La nostra quota", "Il 25% di ciò che gli store versano finché non recuperiamo il doppio della spesa. Poi il 10%, finché il gioco vende."],
       ["Cosa copre", "Il gioco su tutti gli store e le piattaforme, console comprese, più i DLC. I sequel contano solo se li promuoviamo noi. Ogni campagna per un DLC o un sequel ha un piano e un budget propri."],
+      ["Se promuoviamo un sequel", "Per quel sequel la quota riparte dal 25%, finché non recuperiamo il doppio di quanto speso per promuoverlo. Poi il 10%, finché vende."],
       ["Publisher su Steam", "Indichi TrapPlan come publisher nella pagina Steam del gioco. Non puoi rimuoverci finché vale la nostra quota."],
       ["Rendiconti", "Vedi ogni fattura. Tu ci mandi ogni mese i report delle vendite di Steam e degli altri store, e da lì calcoliamo la quota."],
       ["Se l'uscita slitta", "Mettiamo in pausa la spesa e concordiamo un nuovo piano. La quota non cambia."],

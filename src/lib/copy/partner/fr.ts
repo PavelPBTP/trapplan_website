@@ -105,6 +105,7 @@ const fr: PartnerCopy = {
       ["Changements de plan", "Nous ne dépassons pas le budget et n'ajoutons pas de canal sans votre accord écrit."],
       ["Notre part", "25 % de ce que les boutiques versent jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend."],
       ["Ce qu'elle couvre", "Le jeu sur toutes les boutiques et plateformes, consoles comprises, ainsi que ses DLC. Les suites ne comptent que si nous en faisons le marketing. Chaque campagne pour un DLC ou une suite a son propre plan et son propre budget."],
+      ["Si nous faisons le marketing d'une suite", "Pour cette suite, la part repart à 25 %, jusqu'à récupérer le double de ce que nous y avons dépensé. Ensuite 10 %, tant qu'elle se vend."],
       ["Éditeur sur Steam", "Vous indiquez TrapPlan comme éditeur sur la page Steam du jeu. Vous ne pouvez pas nous retirer tant que notre part s'applique."],
       ["Suivi", "Vous voyez chaque facture. Vous nous envoyez chaque mois les rapports de ventes de Steam et des autres boutiques, qui servent à calculer notre part."],
       ["Si la sortie est repoussée", "Nous suspendons les dépenses et convenons d'un nouveau plan. La part ne change pas."],

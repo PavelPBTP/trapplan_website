@@ -105,6 +105,7 @@ const de: PartnerCopy = {
       ["Änderungen am Plan", "Wir überziehen das Budget nicht und nehmen keinen Kanal dazu ohne dein schriftliches Okay."],
       ["Unser Anteil", "25 % von dem, was die Stores auszahlen, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft."],
       ["Was er umfasst", "Das Spiel in allen Stores und auf allen Plattformen, auch Konsolen, dazu seine DLCs. Nachfolger zählen nur, wenn wir sie bewerben. Jede Kampagne für einen DLC oder Nachfolger bekommt einen eigenen Plan und ein eigenes Budget."],
+      ["Wenn wir einen Nachfolger bewerben", "Für diesen Nachfolger beginnt der Anteil wieder bei 25 %, bis wir das Doppelte unseres Einsatzes dafür zurückhaben. Danach 10 %, solange er sich verkauft."],
       ["Publisher auf Steam", "Du trägst TrapPlan auf der Steam-Seite des Spiels als Publisher ein. Solange unser Anteil gilt, darfst du uns nicht entfernen."],
       ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns jeden Monat die Verkaufsberichte von Steam und allen anderen Stores, und danach berechnen wir den Anteil."],
       ["Wenn sich der Release verschiebt", "Wir pausieren die Ausgaben und vereinbaren einen neuen Plan. Der Anteil bleibt gleich."],
