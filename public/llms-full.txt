@@ -22,11 +22,10 @@ Contact: pb@trapplan.com
 
 Studios that would rather pay for a campaign can use Trapster, a partner creator marketplace: https://www.trapster.gg/for-studios
 
-Submit a game: https://www.trapplan.com/en#submit
+Submit a game: https://www.trapplan.com/pitch
 
 ## Earlier client campaigns
 War Thunder, Enlisted and Crossout (Gaijin), World of Tanks and World of Warships (Wargaming).
-Case studies: https://www.trapplan.com/our-cases
 
 ## Free tools
 - https://www.trapplan.com/steam-wishlist-calculator

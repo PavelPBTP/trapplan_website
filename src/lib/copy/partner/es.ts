@@ -27,20 +27,37 @@ const es: PartnerCopy = {
     stays: "Nuestra parte bajaría al 10% tras {n} copias y se quedaría ahí.",
     note: "Es una estimación, no una oferta. Solo incluye las ventas en Steam del juego base. Los porcentajes se aplican a lo que paga Steam. Suponemos que el 20% de las ventas se va en IVA y reembolsos, y que Steam se queda el 30% del resto.",
   },
-  sides: {
-    title: "Qué aporta cada uno",
-    us: "Nosotros aportamos",
-    usItems: [
-      ["El presupuesto", "Normalmente 7.000–8.000 $ por juego, íntegramente para marketing."],
-      ["Los creadores", "Elegimos, informamos y coordinamos a creadores de YouTube y Twitch que ya juegan a tu género."],
-      ["El plan de lanzamiento", "Un solo calendario para la demo, Next Fest, los vídeos de creadores y el día del estreno."],
-    ],
-    you: "Tú aportas",
-    youItems: [
-      ["Un juego casi terminado", "No financiamos el desarrollo, así que la build tiene que estar cerca del final."],
-      ["Una página de Steam activa", "Ahí es donde la campaña lleva a la gente."],
-      ["Una parte de las ventas", "Sale de lo que pagan las tiendas por el juego, sus DLC y las secuelas que promocionemos. Tu IP sigue siendo tuya."],
-    ],
+  home: {
+    card: {
+      title: "El trato en breve",
+      rows: [
+        ["Nuestra parte", "25%"],
+        ["Tras recuperar el doble de lo invertido", "10%"],
+        ["En Steam", "Somos la editora"],
+        ["Tu IP", "Sigue siendo tuya"],
+      ],
+    },
+    figures: {
+      title: "Resultados hasta ahora",
+      note: "De campañas para clientes con cifras publicadas",
+      views: "visualizaciones",
+      players: "jugadores nuevos en dos campañas",
+      campaigns: "campañas",
+    },
+    catalog: { label: "Campaña para cliente", yours: "Tu juego", yoursBody: "Cuéntanos cómo es y te responderemos por email." },
+    covers: {
+      title: "Qué cubrimos",
+      note: "Por nuestra cuenta",
+      rows: [
+        ["Creadores de YouTube y Twitch", "incluido"],
+        ["Briefs y gestión de creadores", "incluido"],
+        ["Anuncios de pago", "incluido"],
+        ["Plan para la demo, Next Fest y el lanzamiento", "incluido"],
+        ["Campañas de DLC y secuelas", "presupuesto aparte"],
+        ["Desarrollo del juego", "no incluido"],
+      ],
+    },
+    tools: { title: "Herramientas gratis para tu lanzamiento", intro: "Abiertas a todos, sin registro.", guides: "Leer las guías" },
   },
   fit: {
     title: "Juegos que buscamos",
@@ -65,10 +82,6 @@ const es: PartnerCopy = {
   track: {
     title: "Campañas que hemos hecho",
     intro: "El modelo de ingresos compartidos es nuevo para nosotros. Las campañas con creadores, no. Estas son de trabajos anteriores para clientes.",
-    views: "visualizaciones",
-    creators: "creadores",
-    players: "jugadores nuevos",
-    streams: "directos",
   },
   faq: {
     title: "Lo que preguntan los estudios",

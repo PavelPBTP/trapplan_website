@@ -1,4 +1,5 @@
 import type { CopyKey } from "@/lib/copy";
+import { SHOW_CASES } from "@/lib/flags";
 
 export type FooterLink = { labelKey: CopyKey; href: string };
 
@@ -19,7 +20,7 @@ export const FOOTER_LINKS: {
     titleKey: "footer.group.resources",
     links: [
       { labelKey: "nav.about_us", href: "/about-us" },
-      { labelKey: "nav.our_cases", href: "/our-cases" },
+      ...(SHOW_CASES ? [{ labelKey: "nav.our_cases" as const, href: "/our-cases" }] : []),
       { labelKey: "nav.blog", href: "/blog" },
     ],
   },

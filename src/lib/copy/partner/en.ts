@@ -25,20 +25,37 @@ const en = {
     stays: "Our share would drop to 10% after {n} copies and stay there.",
     note: "An estimate, not an offer. It covers Steam sales of the base game only. Shares apply to what Steam pays out. We assume 20% of sales go to VAT and refunds, and Steam takes 30% of the rest.",
   },
-  sides: {
-    title: "Who brings what",
-    us: "We bring",
-    usItems: [
-      ["The budget", "Usually $7,000–8,000 per game, all of it spent on marketing."],
-      ["The creators", "We choose, brief and manage YouTube and Twitch creators who already play your genre."],
-      ["The launch plan", "One schedule for your demo, Next Fest, creator videos and release day."],
-    ],
-    you: "You bring",
-    youItems: [
-      ["A nearly finished game", "We don't fund development, so the build has to be close."],
-      ["A live Steam page", "That's where the campaign sends people."],
-      ["A share of sales", "It comes out of what stores pay for the game, its DLC and any sequel we market. Your IP stays with you."],
-    ],
+  home: {
+    card: {
+      title: "The deal in short",
+      rows: [
+        ["Our share", "25%"],
+        ["Once we've earned back twice our spend", "10%"],
+        ["On Steam", "We're the publisher"],
+        ["Your IP", "Stays yours"],
+      ],
+    },
+    figures: {
+      title: "Results so far",
+      note: "From client campaigns with published figures",
+      views: "views",
+      players: "new players in two campaigns",
+      campaigns: "campaigns",
+    },
+    catalog: { label: "Client campaign", yours: "Your game", yoursBody: "Tell us about it and we'll reply by email." },
+    covers: {
+      title: "What we cover",
+      note: "At our expense",
+      rows: [
+        ["YouTube and Twitch creators", "included"],
+        ["Briefs and creator management", "included"],
+        ["Paid ads", "included"],
+        ["Launch plan for demo, Next Fest and release", "included"],
+        ["DLC and sequel campaigns", "separate budget"],
+        ["Game development", "not included"],
+      ],
+    },
+    tools: { title: "Free tools for your launch", intro: "Open to everyone, no sign-up.", guides: "Read the guides" },
   },
   fit: {
     title: "Games we look for",
@@ -63,10 +80,6 @@ const en = {
   track: {
     title: "Campaigns we've run",
     intro: "The revenue-share model is new for us. Creator campaigns aren't. These are from our earlier client work.",
-    views: "views",
-    creators: "creators",
-    players: "new players",
-    streams: "streams",
   },
   faq: {
     title: "Questions studios ask",

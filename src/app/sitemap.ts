@@ -1,6 +1,7 @@
 import type { MetadataRoute } from "next";
 
 import { BLOG_POSTS } from "@/lib/data/blog";
+import { SHOW_CASES } from "@/lib/flags";
 import { SUPPORTED_LOCALES, withLocale } from "@/lib/i18n.shared";
 
 export default function sitemap(): MetadataRoute.Sitemap {
@@ -47,6 +48,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 1,
     })),
+    ...localize("/pitch").map((url) => ({
+      url: toAbs(url),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.9,
+    })),
     ...localize("/deal-terms").map((url) => ({
       url: toAbs(url),
       lastModified: now,
@@ -71,7 +78,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "yearly" as const,
       priority: 0.2,
     })),
-    ...localize("/our-cases").map((url) => ({
+    ...(SHOW_CASES ? localize("/our-cases") : []).map((url) => ({
       url: toAbs(url),
       lastModified: now,
       changeFrequency: "monthly" as const,
@@ -120,8 +127,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   return [
     ...staticRoutes,
-    ...studiosRoutes,
-    ...studiosCasesRoutes,
+    ...(SHOW_CASES ? [...studiosRoutes, ...studiosCasesRoutes] : []),
     ...blogRoutes,
   ];
 }

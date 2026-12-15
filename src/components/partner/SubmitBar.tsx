@@ -12,7 +12,7 @@ export default function SubmitBar({ locale }: { locale: Locale }) {
         <p className="font-display text-[14px] font-semibold leading-tight text-bone">
           {hero.line1} {hero.line2}
         </p>
-        <Button href={withLocale(locale, "/#submit")} size="sm" className="shrink-0">
+        <Button href={withLocale(locale, "/pitch")} size="sm" className="shrink-0">
           {t(locale, "cta.submit_game")}
         </Button>
       </div>

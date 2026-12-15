@@ -48,7 +48,7 @@ export default async function AboutUsPage() {
               </a>
             </section>
             <div className="mt-10 flex flex-wrap gap-4">
-              <Button href={withLocale(locale, "/#submit")}>{t(locale, "cta.submit_game")}</Button>
+              <Button href={withLocale(locale, "/pitch")}>{t(locale, "cta.submit_game")}</Button>
             </div>
           </div>
           <div className="grid grid-cols-3 items-start gap-3">

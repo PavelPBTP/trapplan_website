@@ -13,7 +13,7 @@ export default function ArticleOffer({ locale }: { locale: Locale }) {
       </p>
       <p className="mt-3 max-w-[60ch] text-[16px] leading-[1.6] text-[#b6b0a6]">{hero.lede}</p>
       <Link
-        href={withLocale(locale, "/#submit")}
+        href={withLocale(locale, "/pitch")}
         className="mt-5 inline-block text-[16px] font-semibold text-bone underline underline-offset-4 hover:text-brand"
       >
         {t(locale, "cta.submit_game")}
