@@ -13,7 +13,7 @@ export default function SubmitCta({ locale }: { locale: Locale }) {
           {hero.line1} {hero.line2}
         </h2>
         <p className="mx-auto mb-8 max-w-[520px] text-[17px] leading-[1.6] text-[#b6b0a6]">{footer}</p>
-        <Button href={withLocale(locale, "/#submit")}>{t(locale, "cta.submit_game")}</Button>
+        <Button href={withLocale(locale, "/pitch")}>{t(locale, "cta.submit_game")}</Button>
       </div>
     </section>
   );

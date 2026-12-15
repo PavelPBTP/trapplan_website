@@ -3,7 +3,6 @@ import type { NextConfig } from "next";
 const RETIRED_PATHS = [
   "/publishing",
   "/games-co-publishing",
-  "/form",
   "/services/:slug*",
   "/game-launch-blueprint",
   "/paid-growth",
@@ -55,6 +54,8 @@ const nextConfig: NextConfig = {
   async redirects() {
     return [
       // Retired agency and publishing pages. The revenue-share offer on the home page replaced them.
+      { source: "/form", destination: "/en/pitch", permanent: true },
+      { source: "/:locale(en|es|it|fr|de|zh)/form", destination: "/:locale/pitch", permanent: true },
       ...RETIRED_PATHS.flatMap((path) => [
         { source: path, destination: "/en", permanent: true },
         { source: `/:locale(en|es|it|fr|de|zh)${path}`, destination: "/:locale", permanent: true },

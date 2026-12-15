@@ -27,20 +27,38 @@ const de: PartnerCopy = {
     stays: "Unser Anteil würde nach {n} Kopien auf 10 % sinken und dort bleiben.",
     note: "Eine Schätzung, kein Angebot. Sie umfasst nur die Steam-Verkäufe des Hauptspiels. Die Anteile gelten für das, was Steam auszahlt. Wir nehmen an, dass 20 % der Verkäufe auf Mehrwertsteuer und Erstattungen entfallen und Steam 30 % vom Rest behält.",
   },
-  sides: {
-    title: "Wer was einbringt",
-    us: "Wir bringen",
-    usItems: [
-      ["Das Budget", "Meist 7.000–8.000 $ pro Spiel, komplett für Marketing."],
-      ["Die Creator", "Wir wählen, briefen und betreuen YouTube- und Twitch-Creator, die dein Genre schon spielen."],
-      ["Den Launch-Plan", "Ein Zeitplan für Demo, Next Fest, Creator-Videos und Release-Tag."],
-    ],
-    you: "Du bringst",
-    youItems: [
-      ["Ein fast fertiges Spiel", "Wir finanzieren keine Entwicklung, der Build muss also weit sein."],
-      ["Eine aktive Steam-Seite", "Dorthin schickt die Kampagne die Leute."],
-      ["Einen Anteil am Umsatz", "Er kommt aus dem, was Stores für das Spiel, seine DLCs und von uns beworbene Nachfolger auszahlen. Deine IP bleibt bei dir."],
-    ],
+  home: {
+    card: {
+      title: "Der Deal in Kürze",
+      rows: [
+        ["Unser Anteil", "25 %"],
+        ["Sobald wir das Doppelte zurückhaben", "10 %"],
+        ["Auf Steam", "Wir sind der Publisher"],
+        ["Deine IP", "Bleibt bei dir"],
+      ],
+    },
+    figures: {
+      title: "Bisherige Ergebnisse",
+      note: "Aus Kundenkampagnen mit veröffentlichten Zahlen",
+      views: "Aufrufe",
+      players: "neue Spieler in zwei Kampagnen",
+      campaigns: "Kampagnen",
+    },
+    catalog: { label: "Kundenkampagne", yours: "Dein Spiel", yoursBody: "Erzähl uns davon, wir antworten per E-Mail." },
+    covers: {
+      title: "Was wir übernehmen",
+      note: "Auf unsere Kosten",
+      rows: [
+        ["YouTube- und Twitch-Creator", "inklusive"],
+        ["Briefings und Creator-Betreuung", "inklusive"],
+        ["Bezahlte Werbung", "inklusive"],
+        ["Plan für Demo, Next Fest und Release", "inklusive"],
+        ["Kampagnen für DLCs und Nachfolger", "eigenes Budget"],
+        ["Spieleentwicklung", "nicht enthalten"],
+      ],
+    },
+    founder: { title: "Mit wem du sprichst", more: "Über TrapPlan" },
+    tools: { title: "Kostenlose Tools für deinen Launch", intro: "Für alle offen, ohne Anmeldung.", guides: "Zu den Guides" },
   },
   fit: {
     title: "Spiele, die wir suchen",
@@ -65,10 +83,6 @@ const de: PartnerCopy = {
   track: {
     title: "Unsere Kampagnen",
     intro: "Das Umsatzmodell ist neu für uns. Creator-Kampagnen sind es nicht. Diese stammen aus früheren Kundenprojekten.",
-    views: "Aufrufe",
-    creators: "Creator",
-    players: "neue Spieler",
-    streams: "Streams",
   },
   faq: {
     title: "Was Studios fragen",

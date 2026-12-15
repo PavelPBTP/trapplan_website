@@ -82,7 +82,7 @@ export default async function RootLayout({
 
   const { nav } = PARTNER_COPY[locale];
   const navItems: NavItem[] = [
-    { label: nav.deal, href: withLocale(locale, "/#deal") },
+    { label: nav.deal, href: withLocale(locale, "/deal-terms") },
     { label: nav.fit, href: withLocale(locale, "/#fit") },
     { label: t(locale, "nav.our_cases"), href: withLocale(locale, "/our-cases") },
     { label: t(locale, "nav.blog"), href: withLocale(locale, "/blog") },
@@ -106,7 +106,7 @@ export default async function RootLayout({
           locale={locale}
           logoHref={withLocale(locale, "/")}
           navItems={navItems}
-          ctaHref={withLocale(locale, "/#submit")}
+          ctaHref={withLocale(locale, "/pitch")}
           ctaLabel={t(locale, "cta.submit_game")}
         />
         <div id="main-content">{children}</div>

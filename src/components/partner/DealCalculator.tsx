@@ -1,11 +1,10 @@
 "use client";
 
 import { useState } from "react";
-import Link from "next/link";
 import { DEAL, calculateDeal, type DealInput } from "@/lib/deal";
 import type { PartnerCopy } from "@/lib/copy/partner";
 import { trackOnce } from "@/lib/track";
-import { withLocale, type Locale } from "@/lib/i18n.shared";
+import type { Locale } from "@/lib/i18n.shared";
 
 const START: DealInput = { price: 15, copies: 12000, spend: 7000 };
 /** Columns narrower than this (percent) can't hold their label. */
@@ -57,11 +56,9 @@ function Slider({ id, label, value, shown, min, max, step, onChange }: SliderPro
 export default function DealCalculator({
   locale,
   copy,
-  termsLabel,
 }: {
   locale: Locale;
   copy: PartnerCopy["deal"];
-  termsLabel: string;
 }) {
   const [input, setInput] = useState<DealInput>(START);
   const result = calculateDeal(input);
@@ -153,12 +150,6 @@ export default function DealCalculator({
               {(hasSwitched ? copy.drops : copy.stays).replace("{n}", number.format(result.switchCopies))}
             </p>
             <p className="mt-3 max-w-[56ch] text-[14px] leading-[1.55] text-secondary">{copy.note}</p>
-            <Link
-              href={withLocale(locale, "/deal-terms")}
-              className="mt-5 self-start text-[16px] font-semibold text-bone underline underline-offset-4 hover:text-brand"
-            >
-              {termsLabel}
-            </Link>
           </div>
         </div>
       </div>

@@ -515,10 +515,10 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
     { phrase: "Steam Pricing Planner", href: withLocale(locale, "/steam-pricing-planner") },
     { phrase: "Steam Influencer Planner", href: withLocale(locale, "/steam-influencers-planner") },
     { phrase: "Steam Festival Planner", href: withLocale(locale, "/steam-festival-planner") },
-    { phrase: t(locale, "blog.inline.work_with_us"), href: withLocale(locale, "/#submit") },
+    { phrase: t(locale, "blog.inline.work_with_us"), href: withLocale(locale, "/pitch") },
     {
       phrase: t(locale, "blog.inline.work_with_us").toLowerCase(),
-      href: withLocale(locale, "/#submit"),
+      href: withLocale(locale, "/pitch"),
     },
     { phrase: t(locale, "blog.inline.trap_plan"), href: withLocale(locale, "/") },
     { phrase: t(locale, "blog.inline.homepage"), href: withLocale(locale, "/") },

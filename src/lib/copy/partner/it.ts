@@ -27,20 +27,38 @@ const it: PartnerCopy = {
     stays: "La nostra quota scenderebbe al 10% dopo {n} copie e resterebbe lì.",
     note: "È una stima, non un'offerta. Considera solo le vendite Steam del gioco base. Le quote si applicano a ciò che Steam versa. Ipotizziamo che il 20% delle vendite vada in IVA e rimborsi e che Steam trattenga il 30% del resto.",
   },
-  sides: {
-    title: "Chi porta cosa",
-    us: "Noi portiamo",
-    usItems: [
-      ["Il budget", "Di solito 7.000–8.000 $ per gioco, tutti spesi in marketing."],
-      ["I creator", "Scegliamo, istruiamo e gestiamo creator YouTube e Twitch che giocano già al tuo genere."],
-      ["Il piano di lancio", "Un unico calendario per demo, Next Fest, video dei creator e giorno di uscita."],
-    ],
-    you: "Tu porti",
-    youItems: [
-      ["Un gioco quasi finito", "Non finanziamo lo sviluppo, quindi la build deve essere a buon punto."],
-      ["Una pagina Steam attiva", "È lì che la campagna porta le persone."],
-      ["Una quota delle vendite", "Viene da ciò che gli store versano per il gioco, i DLC e i sequel che promuoviamo noi. La tua IP resta tua."],
-    ],
+  home: {
+    card: {
+      title: "L'accordo in breve",
+      rows: [
+        ["La nostra quota", "25%"],
+        ["Dopo aver recuperato il doppio della spesa", "10%"],
+        ["Su Steam", "Siamo il publisher"],
+        ["La tua IP", "Resta tua"],
+      ],
+    },
+    figures: {
+      title: "Risultati finora",
+      note: "Da campagne per clienti con dati pubblicati",
+      views: "visualizzazioni",
+      players: "nuovi giocatori in due campagne",
+      campaigns: "campagne",
+    },
+    catalog: { label: "Campagna per cliente", yours: "Il tuo gioco", yoursBody: "Parlacene e ti risponderemo via email." },
+    covers: {
+      title: "Cosa copriamo",
+      note: "A nostre spese",
+      rows: [
+        ["Creator YouTube e Twitch", "incluso"],
+        ["Brief e gestione dei creator", "incluso"],
+        ["Annunci a pagamento", "incluso"],
+        ["Piano per demo, Next Fest e uscita", "incluso"],
+        ["Campagne per DLC e sequel", "budget separato"],
+        ["Sviluppo del gioco", "non incluso"],
+      ],
+    },
+    founder: { title: "Con chi parlerai", more: "Chi è TrapPlan" },
+    tools: { title: "Strumenti gratuiti per il tuo lancio", intro: "Aperti a tutti, senza registrazione.", guides: "Leggi le guide" },
   },
   fit: {
     title: "I giochi che cerchiamo",
@@ -65,10 +83,6 @@ const it: PartnerCopy = {
   track: {
     title: "Campagne che abbiamo fatto",
     intro: "Il modello a ricavi condivisi per noi è nuovo. Le campagne con i creator no. Queste vengono da lavori precedenti per i clienti.",
-    views: "visualizzazioni",
-    creators: "creator",
-    players: "nuovi giocatori",
-    streams: "live",
   },
   faq: {
     title: "Cosa chiedono gli studi",
