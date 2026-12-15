@@ -57,7 +57,6 @@ const fr: PartnerCopy = {
         ["Développement du jeu", "non inclus"],
       ],
     },
-    founder: { title: "Votre interlocuteur", more: "À propos de TrapPlan" },
     tools: { title: "Outils gratuits pour votre lancement", intro: "Ouverts à tous, sans inscription.", guides: "Lire les guides" },
   },
   fit: {

@@ -57,7 +57,6 @@ const zh: PartnerCopy = {
         ["游戏开发", "不包含"],
       ],
     },
-    founder: { title: "你的对接人", more: "关于 TrapPlan" },
     tools: { title: "免费的发售工具", intro: "对所有人开放，无需注册。", guides: "阅读指南" },
   },
   fit: {

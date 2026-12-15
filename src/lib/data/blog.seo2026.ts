@@ -3029,7 +3029,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "You rarely need one big name. You need a cluster of right-sized creators whose combined coverage builds a credible drumbeat into a launch or a Steam sale. Early in a campaign, an Influencer Micro Campaign across a handful of well-matched small-to-mid channels gives you cheap, fast learning: which creators drive store clicks, which thumbnails of your game travel, and which framing of your hook gets played the way you intended."
+        "text": "You rarely need one big name. You need a cluster of right-sized creators whose combined coverage builds a credible drumbeat into a launch or a Steam sale. Early in a campaign, a micro-creator campaign across a handful of well-matched small-to-mid channels gives you cheap, fast learning: which creators drive store clicks, which thumbnails of your game travel, and which framing of your hook gets played the way you intended."
       },
       {
         "type": "p",
@@ -3128,7 +3128,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A small, well-matched YouTube channel with a tight audience will outperform a large Twitch streamer whose viewers don't care about your genre, every time. This is also where a tightly scoped Influencer Micro Campaign earns its keep: a cluster of mid-size, genre-aligned creators across both platforms usually beats one expensive headline name."
+        "text": "A small, well-matched YouTube channel with a tight audience will outperform a large Twitch streamer whose viewers don't care about your genre, every time. This is also where a tightly scoped micro-creator campaign earns its keep: a cluster of mid-size, genre-aligned creators across both platforms usually beats one expensive headline name."
       },
       {
         "type": "h2",
@@ -3225,7 +3225,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "If you're running a tighter, volume-based push with smaller creators — the kind of Influencer Micro Campaign where you're coordinating fifteen people at once — this discipline matters even more. One ambiguous line in a template that goes to fifteen inboxes becomes fifteen clarifying emails."
+        "text": "If you're running a tighter, volume-based push with smaller creators — the kind of micro-creator campaign where you're coordinating fifteen people at once — this discipline matters even more. One ambiguous line in a template that goes to fifteen inboxes becomes fifteen clarifying emails."
       },
       {
         "type": "h2",
@@ -3294,6 +3294,10 @@ export const BLOG_SEO_2026: BlogPost[] = [
         "text": "I price against a target cost per thousand engaged views for the genre, then sanity-check it against the wishlists I'd expect the campaign to produce. If a creator's ask implies you're paying three times the going rate per realistic view, that's your opening to negotiate down with data instead of vibes. The Steam Wishlist Calculator is useful here for translating expected reach into a wishlist target you can defend internally."
       },
       {
+        "type": "p",
+        "text": "For short clips, you can skip the haggling. On Trapster, a creator marketplace we partner with, studios pay only for verified views, so a weak video lowers the bill instead of wasting a flat fee. A dedicated long video is different: there you'll still negotiate a price, and everything below applies."
+      },
+      {
         "type": "callout",
         "text": "When a creator anchors on their best-ever video, reply with their median views on comparable games over the last 90 days and re-price the offer against that number. It reframes the whole conversation around what you'll actually get.",
         "title": "Quote the median, not the headline"
@@ -3318,7 +3322,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Volume is the single most reliable discount. One video at a creator's rack rate is a transaction; three videos across announcement, a Next Fest demo, and launch is a relationship, and almost everyone discounts a relationship. If you're testing several creators at once, structure it as an Influencer Micro Campaign so each deal is small enough to walk away from and the aggregate gives you negotiating weight."
+        "text": "Volume is the single most reliable discount. One video at a creator's rack rate is a transaction; three videos across announcement, a Next Fest demo, and launch is a relationship, and almost everyone discounts a relationship. If you're testing several creators at once, keep each deal small enough to walk away from, and let the combined volume give you negotiating weight."
       },
       {
         "type": "h2",
@@ -3429,7 +3433,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "The campaigns that work treat the two tiers as one funnel rather than competing options. Micro creators build the consistent drumbeat of coverage and the proof that real players like the game; the macro placement, timed to a milestone, gives that drumbeat a loudspeaker moment. A focused micro wave like our Influencer Micro Campaign is also the cheapest way to validate messaging before you risk a five-figure macro check."
+        "text": "The campaigns that work treat the two tiers as one funnel rather than competing options. Micro creators build the consistent drumbeat of coverage and the proof that real players like the game; the macro placement, timed to a milestone, gives that drumbeat a loudspeaker moment. A focused micro wave is also the cheapest way to validate messaging before you risk a five-figure macro check."
       },
       {
         "type": "ul",
@@ -3539,7 +3543,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Keep a simple running ledger across campaigns so cost per wishlist becomes a trendline, not a one-off. Over time you'll know which genres, formats, and creator tiers reliably clear your benchmark, and a lightweight Influencer Micro Campaign becomes the cheap, repeatable way to test new creators before committing real budget to them."
+        "text": "Keep a simple running ledger across campaigns so cost per wishlist becomes a trendline, not a one-off. Over time you'll know which genres, formats, and creator tiers reliably clear your benchmark, and a lightweight micro-creator campaign becomes the cheap, repeatable way to test new creators before committing real budget to them."
       },
     ]
   },
@@ -3597,7 +3601,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "You don't need a custom contract per creator. Define a few standard tiers and slot people in. This keeps negotiation fast and makes your costs predictable, especially if you're running a wider Influencer Micro Campaign across many small channels at once."
+        "text": "You don't need a custom contract per creator. Define a few standard tiers and slot people in. This keeps negotiation fast and makes your costs predictable, especially if you're running a wider micro-creator campaign across many small channels at once."
       },
       {
         "type": "ul",
@@ -3654,7 +3658,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "Don't open with a launch ask. Open with a low-stakes test that lets a creator form a real opinion. An early build, a demo, or a single paid clip tells you more about fit than any media kit. A tightly scoped Influencer Micro Campaign is a good first handshake — small budget, a handful of creators, real performance data — before you commit to anyone for the long haul."
+        "text": "Don't open with a launch ask. Open with a low-stakes test that lets a creator form a real opinion. An early build, a demo, or a single paid clip tells you more about fit than any media kit. A tightly scoped micro-creator campaign is a good first handshake — small budget, a handful of creators, real performance data — before you commit to anyone for the long haul."
       },
       {
         "type": "p",
@@ -3808,7 +3812,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "This is also where a focused buy beats a scattershot one. A tightly targeted Influencer Micro Campaign aimed at three creators whose audiences match your genre will usually out-convert a single expensive sponsorship on a channel that's only adjacent to your game. Specificity is the cheapest performance lever you have."
+        "text": "This is also where a focused buy beats a scattershot one. A tightly targeted micro-creator campaign aimed at three creators whose audiences match your genre will usually out-convert a single expensive sponsorship on a channel that's only adjacent to your game. Specificity is the cheapest performance lever you have."
       },
       {
         "type": "p",
@@ -3861,7 +3865,7 @@ export const BLOG_SEO_2026: BlogPost[] = [
       },
       {
         "type": "p",
-        "text": "A tightly matched Influencer Micro Campaign across five genre-native creators will usually out-convert one expensive mismatched headliner, and it gives you more data to learn from."
+        "text": "A tightly matched micro-creator campaign across five genre-native creators will usually out-convert one expensive mismatched headliner, and it gives you more data to learn from."
       },
       {
         "type": "h2",
@@ -6862,6 +6866,10 @@ export const BLOG_SEO_2026: BlogPost[] = [
       {
         "type": "p",
         "text": "The cost is ownership. When the creator stops posting, the reach stops. You rented a crowd; you didn't build one. And the wrong creator — big numbers, wrong genre — converts almost nobody to wishlists no matter how the view count looks."
+      },
+      {
+        "type": "p",
+        "text": "There is a middle option: paying for views instead of posts. On Trapster, a creator marketplace we partner with, you open a campaign, creators pick it up and post shorts on their own accounts, and you pay only for verified views. You still don't own the audience, but a video nobody watches costs you next to nothing, which makes it a cheap way to test whether short-form works for your game."
       },
       {
         "type": "p",

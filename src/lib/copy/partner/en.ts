@@ -55,7 +55,6 @@ const en = {
         ["Game development", "not included"],
       ],
     },
-    founder: { title: "Who you'll talk to", more: "About TrapPlan" },
     tools: { title: "Free tools for your launch", intro: "Open to everyone, no sign-up.", guides: "Read the guides" },
   },
   fit: {

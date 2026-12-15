@@ -5,6 +5,7 @@ import { notFound } from "next/navigation";
 
 import CardArticle from "@/components/ui/CardArticle";
 import BackToTopButton from "@/components/ui/BackToTopButton";
+import { TRAPSTER_STUDIOS_URL } from "@/lib/data/trapster";
 import ArticleOffer from "@/components/partner/ArticleOffer";
 import SubmitBar from "@/components/partner/SubmitBar";
 import { BLOG_POSTS, type BlogBlock } from "@/lib/data/blog";
@@ -511,6 +512,7 @@ export default async function BlogPostPage({ params }: { params: Promise<{ slug:
       phrase: t(locale, "blog.inline.marketing_for_video_games").toLowerCase(),
       href: withLocale(locale, "/"),
     },
+    { phrase: "Trapster", href: TRAPSTER_STUDIOS_URL },
     { phrase: "Steam Wishlist Calculator", href: withLocale(locale, "/steam-wishlist-calculator") },
     { phrase: "Steam Pricing Planner", href: withLocale(locale, "/steam-pricing-planner") },
     { phrase: "Steam Influencer Planner", href: withLocale(locale, "/steam-influencers-planner") },

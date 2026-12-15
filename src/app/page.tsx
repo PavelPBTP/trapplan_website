@@ -4,7 +4,6 @@ import Footer from "@/components/sections/Footer";
 import { t } from "@/lib/copy";
 import { PARTNER_COPY } from "@/lib/copy/partner";
 import { CAMPAIGNS, NEW_PLAYERS } from "@/lib/data/campaigns";
-import { FOUNDER } from "@/lib/data/founder";
 import { TOOLS } from "@/lib/data/tools";
 import { getRequestLocale } from "@/lib/i18n.server";
 import { withLocale } from "@/lib/i18n.shared";
@@ -143,20 +142,6 @@ export default async function Home() {
             </Link>
           </section>
         </div>
-
-        <section className={`${wrap} grid gap-8 py-16 lg:grid-cols-2 lg:gap-20 lg:py-20`}>
-          <h2 className={`${h2} text-bone`}>{home.founder.title}</h2>
-          <div>
-            <h3 className="font-display text-[24px] font-semibold text-bone">{FOUNDER.name}</h3>
-            <p className="mt-1 text-[16px] text-[#b6b0a6]">{FOUNDER.role}</p>
-            <p className="mt-4 max-w-[58ch] text-[17px] leading-[1.6] text-[#c9c3b8]">{copy.about.founder.body}</p>
-            <p className="mt-5 flex flex-wrap gap-x-7 gap-y-3 text-[16px] text-bone">
-              <a href={`mailto:${FOUNDER.email}`} className={textLink}>{FOUNDER.email}</a>
-              <a href={FOUNDER.linkedin} target="_blank" rel="noopener noreferrer" className={textLink}>LinkedIn</a>
-              <Link href={withLocale(locale, "/about-us")} className={textLink}>{home.founder.more}</Link>
-            </p>
-          </div>
-        </section>
 
         <section className="bg-brand text-void">
           <div className={`${wrap} grid gap-10 py-16 lg:grid-cols-2 lg:gap-20 lg:py-20`}>
