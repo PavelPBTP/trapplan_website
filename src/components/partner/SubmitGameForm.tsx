@@ -2,6 +2,7 @@
 
 import { useState, type FormEvent } from "react";
 import type { PartnerCopy } from "@/lib/copy/partner";
+import { track, trackOnce } from "@/lib/track";
 
 type Status = "idle" | "sending" | "success" | "error";
 
@@ -19,16 +20,6 @@ export default function SubmitGameForm({ copy }: { copy: PartnerCopy["form"] }) 
     const field = (name: string) => String(data.get(name) ?? "").trim();
     setStatus("sending");
 
-    // The lead endpoint takes one free-text message, so game details travel there.
-    const message = [
-      `Steam: ${field("steam")}`,
-      `Release: ${field("release") || "-"}`,
-      `Wishlists: ${field("wishlists") || "-"}`,
-      field("notes") ? `Notes: ${field("notes")}` : "",
-    ]
-      .filter(Boolean)
-      .join("\n");
-
     try {
       const response = await fetch("/api/send-to-telegram", {
         method: "POST",
@@ -37,21 +28,26 @@ export default function SubmitGameForm({ copy }: { copy: PartnerCopy["form"] }) 
           name: field("name"),
           company: field("studio"),
           email: field("email"),
-          message,
+          steamUrl: field("steam"),
+          release: field("release"),
+          wishlists: field("wishlists"),
+          message: field("notes") || undefined,
           source: "Game submission (revenue share)",
         }),
       });
       if (!response.ok) throw new Error(`Submission failed: ${response.status}`);
+      track("game_submitted");
       form.reset();
       setStatus("success");
     } catch (error) {
       console.error(error);
+      track("game_submit_failed");
       setStatus("error");
     }
   };
 
   return (
-    <form onSubmit={handleSubmit} className="grid gap-5 sm:grid-cols-2">
+    <form onSubmit={handleSubmit} onInput={() => trackOnce("form_started")} className="grid gap-5 sm:grid-cols-2">
       <div className="sm:col-span-2">
         <label htmlFor="g-steam" className={labelClass}>{copy.steam}</label>
         <input
@@ -60,7 +56,7 @@ export default function SubmitGameForm({ copy }: { copy: PartnerCopy["form"] }) 
           type="url"
           required
           maxLength={300}
-          pattern="https://store\.steampowered\.com/app/.+"
+          pattern="https://store\.steampowered\.com/app/\d{1,10}([\/?#].*)?"
           title={copy.steamHint}
           placeholder="https://store.steampowered.com/app/…"
           className={`${inputClass} placeholder:text-secondary`}

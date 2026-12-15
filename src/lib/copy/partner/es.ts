@@ -4,13 +4,13 @@ const es: PartnerCopy = {
   meta: {
     title: "TrapPlan | Marketing de lanzamiento a cambio de ingresos de Steam",
     description:
-      "Pagamos el marketing de lanzamiento de tu juego y gestionamos la campaña con creadores. Tú conservas tu IP. Cobramos un porcentaje de Steam que baja al 10% cuando recuperamos el doble de lo invertido.",
+      "Pagamos el marketing de lanzamiento de tu juego y gestionamos la campaña con creadores. Tú conservas tu IP. Cobramos una parte limitada de los ingresos de Steam, que termina cuando ganamos cinco veces lo invertido.",
   },
   nav: { deal: "El trato", fit: "Qué buscamos" },
   hero: {
     line1: "Pagamos el marketing.",
     line2: "El juego es tuyo.",
-    lede: "TrapPlan financia y gestiona campañas de lanzamiento para juegos pequeños de Steam. Cobramos el 15–30% de los ingresos de Steam hasta recuperar el doble de lo invertido. Después, el 10%.",
+    lede: "TrapPlan financia y gestiona campañas de lanzamiento para juegos pequeños de Steam. Cobramos el 15–30% de los ingresos de Steam hasta recuperar el doble de lo invertido. Después, el 10%, hasta llegar a cinco veces. A partir de ahí no cobramos nada.",
     secondary: "Prueba tus números",
   },
   deal: {
@@ -24,8 +24,8 @@ const es: PartnerCopy = {
     share: "Nuestra parte inicial",
     studioTotal: "Tú recibes",
     partnerTotal: "Nosotros recibimos",
-    drops: "Nuestra parte baja al 10% tras {n} copias.",
-    stays: "Nuestra parte bajaría al 10% tras {n} copias.",
+    drops: "Nuestra parte baja al 10% tras {n} copias y termina tras {m}.",
+    stays: "Nuestra parte bajaría al 10% tras {n} copias y terminaría tras {m}.",
     note: "Es una estimación, no una oferta. Los porcentajes se aplican a lo que paga Steam. Suponemos que el 20% de las ventas se va en IVA y reembolsos, y que Steam se queda el 30% del resto.",
   },
   sides: {
@@ -50,7 +50,6 @@ const es: PartnerCopy = {
       ["Lanzamiento", "Dentro de 2 a 6 meses"],
       ["Wishlists", "De 3.000 a 15.000, con la página de Steam activa"],
       ["Género", "Cooperativo, terror, simulación, roguelike o cualquier otro que guste a los creadores"],
-      ["Demanda de creadores", "Al menos cinco creadores lo han pedido. Lo comprobamos nosotros."],
       ["Equipo", "Pequeño y sin editora"],
       ["Build", "Casi lista, con demo o plaza en Next Fest"],
     ],
@@ -59,8 +58,8 @@ const es: PartnerCopy = {
     title: "Cómo funciona",
     items: [
       ["Envíanos tu página de Steam", "Añade la fecha de lanzamiento y tus wishlists."],
-      ["Comprobamos la demanda", "Miramos si los creadores ya están pidiendo tu juego."],
-      ["Acordamos las condiciones", "Un acuerdo breve fija el presupuesto, nuestra parte y el punto en que baja al 10%."],
+      ["Miramos tu juego", "Revisamos la página, el género y las fechas, y te respondemos por email."],
+      ["Acordamos las condiciones", "Un acuerdo breve fija el presupuesto, nuestra parte y el punto en que termina."],
       ["Hacemos la campaña", "La pagamos y la gestionamos. Nuestra parte sale de las ventas."],
     ],
   },
@@ -96,11 +95,29 @@ const es: PartnerCopy = {
     success: "Recibido. Veremos tu página de Steam y te responderemos por email.",
     error: "No se ha enviado. Inténtalo de nuevo o escribe a hello@trapplan.com.",
   },
+  terms: {
+    link: "Lee las condiciones sin letra pequeña",
+    title: "Las condiciones, en claro",
+    intro: "Esto es lo que ponemos en el acuerdo. Cada trato se firma por separado, y lo que cuenta es la versión firmada.",
+    rows: [
+      ["Qué pagamos", "Creadores, anuncios y otro marketing de lanzamiento, normalmente 7.000–8.000 $ por juego. Tú apruebas el presupuesto y el plan antes de firmar."],
+      ["Cambios en el plan", "No superamos el presupuesto ni añadimos canales sin tu visto bueno por escrito."],
+      ["Nuestra parte", "El 15–30% de lo que paga Steam hasta recuperar el doble de lo invertido. Después, el 10% hasta llegar a cinco veces. Ahí termina."],
+      ["Qué incluye", "El juego base en Steam. Los DLC, las secuelas, las consolas y otras tiendas son solo tuyos."],
+      ["Informes", "Ves todas las facturas. Tú nos envías el informe mensual de ventas de Steam y con él calculamos la parte."],
+      ["Si el lanzamiento se retrasa", "Pausamos el gasto y acordamos un plan nuevo. El porcentaje no cambia."],
+      ["Si el juego no vende", "No nos debes el presupuesto de marketing."],
+      ["Si cancelas el juego o firmas con una editora antes del lanzamiento", "Nos devuelves lo que ya hayamos gastado."],
+      ["Tu IP", "Sigue siendo tuya. Solo necesitamos permiso para usar el tráiler, las capturas y el arte en la campaña."],
+    ],
+  },
+  blogPicks: "¿Lanzas en los próximos seis meses? Empieza aquí.",
   about: {
-    title: "Apoyamos los juegos que los creadores quieren jugar",
+    founder: { body: "Antes de crear TrapPlan, Pavel trabajó en medios de videojuegos, esports y ad tech. Ha dirigido campañas con creadores para Wargaming, Gaijin, Burger King y Adidas." },
+    title: "Apoyamos a equipos pequeños con buenos juegos",
     body: [
       "TrapPlan empezó como un equipo de marketing con creadores para videojuegos. Hemos hecho campañas en YouTube y Twitch para títulos de Wargaming y Gaijin, como War Thunder, World of Tanks y Enlisted.",
-      "Ese trabajo nos enseña qué juegos piden los creadores, a menudo antes de que el mercado se entere. Muchos son de equipos pequeños con un buen juego y sin presupuesto de marketing.",
+      "Veíamos una y otra vez buenos juegos de equipos pequeños sin presupuesto de marketing. Una campaña a precio fijo no les sirve, porque el dinero hay que ponerlo antes.",
       "Por eso pagamos la campaña y ganamos con las ventas. Si al juego le va mal, a nosotros también.",
     ],
   },

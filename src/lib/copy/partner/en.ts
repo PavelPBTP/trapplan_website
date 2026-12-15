@@ -2,13 +2,13 @@ const en = {
   meta: {
     title: "TrapPlan | Launch marketing for a share of Steam revenue",
     description:
-      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a share of Steam revenue that drops to 10% once we've earned back twice our spend.",
+      "We pay for your game's launch marketing and run the creator campaign. You keep your IP. We take a limited share of Steam revenue, and it ends once we've earned five times our spend.",
   },
   nav: { deal: "The deal", fit: "What we look for" },
   hero: {
     line1: "We pay for the marketing.",
     line2: "You keep the game.",
-    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 15–30% of Steam revenue until we've earned back twice what we spent. After that, 10%.",
+    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 15–30% of Steam revenue until we've earned back twice what we spent. Then 10%, until we reach five times. After that we take nothing.",
     secondary: "Try your numbers",
   },
   deal: {
@@ -22,8 +22,8 @@ const en = {
     share: "Our starting share",
     studioTotal: "You receive",
     partnerTotal: "We receive",
-    drops: "Our share drops to 10% after {n} copies.",
-    stays: "Our share would drop to 10% after {n} copies.",
+    drops: "Our share drops to 10% after {n} copies and ends after {m}.",
+    stays: "Our share would drop to 10% after {n} copies and end after {m}.",
     note: "An estimate, not an offer. Shares apply to what Steam pays out. We assume 20% of sales go to VAT and refunds, and Steam takes 30% of the rest.",
   },
   sides: {
@@ -48,7 +48,6 @@ const en = {
       ["Release", "2 to 6 months away"],
       ["Wishlists", "3,000 to 15,000, on a live Steam page"],
       ["Genre", "Co-op, horror, simulation, roguelike, or anything else creators love to play"],
-      ["Creator demand", "At least five creators have asked for it. We check this ourselves."],
       ["Team", "Small, with no publisher"],
       ["Build", "Almost done, with a demo or a Next Fest slot"],
     ],
@@ -57,8 +56,8 @@ const en = {
     title: "How it works",
     items: [
       ["Send us your Steam page", "Add a release date and your wishlist count."],
-      ["We check creator demand", "We look at whether creators are already asking for your game."],
-      ["We agree the terms", "A short agreement sets the budget, our share and the point where it drops to 10%."],
+      ["We look at your game", "We check the page, the genre and the timing, and reply by email."],
+      ["We agree the terms", "A short agreement sets the budget, our share and the point where it ends."],
       ["We run the campaign", "We pay for it and manage it. Our share comes out of sales."],
     ],
   },
@@ -94,11 +93,29 @@ const en = {
     success: "Got it. We'll look at your Steam page and reply by email.",
     error: "That didn't send. Try again, or email hello@trapplan.com.",
   },
+  terms: {
+    link: "Read the terms in plain words",
+    title: "The terms in plain words",
+    intro: "This is what we put in the agreement. Each deal is signed separately, and the signed version is the one that counts.",
+    rows: [
+      ["What we pay for", "Creators, ads and other launch marketing, usually $7,000–8,000 per game. You approve the budget and the plan before you sign."],
+      ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
+      ["Our share", "15–30% of what Steam pays out until we've earned back twice our spend. Then 10% until the total reaches five times. After that our share ends."],
+      ["What it covers", "The base game on Steam. DLC, sequels, consoles and other stores are entirely yours."],
+      ["Reports", "You see every invoice. You send us the monthly Steam sales report, and we work out the share from that."],
+      ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],
+      ["If the game doesn't sell", "You don't owe us the marketing budget."],
+      ["If you cancel the game or sign with a publisher before release", "You pay back what we've already spent."],
+      ["Your IP", "It stays yours. We only need permission to use your trailer, screenshots and key art in the campaign."],
+    ],
+  },
+  blogPicks: "Launching in the next six months? Start here.",
   about: {
-    title: "We back the games creators want to play",
+    founder: { body: "Pavel worked in gaming media, esports and ad tech before starting TrapPlan, and has run creator campaigns for Wargaming, Gaijin, Burger King and Adidas." },
+    title: "We back small teams with good games",
     body: [
       "TrapPlan started as a creator marketing team for games. We've run YouTube and Twitch campaigns for Wargaming and Gaijin titles, including War Thunder, World of Tanks and Enlisted.",
-      "That work shows us which games creators ask for, often before the rest of the market notices. Many come from small teams with a good game and no marketing budget.",
+      "We kept seeing good games from small teams with no marketing budget. A fixed-price campaign doesn't help them, because the money has to come first.",
       "So we pay for the campaign ourselves and earn from sales. If the game does badly, so do we.",
     ],
   },

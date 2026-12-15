@@ -7,14 +7,14 @@ Contact: hello@trapplan.com
 
 ## The offer
 - TrapPlan funds the marketing campaign, usually $7,000-8,000 per game, and manages it: creator campaigns on YouTube and Twitch plus a launch plan.
-- TrapPlan takes 15-30% of Steam revenue until it has earned back twice its spend. After that its share is 10%.
+- TrapPlan takes 15-30% of Steam revenue until it has earned back twice its spend, then 10% until it has earned five times. After that its share ends.
+- Full terms: https://www.trapplan.com/deal-terms
 - The studio keeps its IP. TrapPlan does not fund development.
 
 ## Games TrapPlan looks for
 - 2 to 6 months from release
 - A live Steam page with 3,000 to 15,000 wishlists
 - A genre creators like to play, such as co-op, horror, simulation or roguelike
-- At least five creators already asking for the game
 - A small team with no publisher
 - A nearly finished build, with a demo or a Steam Next Fest slot
 

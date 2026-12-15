@@ -8,6 +8,7 @@ import { getRequestLocale, withLocale } from "@/lib/i18n.server";
 import { getBlogPosts } from "@/lib/data/blog.i18n";
 import { SUPPORTED_LOCALES, type Locale } from "@/lib/i18n.shared";
 import { t } from "@/lib/copy";
+import { PARTNER_COPY } from "@/lib/copy/partner";
 import { clampText } from "@/lib/seo";
 import { blogGradient, blogCover } from "@/lib/data/blogArt";
 
@@ -53,6 +54,18 @@ export async function generateMetadata(): Promise<Metadata> {
     },
   };
 }
+
+/** Articles for studios two to six months from release, in the order to read them. All are translated. */
+const STUDIO_PICKS = [
+  "how-to-build-a-high-converting-steam-store-page-that-turns-attention-into-wishlists",
+  "how-to-create-a-high-performing-steam-capsule-that-drives-clicks-and-wishlists",
+  "how-to-know-marketing-for-your-games-works-before-release",
+  "how-to-market-a-game-on-steam-when-wishlists-do-not-grow",
+  "marketing-video-games-with-demos-on-steam-in-2026",
+  "steam-next-fest-2026-the-ultimate-strategy-guide",
+  "steam-pricing-strategy-for-indie-games-in-2026",
+  "steam-discounts-and-sales-strategy-for-indie-games-in-2026",
+];
 
 function formatDate(locale: Locale, iso: string) {
   const normalizedIso = iso.length === 10 ? `${iso}T00:00:00.000Z` : iso;
@@ -103,6 +116,10 @@ export default async function BlogIndexPage({
       .slice()
       .sort((a, b) => toDateMs(b.date) - toDateMs(a.date)),
   );
+
+  const picks = selectedCategory
+    ? []
+    : STUDIO_PICKS.flatMap((slug) => allPosts.find((p) => p.slug === slug) ?? []);
 
   const cards = posts.map((p) => ({
     post: p,
@@ -182,6 +199,22 @@ export default async function BlogIndexPage({
           </aside>
 
           <section className="lg:col-span-9">
+            {picks.length > 0 ? (
+              <div className="mb-12 rounded-[14px] bg-bone px-6 py-7 text-void md:px-8">
+                <h2 className="font-display text-[24px] font-bold leading-[1.2] tracking-[-0.02em]">
+                  {PARTNER_COPY[locale].blogPicks}
+                </h2>
+                <ol className="mt-5 grid list-inside list-decimal gap-x-10 gap-y-3 text-[16px] leading-[1.4] sm:grid-cols-2">
+                  {picks.map((p) => (
+                    <li key={p.slug}>
+                      <Link href={withLocale(locale, `/blog/${p.slug}`)} className="font-medium underline-offset-4 hover:underline">
+                        {p.title}
+                      </Link>
+                    </li>
+                  ))}
+                </ol>
+              </div>
+            ) : null}
             <div className="grid grid-cols-1 gap-[18px] sm:grid-cols-2">
               {cards.map(({ post, cover }) => (
                 <article key={post.slug} className="group">

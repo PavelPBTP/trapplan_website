@@ -1,9 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import Link from "next/link";
 import { DEAL, calculateDeal, type DealInput } from "@/lib/deal";
 import type { PartnerCopy } from "@/lib/copy/partner";
-import type { Locale } from "@/lib/i18n.shared";
+import { trackOnce } from "@/lib/track";
+import { withLocale, type Locale } from "@/lib/i18n.shared";
 
 const START: DealInput = { price: 15, copies: 12000, spend: 7000, share: 25 };
 /** Columns narrower than this (percent) can't hold their label. */
@@ -52,20 +54,33 @@ function Slider({ id, label, value, shown, min, max, step, onChange }: SliderPro
  * The pink block hanging from the hero is TrapPlan's share of Steam revenue,
  * drawn to scale: depth is the percentage, width is copies sold.
  */
-export default function DealCalculator({ locale, copy }: { locale: Locale; copy: PartnerCopy["deal"] }) {
+export default function DealCalculator({
+  locale,
+  copy,
+  termsLabel,
+}: {
+  locale: Locale;
+  copy: PartnerCopy["deal"];
+  termsLabel: string;
+}) {
   const [input, setInput] = useState<DealInput>(START);
   const result = calculateDeal(input);
 
   const number = new Intl.NumberFormat(locale);
   const money = new Intl.NumberFormat(locale, { style: "currency", currency: "USD", maximumFractionDigits: 0 });
-  const set = (id: keyof DealInput, value: number) => setInput((prev) => ({ ...prev, [id]: value }));
+  const set = (id: keyof DealInput, value: number) => {
+    trackOnce("calculator_used");
+    setInput((prev) => ({ ...prev, [id]: value }));
+  };
 
   const hasSwitched = result.switchCopies < input.copies;
-  const firstWidth = hasSwitched ? (result.switchCopies / input.copies) * 100 : 100;
   const columns = [
-    { share: input.share, width: firstWidth, until: hasSwitched ? result.switchCopies : input.copies },
-    ...(hasSwitched ? [{ share: DEAL.shareAfter, width: 100 - firstWidth, until: input.copies }] : []),
-  ];
+    { share: input.share, from: 0, until: Math.min(result.switchCopies, input.copies) },
+    { share: DEAL.shareAfter, from: result.switchCopies, until: Math.min(result.endCopies, input.copies) },
+    { share: 0, from: result.endCopies, until: input.copies },
+  ]
+    .filter((col) => col.until > col.from)
+    .map((col) => ({ ...col, width: ((col.until - col.from) / input.copies) * 100 }));
 
   return (
     <section id="deal" className="border-b border-[rgba(244,241,234,0.1)]">
@@ -83,7 +98,7 @@ export default function DealCalculator({ locale, copy }: { locale: Locale; copy:
               {col.width >= MIN_LABEL_WIDTH ? (
                 <span className="whitespace-nowrap font-display text-[14px] font-bold leading-tight text-void md:text-[18px]">
                   {i === 0 ? `${copy.ourShare} ` : ""}
-                  {col.share}%
+                  {col.share > 0 ? `${col.share}%` : null}
                 </span>
               ) : null}
             </div>
@@ -137,9 +152,17 @@ export default function DealCalculator({ locale, copy }: { locale: Locale; copy:
               </dd>
             </dl>
             <p className="mt-6 text-[16px] text-bone">
-              {(hasSwitched ? copy.drops : copy.stays).replace("{n}", number.format(result.switchCopies))}
+              {(hasSwitched ? copy.drops : copy.stays)
+                .replace("{n}", number.format(result.switchCopies))
+                .replace("{m}", number.format(result.endCopies))}
             </p>
             <p className="mt-3 max-w-[56ch] text-[14px] leading-[1.55] text-secondary">{copy.note}</p>
+            <Link
+              href={withLocale(locale, "/deal-terms")}
+              className="mt-5 self-start text-[16px] font-semibold text-bone underline underline-offset-4 hover:text-brand"
+            >
+              {termsLabel}
+            </Link>
           </div>
         </div>
       </div>

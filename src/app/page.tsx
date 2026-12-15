@@ -1,10 +1,13 @@
+import Link from "next/link";
 import DealCalculator from "@/components/partner/DealCalculator";
 import SubmitGameForm from "@/components/partner/SubmitGameForm";
 import TrackRecord from "@/components/partner/TrackRecord";
 import Footer from "@/components/sections/Footer";
 import { t } from "@/lib/copy";
 import { PARTNER_COPY } from "@/lib/copy/partner";
+import { FOUNDER } from "@/lib/data/founder";
 import { getRequestLocale } from "@/lib/i18n.server";
+import { withLocale } from "@/lib/i18n.shared";
 
 const h2 = "font-display text-[32px] font-bold leading-[1.08] tracking-[-0.025em] text-balance md:text-[44px]";
 const wrap = "mx-auto max-w-[1280px] px-6 lg:px-8";
@@ -55,7 +58,7 @@ export default async function Home() {
           </div>
         </section>
 
-        <DealCalculator locale={locale} copy={copy.deal} />
+        <DealCalculator locale={locale} copy={copy.deal} termsLabel={copy.terms.link} />
 
         <section className={`${wrap} py-20 lg:py-28`}>
           <h2 className={`${h2} mb-12 text-bone`}>{copy.sides.title}</h2>
@@ -99,7 +102,15 @@ export default async function Home() {
 
         <section className="border-t border-[rgba(244,241,234,0.1)]">
           <div className={`${wrap} grid gap-12 py-20 lg:grid-cols-[0.8fr_1.2fr] lg:gap-20 lg:py-28`}>
-            <h2 className={`${h2} text-bone`}>{copy.faq.title}</h2>
+            <div>
+              <h2 className={`${h2} text-bone`}>{copy.faq.title}</h2>
+              <Link
+                href={withLocale(locale, "/deal-terms")}
+                className="mt-5 inline-block text-[17px] font-semibold text-bone underline underline-offset-4 hover:text-brand"
+              >
+                {copy.terms.link}
+              </Link>
+            </div>
             <dl className="space-y-9">
               {copy.faq.items.map(([q, a]) => (
                 <div key={q}>
@@ -116,9 +127,12 @@ export default async function Home() {
             <div>
               <h2 className="font-anton text-[48px] uppercase leading-[1.04] text-balance text-bone md:text-[72px]">{copy.form.title}</h2>
               <p className="mt-5 max-w-[40ch] text-[18px] leading-[1.55] text-[#b6b0a6]">{copy.form.intro}</p>
-              <a href="mailto:hello@trapplan.com" className="mt-6 inline-block text-[17px] text-bone underline underline-offset-4">
-                hello@trapplan.com
-              </a>
+              <p className="mt-8 font-display text-[19px] font-semibold text-bone">{FOUNDER.name}</p>
+              <p className="text-[16px] text-secondary">{FOUNDER.role}</p>
+              <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-[17px] text-bone">
+                <a href="mailto:hello@trapplan.com" className="underline underline-offset-4">hello@trapplan.com</a>
+                <a href={FOUNDER.whatsapp} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a>
+              </p>
             </div>
             <SubmitGameForm copy={copy.form} />
           </div>

@@ -47,6 +47,12 @@ export default function sitemap(): MetadataRoute.Sitemap {
       changeFrequency: "weekly" as const,
       priority: 1,
     })),
+    ...localize("/deal-terms").map((url) => ({
+      url: toAbs(url),
+      lastModified: now,
+      changeFrequency: "monthly" as const,
+      priority: 0.7,
+    })),
     ...localize("/about-us").map((url) => ({
       url: toAbs(url),
       lastModified: now,

@@ -4,6 +4,7 @@ import Footer from "@/components/sections/Footer";
 import Button from "@/components/ui/Button";
 import { t } from "@/lib/copy";
 import { PARTNER_COPY } from "@/lib/copy/partner";
+import { FOUNDER } from "@/lib/data/founder";
 import { GAME_ART } from "@/lib/data/gameArt";
 import { getRequestLocale, withLocale } from "@/lib/i18n.server";
 import { pageMetadata } from "@/lib/seo";
@@ -33,6 +34,19 @@ export default async function AboutUsPage() {
                 <p key={p}>{p}</p>
               ))}
             </div>
+            <section className="mt-12 border-t border-[rgba(244,241,234,0.22)] pt-8">
+              <h2 className="font-display text-[26px] font-semibold text-bone">{FOUNDER.name}</h2>
+              <p className="mt-1 text-[16px] text-secondary">{FOUNDER.role}</p>
+              <p className="mt-4 max-w-[60ch] text-[18px] leading-[1.6] text-[#c9c3b8]">{about.founder.body}</p>
+              <a
+                href={FOUNDER.linkedin}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-4 inline-block text-[16px] font-semibold text-bone underline underline-offset-4 hover:text-brand"
+              >
+                LinkedIn
+              </a>
+            </section>
             <div className="mt-10 flex flex-wrap gap-4">
               <Button href={withLocale(locale, "/#submit")}>{t(locale, "cta.submit_game")}</Button>
             </div>
