@@ -3,7 +3,7 @@
 TrapPlan pays for and runs launch marketing for small Steam games in return for a share of Steam revenue. It does not sell marketing services or packages.
 
 Website: https://www.trapplan.com
-Contact: hello@trapplan.com
+Contact: pb@trapplan.com
 
 ## The offer
 - TrapPlan funds the marketing campaign, usually $7,000-8,000 per game, and manages it: creator campaigns on YouTube and Twitch plus a launch plan.

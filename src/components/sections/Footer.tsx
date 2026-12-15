@@ -28,10 +28,10 @@ export default async function Footer() {
               {PARTNER_COPY[locale].footer}
             </p>
             <a
-              href="mailto:hello@trapplan.com"
+              href="mailto:pb@trapplan.com"
               className="mt-4 inline-block font-mono text-[13px] text-secondary no-underline transition-colors hover:text-bone"
             >
-              hello@trapplan.com
+              pb@trapplan.com
             </a>
           </div>
 
