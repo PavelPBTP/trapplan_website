@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { TRAPSTER_STUDIOS_URL } from "@/lib/data/trapster";
 import { FOOTER_LINKS } from "@/lib/data/footer";
 import { getRequestLocale, withLocale } from "@/lib/i18n.server";
 import { t } from "@/lib/copy";
@@ -32,6 +33,14 @@ export default async function Footer() {
               className="mt-4 inline-block font-mono text-[13px] text-secondary no-underline transition-colors hover:text-bone"
             >
               pb@trapplan.com
+            </a>
+            <a
+              href={TRAPSTER_STUDIOS_URL}
+              target="_blank"
+              rel="noopener"
+              className="mt-2 block w-fit font-mono text-[13px] text-secondary no-underline transition-colors hover:text-bone"
+            >
+              trapster.gg
             </a>
           </div>
 

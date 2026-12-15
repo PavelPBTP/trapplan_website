@@ -5,6 +5,7 @@ import TrackRecord from "@/components/partner/TrackRecord";
 import Footer from "@/components/sections/Footer";
 import { t } from "@/lib/copy";
 import { PARTNER_COPY } from "@/lib/copy/partner";
+import { TRAPSTER_STUDIOS_URL } from "@/lib/data/trapster";
 import { FOUNDER } from "@/lib/data/founder";
 import { getRequestLocale } from "@/lib/i18n.server";
 import { withLocale } from "@/lib/i18n.shared";
@@ -31,6 +32,7 @@ function ItemList({ title, items }: { title: string; items: string[][] }) {
 export default async function Home() {
   const locale = await getRequestLocale();
   const copy = PARTNER_COPY[locale];
+  const [payBefore, payAfter] = copy.faq.payA.split("{trapster}");
 
   return (
     <>
@@ -118,6 +120,21 @@ export default async function Home() {
                   <dd className="mt-2 max-w-[62ch] text-[17px] leading-[1.6] text-[#b6b0a6]">{a}</dd>
                 </div>
               ))}
+              <div>
+                <dt className="font-display text-[20px] font-semibold text-bone">{copy.faq.payQ}</dt>
+                <dd className="mt-2 max-w-[62ch] text-[17px] leading-[1.6] text-[#b6b0a6]">
+                  {payBefore}
+                  <a
+                    href={TRAPSTER_STUDIOS_URL}
+                    target="_blank"
+                    rel="noopener"
+                    className="font-semibold text-bone underline underline-offset-4 hover:text-brand"
+                  >
+                    Trapster
+                  </a>
+                  {payAfter}
+                </dd>
+              </div>
             </dl>
           </div>
         </section>

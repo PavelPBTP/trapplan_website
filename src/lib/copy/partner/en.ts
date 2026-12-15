@@ -76,6 +76,8 @@ const en = {
       ["What if the game doesn't sell?", "Then we lose our money. We're paid only from sales, so you don't owe us the marketing budget."],
       ["What decides the share?", "Mostly how much we spend and how ready the game is. We agree the number before anything starts."],
     ],
+    payQ: "Can I just pay for a campaign?",
+    payA: "Yes, on {trapster}, our creator marketplace. You pay for verified views and keep all your revenue.",
   },
   form: {
     title: "Send us your game",

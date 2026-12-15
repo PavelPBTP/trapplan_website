@@ -78,6 +78,8 @@ const es: PartnerCopy = {
       ["¿Y si el juego no vende?", "Perdemos nuestro dinero. Solo cobramos de las ventas, así que no nos debes el presupuesto de marketing."],
       ["¿De qué depende el porcentaje?", "Sobre todo de cuánto invertimos y de lo avanzado que esté el juego. Lo acordamos antes de empezar."],
     ],
+    payQ: "¿Puedo simplemente pagar una campaña?",
+    payA: "Sí, en {trapster}, nuestro marketplace de creadores. Pagas por visualizaciones verificadas y te quedas con todos tus ingresos.",
   },
   form: {
     title: "Envíanos tu juego",

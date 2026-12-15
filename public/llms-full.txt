@@ -18,6 +18,8 @@ Contact: pb@trapplan.com
 - A small team with no publisher
 - A nearly finished build, with a demo or a Steam Next Fest slot
 
+Studios that would rather pay for a campaign can use Trapster, our creator marketplace: https://www.trapster.gg/for-studios
+
 Submit a game: https://www.trapplan.com/en#submit
 
 ## Earlier client campaigns

@@ -78,6 +78,8 @@ const de: PartnerCopy = {
       ["Was, wenn sich das Spiel nicht verkauft?", "Dann verlieren wir unser Geld. Wir verdienen nur an Verkäufen, das Marketingbudget schuldest du uns also nicht."],
       ["Wovon hängt der Anteil ab?", "Vor allem davon, wie viel wir einsetzen und wie weit das Spiel ist. Wir legen ihn fest, bevor es losgeht."],
     ],
+    payQ: "Kann ich eine Kampagne einfach bezahlen?",
+    payA: "Ja, auf {trapster}, unserem Creator-Marktplatz. Du zahlst für verifizierte Aufrufe und behältst deinen ganzen Umsatz.",
   },
   form: {
     title: "Schick uns dein Spiel",
