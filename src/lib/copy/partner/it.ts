@@ -16,7 +16,8 @@ const it: PartnerCopy = {
   deal: {
     ourShare: "La nostra quota",
     youKeep: "A te resta",
-    copiesSold: "copie vendute",
+    firstCopies: "Prime {n} copie",
+    laterCopies: "Tutte le copie successive",
     title: "Quanto guadagnerebbe il tuo gioco?",
     price: "Prezzo del gioco",
     copies: "Copie vendute",

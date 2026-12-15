@@ -16,7 +16,8 @@ const zh: PartnerCopy = {
   deal: {
     ourShare: "我们的分成",
     youKeep: "你保留",
-    copiesSold: "份销量",
+    firstCopies: "前 {n} 份",
+    laterCopies: "此后的每一份",
     title: "你的游戏能赚多少？",
     price: "游戏售价",
     copies: "销量",

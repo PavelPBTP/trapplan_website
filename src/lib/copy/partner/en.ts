@@ -14,7 +14,8 @@ const en = {
   deal: {
     ourShare: "Our share",
     youKeep: "You keep",
-    copiesSold: "copies sold",
+    firstCopies: "First {n} copies",
+    laterCopies: "Every copy after that",
     title: "What would your game earn?",
     price: "Game price",
     copies: "Copies sold",
