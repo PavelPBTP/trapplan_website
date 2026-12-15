@@ -9,7 +9,7 @@ Contact: pb@trapplan.com
 - TrapPlan funds the marketing campaign, usually $7,000-8,000 per game, and manages it: creator campaigns on YouTube and Twitch plus a launch plan.
 - TrapPlan takes 25% of what stores pay out for the game, its DLC and any sequel it markets until it has earned back twice its spend, then 10% for as long as the game sells.
 - Full terms: https://www.trapplan.com/deal-terms
-- For a sequel TrapPlan markets, the share starts again at 25% and drops to 10% the same way.
+- For a DLC or sequel TrapPlan markets, the share starts again at 25% and drops to 10% the same way.
 - TrapPlan is listed as the publisher on Steam.
 - The studio keeps its IP. TrapPlan does not fund development.
 
