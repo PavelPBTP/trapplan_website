@@ -93,7 +93,7 @@ const it: PartnerCopy = {
     send: "Invia il gioco",
     sending: "Invio…",
     success: "Ricevuto. Guarderemo la tua pagina Steam e ti risponderemo via email.",
-    error: "Invio non riuscito. Riprova o scrivi a hello@trapplan.com.",
+    error: "Invio non riuscito. Riprova o scrivi a pb@trapplan.com.",
   },
   terms: {
     link: "Leggi i termini in parole semplici",

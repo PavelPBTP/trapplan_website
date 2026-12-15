@@ -129,10 +129,9 @@ export default async function Home() {
               <p className="mt-5 max-w-[40ch] text-[18px] leading-[1.55] text-[#b6b0a6]">{copy.form.intro}</p>
               <p className="mt-8 font-display text-[19px] font-semibold text-bone">{FOUNDER.name}</p>
               <p className="text-[16px] text-secondary">{FOUNDER.role}</p>
-              <p className="mt-3 flex flex-wrap gap-x-6 gap-y-2 text-[17px] text-bone">
-                <a href="mailto:hello@trapplan.com" className="underline underline-offset-4">hello@trapplan.com</a>
-                <a href={FOUNDER.whatsapp} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4">WhatsApp</a>
-              </p>
+              <a href={`mailto:${FOUNDER.email}`} className="mt-3 inline-block text-[17px] text-bone underline underline-offset-4">
+                {FOUNDER.email}
+              </a>
             </div>
             <SubmitGameForm copy={copy.form} />
           </div>

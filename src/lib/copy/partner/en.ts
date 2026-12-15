@@ -91,7 +91,7 @@ const en = {
     send: "Send your game",
     sending: "Sending…",
     success: "Got it. We'll look at your Steam page and reply by email.",
-    error: "That didn't send. Try again, or email hello@trapplan.com.",
+    error: "That didn't send. Try again, or email pb@trapplan.com.",
   },
   terms: {
     link: "Read the terms in plain words",

@@ -93,7 +93,7 @@ const zh: PartnerCopy = {
     send: "提交游戏",
     sending: "发送中…",
     success: "已收到。我们会查看你的 Steam 页面，并通过邮件回复。",
-    error: "发送失败。请重试，或发邮件至 hello@trapplan.com。",
+    error: "发送失败。请重试，或发邮件至 pb@trapplan.com。",
   },
   terms: {
     link: "查看通俗版条款",
