@@ -79,7 +79,7 @@ const it: PartnerCopy = {
       ["Da cosa dipende la quota?", "Soprattutto da quanto spendiamo e da quanto è pronto il gioco. La concordiamo prima di iniziare."],
     ],
     payQ: "Posso semplicemente pagare una campagna?",
-    payA: "Sì, su {trapster}, il nostro marketplace di creator. Paghi le visualizzazioni verificate e tieni tutti i ricavi.",
+    payA: "Sì, su {trapster}, un marketplace di creator nostro partner. Paghi le visualizzazioni verificate e tieni tutti i ricavi.",
   },
   form: {
     title: "Mandaci il tuo gioco",

@@ -79,7 +79,7 @@ const fr: PartnerCopy = {
       ["De quoi dépend la part ?", "Surtout de notre mise et de l'avancement du jeu. Nous fixons le chiffre avant de commencer."],
     ],
     payQ: "Puis-je simplement payer une campagne ?",
-    payA: "Oui, sur {trapster}, notre place de marché de créateurs. Vous payez les vues vérifiées et gardez tous vos revenus.",
+    payA: "Oui, sur {trapster}, une place de marché de créateurs partenaire. Vous payez les vues vérifiées et gardez tous vos revenus.",
   },
   form: {
     title: "Envoyez-nous votre jeu",

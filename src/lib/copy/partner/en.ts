@@ -77,7 +77,7 @@ const en = {
       ["What decides the share?", "Mostly how much we spend and how ready the game is. We agree the number before anything starts."],
     ],
     payQ: "Can I just pay for a campaign?",
-    payA: "Yes, on {trapster}, our creator marketplace. You pay for verified views and keep all your revenue.",
+    payA: "Yes, on {trapster}, a creator marketplace we partner with. You pay for verified views and keep all your revenue.",
   },
   form: {
     title: "Send us your game",

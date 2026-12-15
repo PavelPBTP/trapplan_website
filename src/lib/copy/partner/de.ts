@@ -79,7 +79,7 @@ const de: PartnerCopy = {
       ["Wovon hängt der Anteil ab?", "Vor allem davon, wie viel wir einsetzen und wie weit das Spiel ist. Wir legen ihn fest, bevor es losgeht."],
     ],
     payQ: "Kann ich eine Kampagne einfach bezahlen?",
-    payA: "Ja, auf {trapster}, unserem Creator-Marktplatz. Du zahlst für verifizierte Aufrufe und behältst deinen ganzen Umsatz.",
+    payA: "Ja, auf {trapster}, dem Creator-Marktplatz unseres Partners. Du zahlst für verifizierte Aufrufe und behältst deinen ganzen Umsatz.",
   },
   form: {
     title: "Schick uns dein Spiel",
