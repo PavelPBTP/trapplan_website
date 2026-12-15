@@ -7,7 +7,7 @@ import type { PartnerCopy } from "@/lib/copy/partner";
 import { trackOnce } from "@/lib/track";
 import { withLocale, type Locale } from "@/lib/i18n.shared";
 
-const START: DealInput = { price: 15, copies: 12000, spend: 7000, share: 25 };
+const START: DealInput = { price: 15, copies: 12000, spend: 7000 };
 /** Columns narrower than this (percent) can't hold their label. */
 const MIN_LABEL_WIDTH = 22;
 /** Lines the chart's first column up with the page container. */
@@ -75,7 +75,7 @@ export default function DealCalculator({
 
   const hasSwitched = result.switchCopies < input.copies;
   const columns = [
-    { share: input.share, from: 0, until: Math.min(result.switchCopies, input.copies) },
+    { share: DEAL.shareStart, from: 0, until: Math.min(result.switchCopies, input.copies) },
     { share: DEAL.shareAfter, from: result.switchCopies, until: input.copies },
   ]
     .filter((col) => col.until > col.from)
@@ -135,7 +135,6 @@ export default function DealCalculator({
               <Slider id="price" label={copy.price} value={input.price} shown={money.format(input.price)} min={5} max={40} step={1} onChange={set} />
               <Slider id="copies" label={copy.copies} value={input.copies} shown={number.format(input.copies)} min={500} max={50000} step={500} onChange={set} />
               <Slider id="spend" label={copy.spend} value={input.spend} shown={money.format(input.spend)} min={3000} max={15000} step={500} onChange={set} />
-              <Slider id="share" label={copy.share} value={input.share} shown={`${input.share}%`} min={DEAL.shareMin} max={DEAL.shareMax} step={1} onChange={set} />
             </div>
           </div>
 

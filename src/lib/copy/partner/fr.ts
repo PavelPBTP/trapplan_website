@@ -10,7 +10,7 @@ const fr: PartnerCopy = {
   hero: {
     line1: "Nous payons le marketing.",
     line2: "Le jeu reste à vous.",
-    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 15 à 30 % des revenus Steam jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend.",
+    lede: "TrapPlan finance et gère les campagnes de lancement de petits jeux Steam. Nous prenons 25 % des revenus Steam jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend.",
     secondary: "Tester vos chiffres",
   },
   deal: {
@@ -21,7 +21,6 @@ const fr: PartnerCopy = {
     price: "Prix du jeu",
     copies: "Copies vendues",
     spend: "Notre mise",
-    share: "Notre part de départ",
     studioTotal: "Vous recevez",
     partnerTotal: "Nous recevons",
     drops: "Notre part passe à 10 % après {n} copies et y reste.",
@@ -76,7 +75,7 @@ const fr: PartnerCopy = {
     items: [
       ["Êtes-vous un éditeur ?", "Pas au sens habituel. Nous ne versons pas d'avance de développement et ne prenons pas votre IP. Nous payons le marketing, le gérons et partageons les revenus."],
       ["Et si le jeu ne se vend pas ?", "Nous perdons notre argent. Nous sommes payés uniquement sur les ventes, vous ne nous devez donc pas le budget marketing."],
-      ["De quoi dépend la part ?", "Surtout de notre mise et de l'avancement du jeu. Nous fixons le chiffre avant de commencer."],
+      ["Quand la part passe-t-elle à 10 % ?", "Quand nous avons récupéré le double de notre mise. Pour une campagne de 7 000 $, cela fait 14 000 $."],
     ],
     payQ: "Puis-je simplement payer une campagne ?",
     payA: "Oui, sur {trapster}, une place de marché de créateurs partenaire. Vous payez les vues vérifiées et gardez tous vos revenus.",
@@ -104,7 +103,7 @@ const fr: PartnerCopy = {
     rows: [
       ["Ce que nous payons", "Créateurs, publicité et autre marketing de lancement, en général 7 000 à 8 000 $ par jeu. Vous validez le budget et le plan avant de signer."],
       ["Changements de plan", "Nous ne dépassons pas le budget et n'ajoutons pas de canal sans votre accord écrit."],
-      ["Notre part", "15 à 30 % de ce que Steam verse jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend sur Steam."],
+      ["Notre part", "25 % de ce que Steam verse jusqu'à récupérer le double de notre mise. Ensuite 10 %, tant que le jeu se vend sur Steam."],
       ["Ce qu'elle couvre", "Le jeu de base sur Steam. DLC, suites, consoles et autres boutiques restent entièrement à vous."],
       ["Suivi", "Vous voyez chaque facture. Vous nous envoyez le rapport mensuel des ventes Steam, qui sert à calculer notre part."],
       ["Si la sortie est repoussée", "Nous suspendons les dépenses et convenons d'un nouveau plan. La part ne change pas."],

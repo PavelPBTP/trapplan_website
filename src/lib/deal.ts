@@ -1,7 +1,7 @@
 /** Deal terms shown on the site. Change them here and every page follows. */
 export const DEAL = {
-  shareMin: 15,
-  shareMax: 30,
+  /** Our share of Steam revenue until recoup, in percent. */
+  shareStart: 25,
   shareAfter: 10,
   /** The share drops to shareAfter once we've earned this many times our spend. */
   recoupMultiple: 2,
@@ -15,8 +15,6 @@ export interface DealInput {
   copies: number;
   /** What TrapPlan spends on the campaign. */
   spend: number;
-  /** TrapPlan's share before recoup, in percent. */
-  share: number;
 }
 
 export interface DealResult {
@@ -26,10 +24,10 @@ export interface DealResult {
   switchCopies: number;
 }
 
-export function calculateDeal({ price, copies, spend, share }: DealInput): DealResult {
+export function calculateDeal({ price, copies, spend }: DealInput): DealResult {
   const payoutPerCopy = price * (1 - DEAL.taxAndRefunds) * (1 - DEAL.steamCut);
   const payout = payoutPerCopy * copies;
-  const firstRate = share / 100;
+  const firstRate = DEAL.shareStart / 100;
   const secondRate = DEAL.shareAfter / 100;
 
   const switchPayout = (spend * DEAL.recoupMultiple) / firstRate;

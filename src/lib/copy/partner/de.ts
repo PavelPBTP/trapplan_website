@@ -10,7 +10,7 @@ const de: PartnerCopy = {
   hero: {
     line1: "Wir zahlen das Marketing.",
     line2: "Das Spiel bleibt deins.",
-    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 15–30 % des Steam-Umsatzes, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
+    lede: "TrapPlan finanziert und steuert Launch-Kampagnen für kleine Steam-Spiele. Wir nehmen 25 % des Steam-Umsatzes, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel verkauft.",
     secondary: "Eigene Zahlen testen",
   },
   deal: {
@@ -21,7 +21,6 @@ const de: PartnerCopy = {
     price: "Preis des Spiels",
     copies: "Verkaufte Kopien",
     spend: "Unser Einsatz",
-    share: "Unser Anteil am Anfang",
     studioTotal: "Du bekommst",
     partnerTotal: "Wir bekommen",
     drops: "Unser Anteil sinkt nach {n} Kopien auf 10 % und bleibt dort.",
@@ -76,7 +75,7 @@ const de: PartnerCopy = {
     items: [
       ["Seid ihr ein Publisher?", "Nicht im üblichen Sinn. Wir zahlen keine Entwicklungsvorschüsse und nehmen deine IP nicht. Wir bezahlen das Marketing, steuern es und teilen den Umsatz."],
       ["Was, wenn sich das Spiel nicht verkauft?", "Dann verlieren wir unser Geld. Wir verdienen nur an Verkäufen, das Marketingbudget schuldest du uns also nicht."],
-      ["Wovon hängt der Anteil ab?", "Vor allem davon, wie viel wir einsetzen und wie weit das Spiel ist. Wir legen ihn fest, bevor es losgeht."],
+      ["Wann sinkt der Anteil auf 10 %?", "Sobald wir das Doppelte unseres Einsatzes zurückhaben. Bei einer Kampagne für 7.000 $ sind das 14.000 $."],
     ],
     payQ: "Kann ich eine Kampagne einfach bezahlen?",
     payA: "Ja, auf {trapster}, dem Creator-Marktplatz unseres Partners. Du zahlst für verifizierte Aufrufe und behältst deinen ganzen Umsatz.",
@@ -104,7 +103,7 @@ const de: PartnerCopy = {
     rows: [
       ["Was wir bezahlen", "Creator, Werbung und anderes Launch-Marketing, meist 7.000–8.000 $ pro Spiel. Du gibst Budget und Plan frei, bevor du unterschreibst."],
       ["Änderungen am Plan", "Wir überziehen das Budget nicht und nehmen keinen Kanal dazu ohne dein schriftliches Okay."],
-      ["Unser Anteil", "15–30 % von dem, was Steam auszahlt, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel auf Steam verkauft."],
+      ["Unser Anteil", "25 % von dem, was Steam auszahlt, bis wir das Doppelte unseres Einsatzes zurückhaben. Danach 10 %, solange sich das Spiel auf Steam verkauft."],
       ["Was er umfasst", "Das Hauptspiel auf Steam. DLCs, Nachfolger, Konsolen und andere Stores gehören ganz dir."],
       ["Abrechnung", "Du siehst jede Rechnung. Du schickst uns den monatlichen Steam-Verkaufsbericht, und danach berechnen wir den Anteil."],
       ["Wenn sich der Release verschiebt", "Wir pausieren die Ausgaben und vereinbaren einen neuen Plan. Der Anteil bleibt gleich."],

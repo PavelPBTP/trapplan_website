@@ -8,7 +8,7 @@ const en = {
   hero: {
     line1: "We pay for the marketing.",
     line2: "You keep the game.",
-    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 15–30% of Steam revenue until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
+    lede: "TrapPlan funds and runs launch campaigns for small Steam games. We take 25% of Steam revenue until we've earned back twice what we spent. After that, 10% for as long as the game sells.",
     secondary: "Try your numbers",
   },
   deal: {
@@ -19,7 +19,6 @@ const en = {
     price: "Game price",
     copies: "Copies sold",
     spend: "What we spend",
-    share: "Our starting share",
     studioTotal: "You receive",
     partnerTotal: "We receive",
     drops: "Our share drops to 10% after {n} copies and stays there.",
@@ -74,7 +73,7 @@ const en = {
     items: [
       ["Are you a publisher?", "Not in the usual sense. We don't pay development advances and we don't take your IP. We pay for marketing, run it, and share the revenue."],
       ["What if the game doesn't sell?", "Then we lose our money. We're paid only from sales, so you don't owe us the marketing budget."],
-      ["What decides the share?", "Mostly how much we spend and how ready the game is. We agree the number before anything starts."],
+      ["When does the share drop to 10%?", "Once we've earned back twice what we spent. For a $7,000 campaign, that's $14,000."],
     ],
     payQ: "Can I just pay for a campaign?",
     payA: "Yes, on {trapster}, a creator marketplace we partner with. You pay for verified views and keep all your revenue.",
@@ -102,7 +101,7 @@ const en = {
     rows: [
       ["What we pay for", "Creators, ads and other launch marketing, usually $7,000–8,000 per game. You approve the budget and the plan before you sign."],
       ["Changes to the plan", "We don't go over the budget or add a channel without your written OK."],
-      ["Our share", "15–30% of what Steam pays out until we've earned back twice our spend. After that, 10% for as long as the game sells on Steam."],
+      ["Our share", "25% of what Steam pays out until we've earned back twice our spend. After that, 10% for as long as the game sells on Steam."],
       ["What it covers", "The base game on Steam. DLC, sequels, consoles and other stores are entirely yours."],
       ["Reports", "You see every invoice. You send us the monthly Steam sales report, and we work out the share from that."],
       ["If the release slips", "We pause spending and agree a new plan. The share stays the same."],
